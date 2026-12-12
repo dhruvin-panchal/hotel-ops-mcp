@@ -12,7 +12,7 @@ import os
 from collections import Counter
 from datetime import date, datetime, timedelta
 
-from .models import Reservation
+from .models import HotelStats, Reservation
 from .store import Performance, Store
 
 NAME_MODES = ("initials", "full", "hidden")
@@ -162,3 +162,40 @@ def _fmt(value: object) -> str:
     if isinstance(value, list):
         return ", ".join(str(v) for v in value)
     return str(value)
+
+
+def _change(now: float | None, before: float | None, kind: str) -> str:
+    if now is None or before is None:
+        return ""
+    if kind == "pct":
+        return f" ({(now - before) * 100:+.1f} pts vs last year)"
+    if before == 0:
+        return ""
+    return f" ({(now - before) / before * 100:+.1f}% vs last year)"
+
+
+def hotel_stats_block(st: HotelStats) -> str:
+    ly = st.last_year
+    g = (lambda name: getattr(ly, name) if ly else None)
+    lines = [f"Official statistics {st.start:%m/%d/%Y}–{st.end:%m/%d/%Y} (from {st.source_file}):"]
+    rows = [
+        ("Occupancy (of rooms available to sell)", pct(st.occupancy), _change(st.occupancy, g("occupancy"), "pct")),
+        ("ADR", money(st.adr), _change(st.adr, g("adr"), "num")),
+        ("RevPAR", money(st.revpar), _change(st.revpar, g("revpar"), "num")),
+        ("Room revenue", money(st.room_revenue), _change(st.room_revenue, g("room_revenue"), "num")),
+        ("Total revenue", money(st.total_revenue), _change(st.total_revenue, g("total_revenue"), "num")),
+        ("Rooms occupied", _num(st.rooms_occupied), _change(st.rooms_occupied, g("rooms_occupied"), "num")),
+        ("Rooms available to sell", _num(st.rooms_available), ""),
+        ("Out-of-order room nights", _num(st.out_of_order), ""),
+        ("Arrivals / walk-ins / no-shows", f"{_num(st.arrivals)} / {_num(st.walk_ins)} / {_num(st.no_shows)}", ""),
+        ("Cancellations for arrival day", _num(st.cancellations), ""),
+    ]
+    lines += [f"- {label}: {value}{change}" for label, value, change in rows]
+    if ly:
+        lines.append(f"Last year ({ly.start:%m/%d/%Y}–{ly.end:%m/%d/%Y}): occupancy {pct(ly.occupancy)}, "
+                     f"ADR {money(ly.adr)}, RevPAR {money(ly.revpar)}, room revenue {money(ly.room_revenue)}")
+    return "\n".join(lines)
+
+
+def _num(value: int | None) -> str:
+    return "n/a" if value is None else f"{value:,}"

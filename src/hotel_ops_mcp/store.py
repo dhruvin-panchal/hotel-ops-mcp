@@ -8,8 +8,8 @@ from dataclasses import dataclass, field
 from datetime import date, time, timedelta
 from pathlib import Path
 
-from .models import Property, Reservation, Status
-from .parsers import SUPPORTED_SUFFIXES, parse_file
+from .models import HotelStats, Property, Reservation, Status
+from .parsers import SUPPORTED_SUFFIXES, parse_any
 
 CONFIG_NAME = "hotel-ops.toml"
 
@@ -20,6 +20,7 @@ class FileReport:
     parser: str | None
     reservations: int
     error: str | None = None
+    stats_periods: int = 0
 
 
 @dataclass
@@ -28,6 +29,7 @@ class Store:
     property: Property = field(default_factory=Property)
     reservations: list[Reservation] = field(default_factory=list)
     files: list[FileReport] = field(default_factory=list)
+    stats: list[HotelStats] = field(default_factory=list)
 
     # ---- loading -------------------------------------------------------
 
@@ -43,6 +45,7 @@ class Store:
         self.property = load_property(self.folder / CONFIG_NAME)
 
         by_confirmation: dict[str, Reservation] = {}
+        by_period: dict[tuple, HotelStats] = {}
         self.files = []
         # Oldest first, so a newer export of the same reservation wins.
         paths = sorted(
@@ -51,14 +54,18 @@ class Store:
         )
         for path in paths:
             try:
-                parser, found = parse_file(path)
+                result = parse_any(path)
             except Exception as exc:  # one bad file should not stop the rest
                 self.files.append(FileReport(path.name, None, 0, error=str(exc)))
                 continue
-            self.files.append(FileReport(path.name, parser, len(found)))
-            for res in found:
-                by_confirmation[res.confirmation] = res
+            self.files.append(FileReport(path.name, result.parser, len(result.reservations),
+                                         stats_periods=len(result.stats)))
+            for res in result.reservations:
+                by_confirmation[res.confirmation] = _merge(by_confirmation.get(res.confirmation), res)
+            for st in result.stats:
+                by_period[(st.start, st.end)] = st
         self.reservations = sorted(by_confirmation.values(), key=lambda r: (r.arrival, r.guest_name))
+        self.stats = sorted(by_period.values(), key=lambda st: (st.start, st.end))
 
     # ---- front-desk lists ---------------------------------------------
 
@@ -150,6 +157,18 @@ class Performance:
     def revpar(self) -> float | None:
         avail = self.rooms_available
         return self.room_revenue / avail if avail else None
+
+
+def _merge(old: Reservation | None, new: Reservation) -> Reservation:
+    """Newer exports win, except that a plain 'reserved' row (e.g. from a future-reservations
+    report) never downgrades a guest already known to be checked in or out."""
+    if old is None:
+        return new
+    if new.status == Status.RESERVED and old.status in (Status.CHECKED_IN, Status.CHECKED_OUT):
+        new.status = old.status
+        new.room_number = new.room_number or old.room_number
+        new.rate = new.rate if new.rate is not None else old.rate
+    return new
 
 
 def load_property(path: Path) -> Property:

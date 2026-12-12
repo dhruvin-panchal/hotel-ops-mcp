@@ -141,3 +141,76 @@ def test_sample_csv_parses():
     name, reservations = parse_file(SAMPLE / "reservations.csv")
     assert name == "generic"
     assert len(reservations) > 1000
+
+
+# ---- choiceADVANTAGE ---------------------------------------------------------
+
+CHOICE = Path(__file__).parent / "fixtures" / "choice-advantage"
+
+
+def test_choice_advantage_files_are_recognised():
+    store = Store.load(CHOICE)
+    parsers = {f.name: f.parser for f in store.files}
+    assert parsers == {
+        "hotel-statistics.csv": "choice_advantage_hotel_statistics",
+        "in-house-list.csv": "choice_advantage_in_house",
+        "future-reservations.csv": "choice_advantage_future_reservations",
+    }
+
+
+def test_choice_in_house_fields():
+    from hotel_ops_mcp.parsers.choice_advantage import ChoiceAdvantageInHouse
+
+    res = {r.confirmation: r for r in ChoiceAdvantageInHouse().parse(CHOICE / "in-house-list.csv")}
+    avery = res["9000000001"]
+    assert avery.guest_name == "Avery Alder"
+    assert avery.arrival == date(2026, 3, 5) and avery.departure == date(2026, 3, 7)
+    assert avery.room_number == "104" and avery.room_type == "KNE1"
+    assert avery.rate == 119.0 and avery.rate_code == "BAR"
+    assert avery.source == "DIRECT" and avery.market == "LEIS"
+    assert avery.status is Status.CHECKED_IN
+    assert res["9000000003"].guest_name == "Casey Cedar"  # "Last,First" without a space
+    assert res["9000000003"].rate_code == "SP2EXP"  # package marker * removed
+
+
+def test_choice_future_reservations_fields():
+    from hotel_ops_mcp.parsers.choice_advantage import ChoiceAdvantageFutureReservations
+
+    res = {r.confirmation: r for r in ChoiceAdvantageFutureReservations().parse(CHOICE / "future-reservations.csv")}
+    dana = res["9000000010"]
+    assert dana.arrival == date(2026, 3, 7) and dana.nights == 2
+    assert dana.rate == 129.0 and dana.room_type == "KNDA" and dana.source == "DIRECT"
+    assert res["9000000011"].rate is None  # "SRD" = rate varies by night
+    assert res["9000000011"].source == "CRS"
+
+
+def test_in_house_status_survives_future_reservations_export():
+    store = Store.load(CHOICE)
+    blake = next(r for r in store.reservations if r.confirmation == "9000000002")
+    assert blake.status is Status.CHECKED_IN and blake.room_number == "212"
+
+
+def test_choice_hotel_statistics():
+    store = Store.load(CHOICE)
+    assert len(store.stats) == 1
+    st = store.stats[0]
+    assert (st.start, st.end) == (date(2026, 3, 1), date(2026, 3, 7))
+    assert st.total_rooms == 700 and st.rooms_available == 686 and st.rooms_occupied == 480
+    assert st.occupancy == pytest.approx(0.6997)
+    assert st.adr == 118.5 and st.revpar == 82.57
+    assert st.room_revenue == 56643.0 and st.total_revenue == 56953.25
+    assert st.walk_ins == 12 and st.no_shows == 4
+    ly = st.last_year
+    assert ly is not None and ly.start == date(2025, 3, 1)
+    assert ly.total_rooms == 700 and ly.out_of_order == 21
+    assert ly.occupancy == pytest.approx(0.6333) and ly.revpar == 70.93
+
+
+def test_hotel_statistics_tool(monkeypatch):
+    from hotel_ops_mcp import server
+
+    monkeypatch.setenv("HOTEL_OPS_REPORTS_DIR", str(CHOICE))
+    monkeypatch.setattr(server, "_store", None)
+    text = asyncio.run(server.server.call_tool("hotel_statistics", {"start": "2026-03-03"})).content[0].text
+    assert "RevPAR: $82.57" in text and "vs last year" in text
+    assert "Occupancy (of rooms available to sell): 70.0% (+6.6 pts vs last year)" in text

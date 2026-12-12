@@ -9,7 +9,7 @@
 
 Hotel Ops MCP is a free, open-source [Model Context Protocol](https://modelcontextprotocol.io) server. You export reports from your property management system (PMS) into a folder, and the assistant gets tools to read them. No PMS API access, no vendor approval and no cloud service needed.
 
-**Status:** early (v0.1). Works with CSV and Excel reservation exports. Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
+**Status:** early (v0.2). Works with CSV and Excel reservation exports, and has built-in support for **choiceADVANTAGE** (used by Choice Hotels brands). Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
 
 ---
 
@@ -21,6 +21,7 @@ Hotel Ops MCP is a free, open-source [Model Context Protocol](https://modelconte
 | `late_arrivals` | Guests not yet arrived with an ETA after a given time |
 | `find_reservation` | Look up by guest name, confirmation number or room |
 | `performance` | Occupancy, ADR, RevPAR and room revenue for any date range, night by night |
+| `hotel_statistics` | Official occupancy, ADR, RevPAR and revenue from your PMS's statistics report, compared with last year |
 | `manager_report` | Tonight + month-to-date KPIs, arrivals/departures/stayovers, business mix, 7-night outlook |
 | `property_facts` | Your hotel's facts (rooms, amenities, policies, nearby) for RFPs and guest replies |
 | `report_status` / `reload_reports` | See what was loaded; re-read after a new export |
@@ -81,7 +82,21 @@ Restart Claude Desktop and ask: *"Using hotel-ops, give me today's manager's rep
 
 Each morning, export fresh reports into the same folder (overwriting or adding files is fine — the newest copy of each reservation wins), then ask Claude to *reload the reports*.
 
-## How it reads your files
+## Supported PMS reports
+
+### choiceADVANTAGE (Choice Hotels brands)
+
+In choiceADVANTAGE go to **Run → Reports**, open the report, tick **Generate report as .CSV file**, click **Submit**, and save the file into your reports folder:
+
+| Report | Gives the assistant |
+|---|---|
+| **In House List** | Who's staying tonight, with rooms, rates, sources and departure dates |
+| **Future Reservations** (set *From/To Arrival Date*, e.g. the next 30 days) | Upcoming arrivals and the on-the-books outlook |
+| **Hotel Statistics** (pick a date range, e.g. month to date) | Official occupancy, ADR, RevPAR and revenue, with last year's numbers |
+
+Every export is called `report.csv`, so save them with clearer names (`in-house.csv`, `future.csv`, `stats-mtd.csv`) or let them number themselves — the tool recognises each report by its columns. Re-export daily and replace the old files so cancellations drop off.
+
+### Any other PMS (generic reader)
 
 The built-in **generic parser** understands most reservation exports. It finds the header row even when the report has a title block above it, skips totals rows, and recognises common column names, such as:
 
@@ -97,7 +112,7 @@ If your PMS export isn't recognised, or needs special handling, you can add a pa
 
 ## Roadmap
 
-- Parsers for more PMS formats (Opera, Choice Advantage, Cloudbeds, Mews, RoomKey and others — contributions wanted)
+- Parsers for more PMS formats (Opera, Cloudbeds, Mews, RoomKey, Hilton OnQ and others — contributions wanted)
 - PDF report support
 - Night audit / financial report parsing (revenue by department, taxes, payments)
 - Pace and pickup reports compared with last year

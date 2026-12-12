@@ -43,11 +43,17 @@ def store() -> Store:
 
 def _coverage() -> str:
     s = store()
-    if not s.reservations:
-        return "No reservations loaded."
-    first = min(r.arrival for r in s.reservations)
-    last = max(r.departure for r in s.reservations)
-    return f"{len(s.reservations)} reservations covering {first:%m/%d/%Y} to {last:%m/%d/%Y}."
+    parts = []
+    if s.reservations:
+        first = min(r.arrival for r in s.reservations)
+        last = max(r.departure for r in s.reservations)
+        parts.append(f"{len(s.reservations)} reservations covering {first:%m/%d/%Y} to {last:%m/%d/%Y}.")
+    else:
+        parts.append("No reservations loaded.")
+    if s.stats:
+        parts.append(f"{len(s.stats)} official statistics period(s), latest {s.stats[-1].start:%m/%d/%Y}"
+                     f"–{s.stats[-1].end:%m/%d/%Y}.")
+    return " ".join(parts)
 
 
 @server.tool()
@@ -60,6 +66,8 @@ def report_status() -> str:
             lines.append(f"- {f.name}: could not read ({f.error})")
         elif f.parser is None:
             lines.append(f"- {f.name}: format not recognised (no parser matched its columns)")
+        elif f.stats_periods:
+            lines.append(f"- {f.name}: official statistics via '{f.parser}' parser")
         else:
             lines.append(f"- {f.name}: {f.reservations} reservations via '{f.parser}' parser")
     if not s.files:
@@ -138,6 +146,25 @@ def performance(start: str, end: str = "") -> str:
             for n in perf.nights
         )
     return "\n".join(lines)
+
+
+@server.tool()
+def hotel_statistics(start: str = "", end: str = "") -> str:
+    """Official occupancy, ADR, RevPAR and revenue as reported by the PMS (e.g. the Hotel Statistics
+    report), compared with last year when available. With no dates, shows every period loaded;
+    with dates, shows the periods that overlap them. Prefer these over figures calculated from
+    reservation lists when both exist."""
+    s = store()
+    periods = s.stats
+    if start:
+        a = fmt.parse_day(start)
+        b = fmt.parse_day(end) if end else a
+        a, b = min(a, b), max(a, b)
+        periods = [p for p in periods if p.start <= b and p.end >= a]
+    if not periods:
+        return ("No official statistics loaded for those dates. Export the PMS statistics report "
+                "(for choiceADVANTAGE: Hotel Statistics with 'Generate report as .CSV file') into the reports folder.")
+    return "\n\n".join(fmt.hotel_stats_block(p) for p in periods)
 
 
 @server.tool()

@@ -1,0 +1,4 @@
+"Room","Account","VIP","Guest Name","Company","Group","Vehicle ID","Elite Status","Confirmation Notes","Arrive","Depart","Adults","Children","Type","Rate Code","Rate","GTD","Source","Market","Balance"
+"104","9000000001","","Alder, Avery","","","","Gold"," Late check-out requested ","03/05/26","03/07/26","2","0","KNE1","BAR","   119.00","VI","DIRECT","LEIS","(238.00)"
+"212","9000000002","","Birch, Blake","Example Co","","","","","03/06/26","03/08/26","1","0","QND1","LCORP","    99.00","DB","CRS","CORP","0.00"
+"315","9000000003","","Cedar,Casey","","","","Platinum","","03/06/26","03/07/26","2","1","QND2","SP2EXP*","   139.50","CA","WI","LEIS","(139.50)"
