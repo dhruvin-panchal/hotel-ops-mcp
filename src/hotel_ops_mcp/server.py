@@ -37,7 +37,9 @@ def store() -> Store:
                 "No reports folder set. Start the server with --reports <folder> "
                 "or set HOTEL_OPS_REPORTS_DIR."
             )
-        _store = Store.load(folder)
+        _store = Store.load(folder, inbox=os.environ.get("HOTEL_OPS_INBOX") or None)
+    else:
+        _store.refresh_if_changed()
     return _store
 
 
@@ -64,6 +66,8 @@ def report_status() -> str:
     for f in s.files:
         if f.error:
             lines.append(f"- {f.name}: could not read ({f.error})")
+        elif f.superseded:
+            lines.append(f"- {f.name}: older copy of '{f.parser}', ignored (a newer export is loaded)")
         elif f.parser is None:
             lines.append(f"- {f.name}: format not recognised (no parser matched its columns)")
         elif f.stats_periods:
@@ -72,13 +76,17 @@ def report_status() -> str:
             lines.append(f"- {f.name}: {f.reservations} reservations via '{f.parser}' parser")
     if not s.files:
         lines.append("- none (export CSV or Excel reports from your PMS into the folder)")
+    if s.imported:
+        lines.append("Just imported from the inbox: " + ", ".join(s.imported))
+    inbox = s._inbox()
+    lines.append(f"Inbox for new exports: {inbox}" if inbox else "Inbox: not set")
     lines.append(f"Guest names shown as: {fmt.name_mode()}")
     return "\n".join(lines)
 
 
 @server.tool()
 def reload_reports() -> str:
-    """Re-read the reports folder. Call this after new reports are exported."""
+    """Re-read the reports folder now. The tools also reload on their own when files change."""
     store().reload()
     return "Reloaded. " + _coverage()
 
@@ -207,6 +215,8 @@ def daily_manager_email(day: str = "today") -> str:
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="hotel-ops-mcp", description=__doc__.splitlines()[0])
     parser.add_argument("--reports", help="Folder of exported PMS reports (or set HOTEL_OPS_REPORTS_DIR)")
+    parser.add_argument("--inbox", help="Folder to pick up new hotel-ops-*.csv exports from, e.g. Downloads "
+                        "(or set [import] from = ... in hotel-ops.toml)")
     parser.add_argument("--guest-names", choices=fmt.NAME_MODES,
                         help="How to show guest names to the assistant (default: initials)")
     parser.add_argument("--check", action="store_true",
@@ -216,6 +226,8 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.reports:
         os.environ["HOTEL_OPS_REPORTS_DIR"] = args.reports
+    if args.inbox:
+        os.environ["HOTEL_OPS_INBOX"] = args.inbox
     if args.guest_names:
         os.environ["HOTEL_OPS_GUEST_NAMES"] = args.guest_names
 

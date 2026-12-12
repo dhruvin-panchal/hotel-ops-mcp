@@ -9,7 +9,7 @@
 
 Hotel Ops MCP is a free, open-source [Model Context Protocol](https://modelcontextprotocol.io) server. You export reports from your property management system (PMS) into a folder, and the assistant gets tools to read them. No PMS API access, no vendor approval and no cloud service needed.
 
-**Status:** early (v0.2). Works with CSV and Excel reservation exports, and has built-in support for **choiceADVANTAGE** (used by Choice Hotels brands). Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
+**Status:** early (v0.3). Works with CSV and Excel reservation exports, and has built-in support for **choiceADVANTAGE** (used by Choice Hotels brands). Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
 
 ---
 
@@ -80,7 +80,7 @@ Open Claude Desktop → **Settings → Developer → Edit Config** and add:
 
 Restart Claude Desktop and ask: *"Using hotel-ops, give me today's manager's report."*
 
-Each morning, export fresh reports into the same folder (overwriting or adding files is fine — the newest copy of each reservation wins), then ask Claude to *reload the reports*.
+Each morning, export fresh reports into the same folder. The tools notice new or changed files on their own; see [Hands-free daily updates](#hands-free-daily-updates) to automate even that.
 
 ## Supported PMS reports
 
@@ -95,6 +95,19 @@ In choiceADVANTAGE go to **Run → Reports**, open the report, tick **Generate r
 | **Hotel Statistics** (pick a date range, e.g. month to date) | Official occupancy, ADR, RevPAR and revenue, with last year's numbers |
 
 Every export is called `report.csv`, so save them with clearer names (`in-house.csv`, `future.csv`, `stats-mtd.csv`) or let them number themselves — the tool recognises each report by its columns. Re-export daily and replace the old files so cancellations drop off.
+
+### Hands-free daily updates
+
+Add this to `hotel-ops.toml` and the tools pick up new exports by themselves:
+
+```toml
+[import]
+from = "~/Downloads"
+```
+
+Any file named `hotel-ops-*.csv` (for example `hotel-ops-in-house.csv`) that lands in that folder is moved into your reports folder, replacing yesterday's copy, and the data reloads on the next question — no "reload" needed. For snapshot reports like the In House List and Future Reservations, only the newest export is used, so checked-out guests and cancelled bookings drop off automatically.
+
+Pair this with any tool that saves the exports each morning under those names (a browser automation, a scheduled AI agent, or a PMS that emails reports), and the assistant always has today's data.
 
 ### Any other PMS (generic reader)
 

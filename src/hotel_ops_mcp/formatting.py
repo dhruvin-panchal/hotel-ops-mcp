@@ -147,6 +147,8 @@ def property_facts(store: Store) -> str:
     if prop.check_out_time:
         lines.append(f"Check-out: {prop.check_out_time}")
     for key, value in prop.facts.items():
+        if key == "import":
+            continue
         label = key.replace("_", " ").capitalize()
         if isinstance(value, dict):
             lines.append(f"{label}:")

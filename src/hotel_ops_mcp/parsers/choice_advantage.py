@@ -46,6 +46,7 @@ class ChoiceAdvantageInHouse:
     """The In House List report (reportId 30) exported as CSV."""
 
     name = "choice_advantage_in_house"
+    snapshot = True  # only the newest export is used
     _required = {"room", "account", "guest name", "arrive", "depart", "rate code", "gtd", "balance"}
 
     def can_parse(self, path: Path, headers: list[str]) -> bool:
@@ -84,6 +85,7 @@ class ChoiceAdvantageFutureReservations:
     """The Future Reservations report (reportId 117) exported as CSV."""
 
     name = "choice_advantage_future_reservations"
+    snapshot = True
     _required = {"account", "guest name", "arrival", "departure", "rate plan package", "room rate", "guarantee"}
 
     def can_parse(self, path: Path, headers: list[str]) -> bool:

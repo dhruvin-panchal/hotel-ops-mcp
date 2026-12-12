@@ -214,3 +214,54 @@ def test_hotel_statistics_tool(monkeypatch):
     text = asyncio.run(server.server.call_tool("hotel_statistics", {"start": "2026-03-03"})).content[0].text
     assert "RevPAR: $82.57" in text and "vs last year" in text
     assert "Occupancy (of rooms available to sell): 70.0% (+6.6 pts vs last year)" in text
+
+
+# ---- automation: inbox, snapshots, auto-reload -------------------------------
+
+def _copy(src: Path, dst: Path, mtime: float) -> Path:
+    import os
+    import shutil
+
+    shutil.copy(src, dst)
+    os.utime(dst, (mtime, mtime))
+    return dst
+
+
+def test_inbox_exports_are_imported_and_replace_old_copies(tmp_path: Path):
+    reports, inbox = tmp_path / "reports", tmp_path / "Downloads"
+    reports.mkdir(); inbox.mkdir()
+    (reports / "hotel-ops.toml").write_text(f'[property]\nname = "T"\n\n[import]\nfrom = "{inbox.as_posix()}"\n')
+    _copy(CHOICE / "in-house-list.csv", reports / "hotel-ops-in-house.csv", 1000)
+    _copy(CHOICE / "in-house-list.csv", inbox / "hotel-ops-in-house.csv", 2000)
+    (inbox / "unrelated.csv").write_text("a,b,c\n1,2,3\n")
+    store = Store.load(reports)
+    assert store.imported == ["hotel-ops-in-house.csv"]
+    assert not (inbox / "hotel-ops-in-house.csv").exists()
+    assert (inbox / "unrelated.csv").exists()  # only hotel-ops-* files are taken
+    assert [f.name for f in store.files] == ["hotel-ops-in-house.csv"]
+
+
+def test_only_newest_snapshot_report_is_used(tmp_path: Path):
+    old = _copy(CHOICE / "in-house-list.csv", tmp_path / "report (1).csv", 1000)
+    # the newer in-house export no longer has guest 9000000001 (checked out)
+    lines = (CHOICE / "in-house-list.csv").read_text().splitlines()
+    newer = tmp_path / "hotel-ops-in-house.csv"
+    newer.write_text("\n".join(l for l in lines if "9000000001" not in l) + "\n")
+    import os
+    os.utime(newer, (2000, 2000))
+    store = Store.load(tmp_path)
+    assert {r.confirmation for r in store.reservations} == {"9000000002", "9000000003"}
+    assert next(f for f in store.files if f.name == old.name).superseded
+
+
+def test_store_reloads_when_files_change(tmp_path: Path):
+    import os
+
+    store = Store.load(tmp_path)
+    assert store.reservations == []
+    assert store.refresh_if_changed() is False
+    dst = _copy(CHOICE / "future-reservations.csv", tmp_path / "hotel-ops-future.csv", 3000)
+    assert store.refresh_if_changed() is True
+    assert len(store.reservations) == 3
+    os.utime(dst, (3000, 3000))
+    assert store.refresh_if_changed() is False
