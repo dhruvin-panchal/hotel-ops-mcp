@@ -1,0 +1,1761 @@
+Example Inn & Suites
+Reservation List — synthetic demo data
+
+Conf #,Guest Name,Arrival,Departure,Status,Room,Room Type,Rate,ETA,Source,Adults
+EX101043,"Alder, Logan",12/01/2026,12/04/2026,Checked Out,,King Suite,$173.53,11:30 PM,Brand.com,2
+EX101226,"Birch, Avery",12/01/2026,12/03/2026,Checked Out,,Queen Queen,$137.47,2:30 PM,Brand.com,1
+EX101343,"Birch, Drew",12/01/2026,12/02/2026,Checked Out,,King,$145.99,5:00 PM,OTA - Booking.com,1
+EX100920,"Birch, Emerson",12/01/2026,12/05/2026,Checked Out,,Queen Queen,$158.29,8:00 PM,Walk-in,3
+EX101555,"Birch, Hayden",12/01/2026,12/02/2026,Checked Out,,King,$118.35,3:30 PM,OTA - Expedia,1
+EX101469,"Birch, Rowan",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$127.54,10:30 PM,OTA - Booking.com,1
+EX101563,"Cedar, Quinn",12/01/2026,12/03/2026,Cancelled,,King,$136.56,2:00 PM,Brand.com,2
+EX100535,"Cedar, Skyler",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$159.70,4:00 PM,Brand.com,2
+EX101032,"Cedar, Taylor",12/01/2026,12/04/2026,Checked Out,,King,$144.62,4:00 PM,OTA - Expedia,1
+EX100947,"Dalton, Morgan",12/01/2026,12/03/2026,Checked Out,,King,$129.91,4:30 PM,OTA - Booking.com,2
+EX101183,"Dalton, Parker",12/01/2026,12/04/2026,Checked Out,,Queen Queen,$143.30,4:30 PM,AAA/Senior,2
+EX101541,"Fairfax, Parker",12/01/2026,12/05/2026,Checked Out,,Queen Queen,$129.74,4:30 PM,Group,2
+EX101200,"Fairfax, Taylor",12/01/2026,12/02/2026,Checked Out,,King Suite,$173.97,7:00 PM,AAA/Senior,1
+EX100730,"Garrow, Drew",12/01/2026,12/02/2026,Checked Out,,King,$124.64,3:00 PM,OTA - Expedia,2
+EX101636,"Hollis, Jamie",12/01/2026,12/02/2026,Checked Out,,King,$133.57,9:30 PM,Brand.com,1
+EX100556,"Hollis, Quinn",12/01/2026,12/04/2026,Checked Out,,Queen Queen,$152.70,3:00 PM,OTA - Booking.com,2
+EX100885,"Hollis, Sawyer",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$132.99,5:00 PM,OTA - Expedia,2
+EX101710,"Ingram, Casey",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$128.30,4:00 PM,Walk-in,2
+EX100719,"Ingram, Drew",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$129.02,5:00 PM,Group,2
+EX101346,"Juniper, Avery",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$154.33,3:30 PM,Brand.com,1
+EX101431,"Juniper, Rowan",12/01/2026,12/04/2026,Checked Out,,Queen Queen,$141.60,8:30 PM,Corporate,1
+EX100602,"Kessler, Drew",12/01/2026,12/04/2026,Checked Out,,King,$130.89,2:30 PM,OTA - Expedia,3
+EX101382,"Kessler, Jamie",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$144.95,3:30 PM,OTA - Expedia,3
+EX100573,"Kessler, Quinn",12/01/2026,12/03/2026,Checked Out,,King Suite,$178.79,4:00 PM,OTA - Expedia,1
+EX100207,"Larkin, Avery",12/01/2026,12/05/2026,Checked Out,,King,$142.01,4:30 PM,OTA - Expedia,1
+EX100065,"Larkin, Harper",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$139.45,7:00 PM,AAA/Senior,1
+EX100001,"Larkin, Jamie",12/01/2026,12/03/2026,Checked Out,,King,$115.52,3:30 PM,Group,2
+EX101026,"Larkin, Morgan",12/01/2026,12/02/2026,Checked Out,,King,$120.79,3:30 PM,Group,3
+EX101684,"Larkin, Reese",12/01/2026,12/05/2026,Checked Out,,King,$138.43,6:30 PM,Brand.com,1
+EX100286,"Merritt, Morgan",12/01/2026,12/02/2026,Checked Out,,King Suite,$189.64,7:30 PM,Brand.com,3
+EX101466,"Norwood, Casey",12/01/2026,12/02/2026,Checked Out,,King Suite,$140.73,8:00 PM,Group,2
+EX101705,"Norwood, Elliot",12/01/2026,12/05/2026,Checked Out,,Queen Queen,$139.38,5:00 PM,Brand.com,2
+EX100649,"Norwood, Jordan",12/01/2026,12/02/2026,Checked Out,,King,$140.52,3:30 PM,OTA - Expedia,1
+EX101104,"Norwood, Riley",12/01/2026,12/03/2026,Checked Out,,Queen Queen,$128.50,2:00 PM,Corporate,2
+EX100739,"Oakley, Elliot",12/01/2026,12/03/2026,Checked Out,,Queen Queen,$136.49,3:00 PM,OTA - Booking.com,2
+EX100090,"Oakley, Emerson",12/01/2026,12/04/2026,Checked Out,,Queen Queen,$135.85,8:30 PM,Brand.com,3
+EX101134,"Oakley, Taylor",12/01/2026,12/05/2026,Checked Out,,King Suite,$179.89,9:00 PM,OTA - Expedia,3
+EX100541,"Prescott, Emerson",12/01/2026,12/03/2026,Checked Out,,King,$148.13,8:30 PM,Walk-in,1
+EX100558,"Prescott, Reese",12/01/2026,12/02/2026,Checked Out,,King,$126.99,8:00 PM,OTA - Expedia,1
+EX101174,"Prescott, Taylor",12/01/2026,12/02/2026,Checked Out,,King,$131.18,3:30 PM,Brand.com,1
+EX100593,"Quimby, Morgan",12/01/2026,12/03/2026,Checked Out,,King,$147.41,11:00 PM,Brand.com,2
+EX101157,"Quimby, Quinn",12/01/2026,12/02/2026,Checked Out,,ADA King,$121.94,5:30 PM,Brand.com,2
+EX100481,"Quimby, Rowan",12/01/2026,12/05/2026,Checked Out,,King,$99.45,4:30 PM,Group,3
+EX100995,"Quimby, Rowan",12/01/2026,12/03/2026,Checked Out,,Queen Queen,$141.14,9:30 PM,Corporate,3
+EX100131,"Redfern, Casey",12/01/2026,12/02/2026,Checked Out,,King,$119.40,10:00 PM,OTA - Booking.com,2
+EX101558,"Redfern, Jordan",12/01/2026,12/02/2026,Checked Out,,Queen Queen,$130.32,10:00 PM,Brand.com,2
+EX101178,"Redfern, Taylor",12/01/2026,12/03/2026,Checked Out,,King Suite,$163.02,3:30 PM,Brand.com,1
+EX101085,"Sterling, Drew",12/01/2026,12/02/2026,Checked Out,,King,$120.33,6:30 PM,OTA - Expedia,2
+EX101747,"Sterling, Jordan",12/01/2026,12/02/2026,Checked Out,,King,$142.59,3:30 PM,Brand.com,3
+EX100478,"Thorne, Kendall",12/01/2026,12/05/2026,Checked Out,,Queen Queen,$153.89,6:30 PM,Corporate,3
+EX101724,"Thorne, Quinn",12/01/2026,12/03/2026,Checked Out,,Queen Queen,$128.78,3:00 PM,Brand.com,2
+EX100707,"Alder, Taylor",12/02/2026,12/03/2026,Cancelled,,Queen Queen,$156.66,8:30 PM,Brand.com,1
+EX100015,"Birch, Drew",12/02/2026,12/05/2026,Checked Out,,ADA King,$139.45,11:00 PM,Brand.com,2
+EX100021,"Garrow, Avery",12/02/2026,12/06/2026,Checked Out,,King,$127.01,7:00 PM,OTA - Expedia,2
+EX100797,"Hollis, Jordan",12/02/2026,12/03/2026,Checked Out,,King,$124.59,6:30 PM,OTA - Expedia,2
+EX100808,"Hollis, Quinn",12/02/2026,12/05/2026,Checked Out,,Queen Queen,$141.89,3:30 PM,Corporate,1
+EX101258,"Hollis, Skyler",12/02/2026,12/06/2026,Checked Out,,King,$143.02,5:00 PM,Brand.com,2
+EX100637,"Ingram, Sawyer",12/02/2026,12/04/2026,Checked Out,,King,$127.18,5:30 PM,OTA - Expedia,1
+EX101103,"Juniper, Jordan",12/02/2026,12/05/2026,Checked Out,,Queen Queen,$154.84,3:30 PM,OTA - Expedia,3
+EX101723,"Juniper, Jordan",12/02/2026,12/03/2026,Checked Out,,Queen Queen,$143.01,5:00 PM,OTA - Expedia,2
+EX100941,"Juniper, Kendall",12/02/2026,12/03/2026,Checked Out,,Queen Queen,$150.90,8:00 PM,Brand.com,1
+EX100351,"Juniper, Riley",12/02/2026,12/03/2026,Checked Out,,Queen Queen,$129.52,9:00 PM,OTA - Expedia,2
+EX101471,"Larkin, Parker",12/02/2026,12/03/2026,Checked Out,,King,$148.31,10:00 PM,OTA - Expedia,2
+EX101713,"Merritt, Elliot",12/02/2026,12/04/2026,Checked Out,,King,$141.42,7:00 PM,Corporate,3
+EX101011,"Merritt, Harper",12/02/2026,12/04/2026,Checked Out,,Queen Queen,$150.72,7:30 PM,OTA - Expedia,1
+EX100621,"Merritt, Quinn",12/02/2026,12/03/2026,Checked Out,,King,$132.44,8:30 PM,Brand.com,1
+EX100820,"Norwood, Taylor",12/02/2026,12/03/2026,Checked Out,,ADA King,$116.56,11:30 PM,Walk-in,1
+EX101593,"Prescott, Emerson",12/02/2026,12/03/2026,Checked Out,,Queen Queen,$159.26,3:00 PM,OTA - Expedia,3
+EX100965,"Quimby, Elliot",12/02/2026,12/05/2026,Checked Out,,Queen Queen,$134.58,8:00 PM,Brand.com,1
+EX101444,"Quimby, Quinn",12/02/2026,12/03/2026,Checked Out,,King,$128.41,8:30 PM,Brand.com,1
+EX100230,"Redfern, Jordan",12/02/2026,12/03/2026,Cancelled,,King,$147.04,7:30 PM,OTA - Booking.com,1
+EX100032,"Sterling, Jordan",12/02/2026,12/04/2026,Checked Out,,Queen Queen,$153.85,3:30 PM,Brand.com,2
+EX101361,"Sterling, Rowan",12/02/2026,12/05/2026,Checked Out,,Queen Queen,$157.08,9:00 PM,OTA - Expedia,1
+EX101740,"Thorne, Drew",12/02/2026,12/03/2026,Checked Out,,Queen Queen,$143.64,6:00 PM,Brand.com,2
+EX101706,"Thorne, Hayden",12/02/2026,12/05/2026,Checked Out,,Queen Queen,$130.52,5:30 PM,Brand.com,1
+EX101118,"Thorne, Sawyer",12/02/2026,12/03/2026,Checked Out,,King,$118.82,9:00 PM,OTA - Booking.com,2
+EX100036,"Alder, Emerson",12/03/2026,12/04/2026,Checked Out,,Queen Queen,$138.01,7:00 PM,Corporate,3
+EX101268,"Alder, Jamie",12/03/2026,12/06/2026,Checked Out,,King,$145.83,2:00 PM,OTA - Booking.com,1
+EX100897,"Birch, Avery",12/03/2026,12/05/2026,Checked Out,,King,$147.08,11:30 PM,Brand.com,1
+EX100052,"Birch, Kendall",12/03/2026,12/05/2026,Checked Out,,King,$142.61,7:00 PM,Walk-in,1
+EX101146,"Birch, Parker",12/03/2026,12/05/2026,Checked Out,,King,$146.86,2:00 PM,OTA - Expedia,2
+EX100174,"Cedar, Elliot",12/03/2026,12/04/2026,Checked Out,,King,$138.10,11:30 PM,OTA - Booking.com,1
+EX100150,"Cedar, Skyler",12/03/2026,12/07/2026,Checked Out,,King,$147.31,3:00 PM,Brand.com,1
+EX100369,"Cedar, Taylor",12/03/2026,12/05/2026,Checked Out,,King,$128.78,6:00 PM,Brand.com,2
+EX101377,"Dalton, Elliot",12/03/2026,12/05/2026,Checked Out,,King,$125.12,6:30 PM,Brand.com,1
+EX100655,"Ellery, Elliot",12/03/2026,12/05/2026,Checked Out,,King,$126.00,8:30 PM,Group,1
+EX101000,"Ellery, Skyler",12/03/2026,12/04/2026,Checked Out,,Queen Queen,$157.43,11:30 PM,Brand.com,3
+EX100553,"Garrow, Drew",12/03/2026,12/05/2026,Checked Out,,Queen Queen,$131.22,3:00 PM,OTA - Expedia,2
+EX100976,"Garrow, Riley",12/03/2026,12/04/2026,Checked Out,,King,$142.01,2:30 PM,OTA - Expedia,3
+EX100433,"Hollis, Kendall",12/03/2026,12/07/2026,Checked Out,,King Suite,$183.88,10:00 PM,Brand.com,2
+EX101080,"Ingram, Hayden",12/03/2026,12/04/2026,Checked Out,,King,$119.04,4:30 PM,OTA - Expedia,1
+EX100817,"Kessler, Rowan",12/03/2026,12/07/2026,Checked Out,,Queen Queen,$135.89,8:30 PM,Brand.com,2
+EX100774,"Larkin, Rowan",12/03/2026,12/05/2026,Checked Out,,King Suite,$160.27,4:30 PM,OTA - Booking.com,2
+EX101468,"Merritt, Reese",12/03/2026,12/04/2026,Checked Out,,King,$119.14,2:30 PM,Group,2
+EX100188,"Merritt, Skyler",12/03/2026,12/04/2026,Checked Out,,Queen Queen,$139.80,9:00 PM,OTA - Expedia,2
+EX101743,"Merritt, Skyler",12/03/2026,12/06/2026,Checked Out,,King,$119.31,5:00 PM,Corporate,1
+EX101132,"Norwood, Rowan",12/03/2026,12/04/2026,Checked Out,,Queen Queen,$136.65,8:00 PM,OTA - Expedia,2
+EX101022,"Oakley, Rowan",12/03/2026,12/04/2026,Checked Out,,King,$126.15,4:00 PM,AAA/Senior,2
+EX101166,"Oakley, Rowan",12/03/2026,12/05/2026,Checked Out,,Queen Queen,$157.79,9:30 PM,Brand.com,1
+EX101474,"Alder, Jamie",12/04/2026,12/06/2026,Checked Out,,King,$163.12,3:00 PM,OTA - Expedia,2
+EX100648,"Alder, Kendall",12/04/2026,12/06/2026,Checked Out,,King,$169.07,2:00 PM,Walk-in,1
+EX101598,"Birch, Morgan",12/04/2026,12/05/2026,Checked Out,,King,$146.75,8:00 PM,OTA - Expedia,1
+EX100425,"Birch, Quinn",12/04/2026,12/08/2026,Checked Out,,King,$177.96,4:00 PM,OTA - Expedia,3
+EX101216,"Cedar, Parker",12/04/2026,12/05/2026,Checked Out,,Queen Queen,$155.90,8:30 PM,Brand.com,1
+EX101015,"Cedar, Skyler",12/04/2026,12/07/2026,Checked Out,,King,$156.05,7:00 PM,OTA - Booking.com,3
+EX100106,"Ellery, Avery",12/04/2026,12/07/2026,Checked Out,,King,$146.28,9:30 PM,Corporate,1
+EX101067,"Fairfax, Morgan",12/04/2026,12/05/2026,Checked Out,,King,$159.25,6:30 PM,Walk-in,1
+EX100651,"Fairfax, Rowan",12/04/2026,12/06/2026,Checked Out,,King,$153.45,8:00 PM,Brand.com,1
+EX100765,"Fairfax, Rowan",12/04/2026,12/06/2026,Checked Out,,Queen Queen,$162.86,8:30 PM,Walk-in,1
+EX100616,"Garrow, Avery",12/04/2026,12/08/2026,Checked Out,,Queen Queen,$182.22,7:30 PM,Walk-in,2
+EX101055,"Hollis, Casey",12/04/2026,12/07/2026,Cancelled,,Queen Queen,$154.50,3:00 PM,Group,2
+EX100498,"Hollis, Morgan",12/04/2026,12/05/2026,Checked Out,,King,$182.39,8:00 PM,OTA - Expedia,2
+EX101327,"Hollis, Parker",12/04/2026,12/05/2026,Checked Out,,Queen Queen,$176.52,7:00 PM,OTA - Booking.com,1
+EX100028,"Ingram, Emerson",12/04/2026,12/05/2026,Checked Out,,King,$167.62,5:30 PM,AAA/Senior,1
+EX100167,"Ingram, Rowan",12/04/2026,12/05/2026,Checked Out,,King,$127.99,3:30 PM,Group,3
+EX101215,"Juniper, Emerson",12/04/2026,12/06/2026,Checked Out,,Queen Queen,$186.66,11:00 PM,OTA - Booking.com,2
+EX100691,"Juniper, Hayden",12/04/2026,12/06/2026,Checked Out,,Queen Queen,$187.95,11:30 PM,Walk-in,1
+EX101644,"Kessler, Casey",12/04/2026,12/05/2026,Checked Out,,ADA King,$150.76,9:00 PM,Walk-in,2
+EX100507,"Kessler, Harper",12/04/2026,12/05/2026,Checked Out,,King,$131.89,3:00 PM,Group,2
+EX100054,"Kessler, Morgan",12/04/2026,12/05/2026,Checked Out,,Queen Queen,$169.56,2:30 PM,Corporate,1
+EX101286,"Kessler, Parker",12/04/2026,12/05/2026,Checked Out,,ADA King,$172.21,4:00 PM,Brand.com,2
+EX101006,"Kessler, Reese",12/04/2026,12/06/2026,Checked Out,,ADA King,$166.63,10:00 PM,OTA - Expedia,1
+EX100122,"Larkin, Casey",12/04/2026,12/05/2026,Checked Out,,Queen Queen,$194.84,3:30 PM,Brand.com,1
+EX100130,"Merritt, Skyler",12/04/2026,12/08/2026,Checked Out,,King,$168.51,3:00 PM,OTA - Booking.com,2
+EX100815,"Norwood, Parker",12/04/2026,12/05/2026,Checked Out,,Queen Queen,$156.75,10:30 PM,OTA - Expedia,1
+EX100385,"Oakley, Morgan",12/04/2026,12/08/2026,Checked Out,,King,$149.41,10:30 PM,Corporate,2
+EX101699,"Prescott, Morgan",12/04/2026,12/07/2026,Checked Out,,ADA King,$158.46,5:30 PM,AAA/Senior,2
+EX101559,"Prescott, Quinn",12/04/2026,12/05/2026,Checked Out,,King,$179.89,3:30 PM,OTA - Booking.com,2
+EX100674,"Prescott, Sawyer",12/04/2026,12/06/2026,Checked Out,,King,$174.10,8:00 PM,Corporate,1
+EX101599,"Quimby, Taylor",12/04/2026,12/05/2026,Checked Out,,Queen Queen,$193.61,3:30 PM,OTA - Booking.com,1
+EX101746,"Thorne, Quinn",12/04/2026,12/07/2026,Checked Out,,Queen Queen,$161.43,4:30 PM,Walk-in,2
+EX101330,"Thorne, Sawyer",12/04/2026,12/05/2026,Checked Out,,King Suite,$242.17,6:00 PM,Brand.com,1
+EX101086,"Thorne, Skyler",12/04/2026,12/08/2026,Checked Out,,Queen Queen,$144.95,3:30 PM,Group,1
+EX100387,"Alder, Hayden",12/05/2026,12/06/2026,Checked Out,,King,$169.06,2:00 PM,Brand.com,2
+EX100613,"Alder, Jamie",12/05/2026,12/06/2026,Checked Out,,Queen Queen,$164.75,2:00 PM,OTA - Expedia,3
+EX100695,"Alder, Reese",12/05/2026,12/08/2026,Checked Out,,King,$180.01,3:30 PM,Brand.com,1
+EX100158,"Birch, Elliot",12/05/2026,12/08/2026,Checked Out,,King,$153.82,5:00 PM,OTA - Booking.com,2
+EX100958,"Cedar, Drew",12/05/2026,12/08/2026,Checked Out,,Queen Queen,$165.94,11:00 PM,OTA - Booking.com,1
+EX100383,"Cedar, Jordan",12/05/2026,12/06/2026,Checked Out,,Queen Queen,$160.49,11:00 PM,Brand.com,1
+EX101261,"Dalton, Taylor",12/05/2026,12/07/2026,Checked Out,,Queen Queen,$168.63,4:30 PM,Brand.com,1
+EX101669,"Ellery, Harper",12/05/2026,12/08/2026,Checked Out,,Queen Queen,$174.43,5:00 PM,OTA - Expedia,2
+EX100191,"Ellery, Rowan",12/05/2026,12/08/2026,Checked Out,,King Suite,$203.47,5:00 PM,Brand.com,2
+EX100886,"Fairfax, Avery",12/05/2026,12/07/2026,Checked Out,,Queen Queen,$194.78,8:00 PM,OTA - Expedia,1
+EX101051,"Fairfax, Parker",12/05/2026,12/07/2026,Checked Out,,Queen Queen,$163.85,3:30 PM,OTA - Booking.com,1
+EX100970,"Fairfax, Skyler",12/05/2026,12/06/2026,Checked Out,,King,$154.16,6:30 PM,OTA - Booking.com,1
+EX100519,"Garrow, Sawyer",12/05/2026,12/06/2026,Checked Out,,King,$172.67,3:30 PM,Brand.com,2
+EX101251,"Hollis, Jordan",12/05/2026,12/06/2026,Checked Out,,Queen Queen,$164.25,3:30 PM,OTA - Expedia,1
+EX100334,"Ingram, Elliot",12/05/2026,12/06/2026,Checked Out,,King Suite,$207.21,5:00 PM,Group,2
+EX101672,"Ingram, Elliot",12/05/2026,12/09/2026,Checked Out,,Queen Queen,$169.99,8:00 PM,OTA - Booking.com,2
+EX100487,"Ingram, Quinn",12/05/2026,12/06/2026,Checked Out,,King,$174.70,5:30 PM,AAA/Senior,1
+EX100732,"Juniper, Hayden",12/05/2026,12/07/2026,Checked Out,,King,$181.18,5:30 PM,OTA - Booking.com,2
+EX101360,"Juniper, Kendall",12/05/2026,12/06/2026,Checked Out,,King,$180.83,11:00 PM,Brand.com,1
+EX100292,"Larkin, Harper",12/05/2026,12/08/2026,Checked Out,,Queen Queen,$197.07,10:00 PM,Brand.com,1
+EX100078,"Merritt, Casey",12/05/2026,12/09/2026,Checked Out,,Queen Queen,$189.65,9:00 PM,OTA - Expedia,1
+EX101701,"Merritt, Jamie",12/05/2026,12/09/2026,Checked Out,,King,$152.39,5:00 PM,AAA/Senior,3
+EX101709,"Merritt, Parker",12/05/2026,12/06/2026,Checked Out,,King,$182.61,8:00 PM,OTA - Booking.com,2
+EX100012,"Norwood, Drew",12/05/2026,12/08/2026,Checked Out,,King,$149.04,10:30 PM,Brand.com,2
+EX100056,"Norwood, Skyler",12/05/2026,12/06/2026,Checked Out,,King,$151.25,6:30 PM,Corporate,1
+EX101017,"Oakley, Casey",12/05/2026,12/06/2026,Checked Out,,Queen Queen,$160.33,4:00 PM,OTA - Expedia,1
+EX101640,"Oakley, Morgan",12/05/2026,12/06/2026,Checked Out,,King,$138.57,7:00 PM,Group,3
+EX100802,"Prescott, Casey",12/05/2026,12/07/2026,Checked Out,,King,$181.97,2:30 PM,Corporate,2
+EX100892,"Prescott, Drew",12/05/2026,12/07/2026,Checked Out,,King,$142.94,11:30 PM,Group,1
+EX100162,"Prescott, Elliot",12/05/2026,12/09/2026,Checked Out,,King,$162.91,3:00 PM,Corporate,1
+EX100671,"Quimby, Casey",12/05/2026,12/09/2026,Checked Out,,King,$174.46,2:30 PM,Corporate,2
+EX100439,"Quimby, Morgan",12/05/2026,12/07/2026,Cancelled,,Queen Queen,$182.29,6:30 PM,Corporate,2
+EX100935,"Sterling, Morgan",12/05/2026,12/06/2026,Checked Out,,King,$152.01,10:30 PM,OTA - Expedia,1
+EX101751,"Sterling, Taylor",12/05/2026,12/08/2026,Checked Out,,Queen Queen,$175.78,6:30 PM,Brand.com,2
+EX100902,"Thorne, Drew",12/05/2026,12/06/2026,Checked Out,,King,$171.55,6:30 PM,Brand.com,2
+EX100029,"Thorne, Taylor",12/05/2026,12/06/2026,Checked Out,,Queen Queen,$155.96,3:00 PM,Brand.com,2
+EX101299,"Thorne, Taylor",12/05/2026,12/08/2026,Checked Out,,King Suite,$203.89,10:30 PM,Brand.com,3
+EX100589,"Cedar, Parker",12/06/2026,12/07/2026,Checked Out,,Queen Queen,$138.69,2:00 PM,Brand.com,2
+EX101021,"Fairfax, Casey",12/06/2026,12/08/2026,Checked Out,,Queen Queen,$133.35,11:00 PM,OTA - Expedia,2
+EX100456,"Fairfax, Quinn",12/06/2026,12/10/2026,Checked Out,,Queen Queen,$126.72,9:00 PM,AAA/Senior,3
+EX101491,"Hollis, Parker",12/06/2026,12/09/2026,Checked Out,,King,$124.40,7:00 PM,Brand.com,3
+EX101497,"Hollis, Taylor",12/06/2026,12/07/2026,Checked Out,,ADA King,$124.16,3:00 PM,OTA - Booking.com,2
+EX100699,"Ingram, Parker",12/06/2026,12/10/2026,Checked Out,,King Suite,$193.77,5:30 PM,OTA - Expedia,1
+EX101301,"Ingram, Parker",12/06/2026,12/07/2026,Checked Out,,Queen Queen,$156.13,9:00 PM,OTA - Expedia,1
+EX100587,"Juniper, Elliot",12/06/2026,12/10/2026,Checked Out,,ADA King,$136.70,7:30 PM,OTA - Expedia,1
+EX101490,"Kessler, Avery",12/06/2026,12/10/2026,Checked Out,,King,$136.15,7:00 PM,OTA - Expedia,2
+EX100704,"Kessler, Kendall",12/06/2026,12/08/2026,Checked Out,,King,$125.17,4:30 PM,Corporate,2
+EX100411,"Larkin, Drew",12/06/2026,12/07/2026,Checked Out,,King,$133.55,8:00 PM,OTA - Booking.com,2
+EX101546,"Merritt, Drew",12/06/2026,12/09/2026,Checked Out,,Queen Queen,$134.62,4:30 PM,OTA - Expedia,1
+EX100576,"Merritt, Jordan",12/06/2026,12/08/2026,Checked Out,,Queen Queen,$156.63,3:30 PM,Brand.com,1
+EX100104,"Merritt, Taylor",12/06/2026,12/08/2026,Checked Out,,King,$119.26,7:00 PM,OTA - Booking.com,2
+EX100152,"Norwood, Rowan",12/06/2026,12/07/2026,Checked Out,,King,$111.40,2:30 PM,Group,3
+EX101631,"Prescott, Elliot",12/06/2026,12/10/2026,Checked Out,,ADA King,$121.41,3:00 PM,OTA - Expedia,1
+EX100138,"Prescott, Quinn",12/06/2026,12/09/2026,Checked Out,,King Suite,$184.45,5:00 PM,OTA - Booking.com,3
+EX101217,"Prescott, Rowan",12/06/2026,12/10/2026,Checked Out,,King,$117.99,8:00 PM,OTA - Expedia,2
+EX101459,"Quimby, Casey",12/06/2026,12/08/2026,Checked Out,,Queen Queen,$159.88,3:30 PM,OTA - Expedia,3
+EX101266,"Sterling, Avery",12/06/2026,12/10/2026,Checked Out,,Queen Queen,$158.22,9:30 PM,OTA - Expedia,1
+EX100614,"Sterling, Kendall",12/06/2026,12/07/2026,Checked Out,,Queen Queen,$106.78,6:30 PM,Group,2
+EX100347,"Thorne, Jamie",12/06/2026,12/07/2026,Checked Out,,Queen Queen,$139.41,9:00 PM,Brand.com,1
+EX100400,"Alder, Avery",12/07/2026,12/08/2026,Checked Out,,King,$137.90,3:30 PM,AAA/Senior,3
+EX101524,"Alder, Casey",12/07/2026,12/10/2026,Checked Out,,Queen Queen,$125.14,7:00 PM,Group,1
+EX100705,"Birch, Avery",12/07/2026,12/10/2026,Checked Out,,King Suite,$198.72,2:00 PM,Brand.com,3
+EX100742,"Birch, Sawyer",12/07/2026,12/08/2026,Checked Out,,King,$120.21,11:00 PM,Corporate,3
+EX100662,"Cedar, Avery",12/07/2026,12/08/2026,Checked Out,,King Suite,$175.07,7:30 PM,Corporate,2
+EX101020,"Dalton, Taylor",12/07/2026,12/10/2026,Checked Out,,King,$136.53,11:00 PM,Brand.com,1
+EX100708,"Fairfax, Parker",12/07/2026,12/10/2026,Checked Out,,King,$120.77,3:30 PM,OTA - Booking.com,2
+EX101430,"Garrow, Kendall",12/07/2026,12/09/2026,Checked Out,,Queen Queen,$135.85,2:00 PM,Brand.com,3
+EX101616,"Garrow, Kendall",12/07/2026,12/08/2026,Checked Out,,King,$126.86,5:30 PM,OTA - Expedia,1
+EX100284,"Juniper, Elliot",12/07/2026,12/09/2026,Checked Out,,Queen Queen,$126.00,6:00 PM,Group,2
+EX101438,"Kessler, Kendall",12/07/2026,12/08/2026,Checked Out,,Queen Queen,$137.18,11:30 PM,OTA - Booking.com,3
+EX101521,"Kessler, Reese",12/07/2026,12/08/2026,Checked Out,,King,$135.45,8:00 PM,OTA - Expedia,3
+EX101396,"Oakley, Taylor",12/07/2026,12/08/2026,Checked Out,,King Suite,$157.51,10:00 PM,Brand.com,1
+EX101750,"Prescott, Hayden",12/07/2026,12/11/2026,Checked Out,,King,$126.37,7:00 PM,OTA - Expedia,3
+EX100745,"Prescott, Morgan",12/07/2026,12/08/2026,Checked Out,,Queen Queen,$116.36,3:30 PM,Group,1
+EX100696,"Redfern, Casey",12/07/2026,12/09/2026,Checked Out,,Queen Queen,$135.62,8:30 PM,Group,1
+EX100305,"Redfern, Jordan",12/07/2026,12/09/2026,Checked Out,,Queen Queen,$140.55,7:30 PM,Brand.com,2
+EX100062,"Redfern, Kendall",12/07/2026,12/08/2026,Checked Out,,Queen Queen,$155.18,3:30 PM,Corporate,2
+EX101391,"Thorne, Morgan",12/07/2026,12/11/2026,Checked Out,,Queen Queen,$157.08,10:30 PM,Corporate,3
+EX101030,"Birch, Taylor",12/08/2026,12/12/2026,Checked Out,,King,$127.90,6:00 PM,Brand.com,2
+EX100915,"Dalton, Harper",12/08/2026,12/09/2026,Checked Out,,Queen Queen,$153.40,5:30 PM,Brand.com,2
+EX100853,"Dalton, Kendall",12/08/2026,12/12/2026,Checked Out,,King,$140.23,10:30 PM,Brand.com,2
+EX100930,"Dalton, Morgan",12/08/2026,12/09/2026,Checked Out,,Queen Queen,$147.91,8:00 PM,Corporate,2
+EX100377,"Ellery, Jamie",12/08/2026,12/10/2026,Checked Out,,ADA King,$142.78,6:00 PM,Corporate,2
+EX100281,"Fairfax, Reese",12/08/2026,12/11/2026,Checked Out,,King,$112.57,3:30 PM,Group,1
+EX100214,"Hollis, Casey",12/08/2026,12/09/2026,Checked Out,,King,$127.85,5:00 PM,Brand.com,2
+EX101289,"Hollis, Morgan",12/08/2026,12/10/2026,Checked Out,,King Suite,$163.24,7:30 PM,OTA - Expedia,1
+EX101433,"Hollis, Morgan",12/08/2026,12/09/2026,Checked Out,,King,$131.62,3:30 PM,Brand.com,1
+EX100890,"Ingram, Drew",12/08/2026,12/11/2026,Checked Out,,Queen Queen,$136.39,2:30 PM,Brand.com,3
+EX100594,"Ingram, Jordan",12/08/2026,12/09/2026,Checked Out,,King Suite,$160.96,8:00 PM,Brand.com,2
+EX101111,"Juniper, Morgan",12/08/2026,12/09/2026,Checked Out,,Queen Queen,$134.72,3:00 PM,OTA - Expedia,3
+EX100225,"Juniper, Skyler",12/08/2026,12/12/2026,Checked Out,,Queen Queen,$152.72,10:30 PM,AAA/Senior,1
+EX101754,"Kessler, Hayden",12/08/2026,12/12/2026,Checked Out,,Queen Queen,$129.56,3:30 PM,OTA - Expedia,1
+EX100531,"Larkin, Casey",12/08/2026,12/09/2026,Checked Out,,King,$120.91,2:30 PM,OTA - Expedia,2
+EX100837,"Larkin, Elliot",12/08/2026,12/09/2026,Checked Out,,King,$142.13,11:30 PM,Walk-in,1
+EX101365,"Larkin, Hayden",12/08/2026,12/10/2026,Cancelled,,Queen Queen,$132.09,3:30 PM,Brand.com,3
+EX100725,"Oakley, Elliot",12/08/2026,12/10/2026,Checked Out,,Queen Queen,$123.94,2:30 PM,Group,1
+EX101105,"Oakley, Harper",12/08/2026,12/12/2026,Cancelled,,King,$146.05,2:00 PM,Brand.com,2
+EX100618,"Oakley, Kendall",12/08/2026,12/09/2026,Checked Out,,ADA King,$116.99,2:30 PM,OTA - Expedia,1
+EX100877,"Quimby, Harper",12/08/2026,12/10/2026,Checked Out,,King Suite,$166.87,10:30 PM,Corporate,2
+EX101570,"Redfern, Avery",12/08/2026,12/11/2026,Checked Out,,King,$124.35,6:00 PM,Brand.com,1
+EX101467,"Redfern, Kendall",12/08/2026,12/10/2026,Checked Out,,King,$117.93,11:00 PM,AAA/Senior,2
+EX100352,"Sterling, Hayden",12/08/2026,12/09/2026,Cancelled,,King,$144.18,10:30 PM,Brand.com,1
+EX101018,"Thorne, Jordan",12/08/2026,12/10/2026,Checked Out,,Queen Queen,$132.37,4:30 PM,Corporate,2
+EX100256,"Thorne, Reese",12/08/2026,12/10/2026,Checked Out,,Queen Queen,$126.64,4:00 PM,Brand.com,1
+EX100392,"Thorne, Rowan",12/08/2026,12/10/2026,Checked Out,,King,$109.01,11:30 PM,Group,2
+EX100055,"Alder, Casey",12/09/2026,12/10/2026,Checked Out,,Queen Queen,$136.25,9:00 PM,Brand.com,1
+EX100089,"Alder, Logan",12/09/2026,12/11/2026,Cancelled,,King Suite,$188.36,5:00 PM,Brand.com,3
+EX101731,"Alder, Riley",12/09/2026,12/11/2026,Checked Out,,Queen Queen,$132.08,5:00 PM,OTA - Booking.com,3
+EX101420,"Alder, Rowan",12/09/2026,12/13/2026,Checked Out,,King,$130.50,2:00 PM,Corporate,1
+EX101234,"Ellery, Parker",12/09/2026,12/10/2026,Checked Out,,King,$132.38,2:00 PM,OTA - Expedia,2
+EX101674,"Fairfax, Quinn",12/09/2026,12/10/2026,Checked Out,,Queen Queen,$156.36,8:30 PM,Walk-in,1
+EX100543,"Fairfax, Reese",12/09/2026,12/10/2026,Checked Out,,Queen Queen,$152.89,9:30 PM,OTA - Expedia,2
+EX101163,"Hollis, Morgan",12/09/2026,12/10/2026,Checked Out,,King,$120.52,10:00 PM,OTA - Expedia,3
+EX101001,"Hollis, Taylor",12/09/2026,12/10/2026,Checked Out,,King,$120.40,11:30 PM,Corporate,3
+EX100205,"Juniper, Kendall",12/09/2026,12/11/2026,Checked Out,,King Suite,$152.41,6:30 PM,Group,1
+EX101309,"Larkin, Casey",12/09/2026,12/11/2026,Checked Out,,King,$127.50,7:00 PM,Corporate,3
+EX100401,"Larkin, Drew",12/09/2026,12/13/2026,Checked Out,,ADA King,$138.75,10:00 PM,Brand.com,2
+EX100931,"Merritt, Rowan",12/09/2026,12/11/2026,Checked Out,,King,$117.78,6:30 PM,AAA/Senior,2
+EX100857,"Norwood, Jamie",12/09/2026,12/11/2026,Checked Out,,Queen Queen,$154.16,11:30 PM,Brand.com,3
+EX101140,"Oakley, Casey",12/09/2026,12/10/2026,Checked Out,,King,$134.69,9:00 PM,OTA - Booking.com,2
+EX100972,"Quimby, Rowan",12/09/2026,12/10/2026,Checked Out,,King Suite,$181.61,3:00 PM,Brand.com,1
+EX100427,"Redfern, Jordan",12/09/2026,12/12/2026,Checked Out,,King,$142.04,6:30 PM,AAA/Senior,2
+EX100061,"Sterling, Drew",12/09/2026,12/13/2026,Checked Out,,King,$124.90,8:30 PM,Brand.com,2
+EX101550,"Sterling, Jordan",12/09/2026,12/11/2026,Checked Out,,King,$123.99,6:30 PM,OTA - Expedia,2
+EX100738,"Thorne, Skyler",12/09/2026,12/13/2026,Checked Out,,ADA King,$117.61,2:00 PM,OTA - Expedia,3
+EX101131,"Alder, Avery",12/10/2026,12/12/2026,Checked Out,,King,$136.46,2:30 PM,OTA - Booking.com,2
+EX100700,"Alder, Quinn",12/10/2026,12/13/2026,Checked Out,,Queen Queen,$135.99,3:00 PM,Brand.com,1
+EX101066,"Birch, Jamie",12/10/2026,12/12/2026,Checked Out,,King Suite,$175.46,8:30 PM,Corporate,2
+EX101670,"Dalton, Drew",12/10/2026,12/12/2026,Checked Out,,King Suite,$182.43,3:30 PM,Brand.com,1
+EX100010,"Dalton, Jordan",12/10/2026,12/11/2026,Checked Out,,ADA King,$125.95,11:00 PM,Brand.com,3
+EX100611,"Dalton, Riley",12/10/2026,12/12/2026,Checked Out,,King,$140.59,3:00 PM,Brand.com,1
+EX100382,"Ellery, Parker",12/10/2026,12/12/2026,Checked Out,,King Suite,$189.95,9:00 PM,OTA - Expedia,2
+EX100431,"Fairfax, Jordan",12/10/2026,12/12/2026,Checked Out,,King,$132.38,4:30 PM,OTA - Expedia,3
+EX101331,"Ingram, Emerson",12/10/2026,12/11/2026,Checked Out,,King,$126.55,6:30 PM,AAA/Senior,1
+EX100318,"Kessler, Avery",12/10/2026,12/11/2026,Checked Out,,Queen Queen,$139.00,9:30 PM,Brand.com,2
+EX101016,"Kessler, Quinn",12/10/2026,12/11/2026,Cancelled,,King,$107.56,10:00 PM,Group,2
+EX101189,"Kessler, Reese",12/10/2026,12/12/2026,Checked Out,,King,$142.41,3:30 PM,OTA - Booking.com,1
+EX101504,"Larkin, Drew",12/10/2026,12/12/2026,Checked Out,,King Suite,$179.60,3:30 PM,OTA - Booking.com,2
+EX100236,"Merritt, Logan",12/10/2026,12/11/2026,Checked Out,,King,$144.25,10:00 PM,Corporate,2
+EX101213,"Merritt, Logan",12/10/2026,12/13/2026,Checked Out,,Queen Queen,$156.03,7:30 PM,OTA - Booking.com,3
+EX101649,"Oakley, Jamie",12/10/2026,12/11/2026,Checked Out,,King Suite,$168.67,3:30 PM,OTA - Booking.com,3
+EX100362,"Oakley, Jordan",12/10/2026,12/11/2026,Checked Out,,King,$133.87,10:30 PM,Brand.com,3
+EX100086,"Prescott, Sawyer",12/10/2026,12/12/2026,Checked Out,,King Suite,$190.07,10:00 PM,Brand.com,3
+EX100910,"Prescott, Skyler",12/10/2026,12/13/2026,Checked Out,,King,$135.98,5:00 PM,OTA - Booking.com,1
+EX101601,"Quimby, Avery",12/10/2026,12/13/2026,Checked Out,,Queen Queen,$124.98,5:00 PM,Group,2
+EX101413,"Quimby, Parker",12/10/2026,12/14/2026,Checked Out,,King,$137.25,5:30 PM,Brand.com,1
+EX100179,"Redfern, Jamie",12/10/2026,12/11/2026,Checked Out,,King,$144.99,5:30 PM,Brand.com,2
+EX100908,"Sterling, Harper",12/10/2026,12/12/2026,Checked Out,,Queen Queen,$140.39,2:00 PM,OTA - Expedia,1
+EX100142,"Sterling, Quinn",12/10/2026,12/12/2026,Checked Out,,Queen Queen,$155.73,9:00 PM,OTA - Booking.com,2
+EX100766,"Sterling, Riley",12/10/2026,12/13/2026,Checked Out,,King,$117.16,11:00 PM,Brand.com,2
+EX100302,"Sterling, Sawyer",12/10/2026,12/12/2026,Checked Out,,King,$125.91,3:30 PM,Brand.com,3
+EX101412,"Sterling, Sawyer",12/10/2026,12/14/2026,Checked Out,,King,$123.25,9:30 PM,Brand.com,1
+EX100410,"Thorne, Kendall",12/10/2026,12/11/2026,Checked Out,,Queen Queen,$150.13,8:30 PM,Brand.com,2
+EX100596,"Alder, Harper",12/11/2026,12/13/2026,Checked Out,,King,$152.53,2:30 PM,Brand.com,1
+EX100170,"Alder, Logan",12/11/2026,12/12/2026,Checked Out,,King,$180.10,3:30 PM,Brand.com,2
+EX100789,"Alder, Logan",12/11/2026,12/12/2026,Checked Out,,King,$174.88,6:30 PM,OTA - Expedia,1
+EX100824,"Alder, Logan",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$161.76,3:00 PM,OTA - Expedia,2
+EX100799,"Birch, Elliot",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$187.96,8:00 PM,Walk-in,2
+EX100718,"Dalton, Harper",12/11/2026,12/13/2026,Checked Out,,King,$154.66,9:30 PM,AAA/Senior,3
+EX100585,"Dalton, Taylor",12/11/2026,12/12/2026,Checked Out,,King,$150.94,5:30 PM,Brand.com,2
+EX100854,"Fairfax, Morgan",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$189.55,9:30 PM,OTA - Expedia,3
+EX100069,"Fairfax, Rowan",12/11/2026,12/12/2026,Checked Out,,Queen Queen,$167.89,7:00 PM,OTA - Booking.com,2
+EX101245,"Fairfax, Taylor",12/11/2026,12/13/2026,Checked Out,,King,$138.00,4:00 PM,Group,2
+EX100747,"Garrow, Reese",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$183.79,2:30 PM,AAA/Senior,1
+EX101702,"Garrow, Riley",12/11/2026,12/12/2026,Checked Out,,Queen Queen,$178.67,6:30 PM,Brand.com,2
+EX101404,"Hollis, Jordan",12/11/2026,12/12/2026,Checked Out,,Queen Queen,$181.92,9:30 PM,AAA/Senior,1
+EX100968,"Ingram, Jamie",12/11/2026,12/15/2026,Checked Out,,King,$124.93,5:00 PM,Group,1
+EX100636,"Juniper, Jordan",12/11/2026,12/12/2026,Checked Out,,King Suite,$224.06,2:00 PM,OTA - Booking.com,3
+EX100013,"Juniper, Kendall",12/11/2026,12/12/2026,Checked Out,,King,$158.08,10:00 PM,Corporate,3
+EX100855,"Juniper, Morgan",12/11/2026,12/14/2026,Checked Out,,Queen Queen,$180.67,7:00 PM,OTA - Expedia,2
+EX101204,"Juniper, Morgan",12/11/2026,12/14/2026,Checked Out,,King,$160.79,11:30 PM,OTA - Expedia,1
+EX100386,"Larkin, Elliot",12/11/2026,12/15/2026,Checked Out,,King,$145.70,3:30 PM,OTA - Expedia,1
+EX101479,"Larkin, Kendall",12/11/2026,12/13/2026,Checked Out,,King Suite,$204.26,5:00 PM,OTA - Expedia,1
+EX101586,"Larkin, Taylor",12/11/2026,12/12/2026,Checked Out,,King,$173.88,3:30 PM,Brand.com,3
+EX100489,"Merritt, Hayden",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$175.82,3:00 PM,AAA/Senior,1
+EX101248,"Merritt, Logan",12/11/2026,12/12/2026,Checked Out,,King,$171.59,5:30 PM,Brand.com,1
+EX101108,"Oakley, Jordan",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$163.99,7:00 PM,Brand.com,3
+EX100393,"Oakley, Rowan",12/11/2026,12/12/2026,Checked Out,,Queen Queen,$166.12,3:30 PM,Brand.com,1
+EX100081,"Prescott, Kendall",12/11/2026,12/12/2026,Checked Out,,King,$168.40,3:00 PM,Brand.com,1
+EX101445,"Prescott, Parker",12/11/2026,12/12/2026,Checked Out,,Queen Queen,$186.27,5:00 PM,OTA - Expedia,2
+EX100938,"Quimby, Jordan",12/11/2026,12/13/2026,Cancelled,,King,$163.10,11:30 PM,OTA - Expedia,1
+EX100064,"Quimby, Riley",12/11/2026,12/13/2026,Checked Out,,Queen Queen,$186.64,4:30 PM,OTA - Expedia,2
+EX101274,"Redfern, Skyler",12/11/2026,12/12/2026,Checked Out,,King,$148.09,3:00 PM,OTA - Expedia,2
+EX101326,"Sterling, Kendall",12/11/2026,12/14/2026,Checked Out,,King,$168.47,3:00 PM,OTA - Expedia,3
+EX100137,"Sterling, Reese",12/11/2026,12/12/2026,Checked Out,,King,$148.31,5:30 PM,OTA - Expedia,3
+EX100279,"Thorne, Skyler",12/11/2026,12/12/2026,Checked Out,,Queen Queen,$169.97,3:30 PM,OTA - Expedia,1
+EX100077,"Alder, Harper",12/12/2026,12/14/2026,Checked Out,,ADA King,$153.78,8:00 PM,Corporate,1
+EX100303,"Alder, Harper",12/12/2026,12/15/2026,Checked Out,,Queen Queen,$171.20,6:30 PM,OTA - Booking.com,3
+EX101600,"Alder, Taylor",12/12/2026,12/15/2026,Checked Out,,King,$178.50,3:30 PM,Corporate,1
+EX100720,"Birch, Elliot",12/12/2026,12/14/2026,Checked Out,,King,$153.52,10:00 PM,OTA - Expedia,1
+EX100839,"Birch, Jordan",12/12/2026,12/13/2026,Checked Out,,King,$179.66,5:00 PM,Brand.com,1
+EX100085,"Cedar, Logan",12/12/2026,12/15/2026,Checked Out,,King,$166.49,3:30 PM,OTA - Expedia,1
+EX100274,"Dalton, Reese",12/12/2026,12/14/2026,Checked Out,,Queen Queen,$185.53,2:30 PM,AAA/Senior,3
+EX101136,"Dalton, Rowan",12/12/2026,12/15/2026,Checked Out,,King Suite,$232.68,2:30 PM,Walk-in,2
+EX100414,"Ellery, Avery",12/12/2026,12/13/2026,Checked Out,,Queen Queen,$189.30,10:30 PM,Brand.com,1
+EX100701,"Ellery, Emerson",12/12/2026,12/15/2026,Checked Out,,King,$167.38,9:30 PM,Brand.com,1
+EX100157,"Ellery, Hayden",12/12/2026,12/16/2026,In House,101,King,$180.11,11:30 PM,Brand.com,2
+EX100270,"Ellery, Morgan",12/12/2026,12/14/2026,Checked Out,,King,$161.36,10:00 PM,Brand.com,2
+EX100762,"Ellery, Rowan",12/12/2026,12/14/2026,Checked Out,,Queen Queen,$180.42,11:00 PM,AAA/Senior,1
+EX100940,"Fairfax, Jamie",12/12/2026,12/14/2026,Checked Out,,Queen Queen,$160.57,2:00 PM,Group,3
+EX101485,"Garrow, Kendall",12/12/2026,12/14/2026,Checked Out,,King Suite,$209.81,7:00 PM,Group,2
+EX100530,"Garrow, Rowan",12/12/2026,12/13/2026,Cancelled,,King,$167.07,9:00 PM,Brand.com,1
+EX101121,"Garrow, Rowan",12/12/2026,12/13/2026,Checked Out,,Queen Queen,$167.40,6:00 PM,OTA - Booking.com,2
+EX100337,"Garrow, Taylor",12/12/2026,12/13/2026,Checked Out,,King,$155.47,3:00 PM,OTA - Booking.com,2
+EX100845,"Hollis, Avery",12/12/2026,12/13/2026,Checked Out,,King Suite,$233.89,11:30 PM,OTA - Booking.com,1
+EX100479,"Hollis, Elliot",12/12/2026,12/13/2026,Checked Out,,Queen Queen,$175.55,9:30 PM,Brand.com,3
+EX101358,"Hollis, Jamie",12/12/2026,12/14/2026,Checked Out,,King Suite,$230.37,8:30 PM,AAA/Senior,3
+EX100851,"Hollis, Rowan",12/12/2026,12/13/2026,Checked Out,,King,$155.95,8:30 PM,OTA - Expedia,2
+EX100698,"Hollis, Skyler",12/12/2026,12/14/2026,Checked Out,,King,$152.13,4:00 PM,Brand.com,1
+EX100331,"Ingram, Hayden",12/12/2026,12/16/2026,In House,102,King,$145.74,5:30 PM,Brand.com,3
+EX101059,"Ingram, Reese",12/12/2026,12/13/2026,Cancelled,,King Suite,$242.84,11:00 PM,Brand.com,1
+EX101496,"Juniper, Rowan",12/12/2026,12/16/2026,In House,103,King,$165.83,3:30 PM,OTA - Expedia,1
+EX100793,"Larkin, Drew",12/12/2026,12/15/2026,Checked Out,,King,$157.89,10:30 PM,OTA - Booking.com,1
+EX101543,"Larkin, Elliot",12/12/2026,12/15/2026,Checked Out,,King,$156.67,6:00 PM,AAA/Senior,2
+EX101177,"Larkin, Jamie",12/12/2026,12/13/2026,Checked Out,,ADA King,$161.99,3:00 PM,Brand.com,1
+EX101569,"Larkin, Taylor",12/12/2026,12/15/2026,Checked Out,,King,$124.60,4:00 PM,Group,2
+EX100633,"Merritt, Jamie",12/12/2026,12/13/2026,Checked Out,,Queen Queen,$177.50,11:00 PM,OTA - Expedia,3
+EX100108,"Merritt, Taylor",12/12/2026,12/13/2026,Checked Out,,King,$155.44,10:30 PM,Corporate,2
+EX100461,"Oakley, Emerson",12/12/2026,12/14/2026,Checked Out,,King,$143.70,10:00 PM,OTA - Expedia,1
+EX100404,"Oakley, Sawyer",12/12/2026,12/16/2026,In House,104,Queen Queen,$190.55,3:00 PM,OTA - Expedia,3
+EX101088,"Oakley, Sawyer",12/12/2026,12/13/2026,Checked Out,,King,$177.72,8:30 PM,Brand.com,3
+EX100259,"Prescott, Casey",12/12/2026,12/15/2026,Checked Out,,King,$166.21,3:00 PM,Walk-in,1
+EX100784,"Prescott, Harper",12/12/2026,12/14/2026,Checked Out,,King,$181.68,7:00 PM,OTA - Expedia,1
+EX100112,"Prescott, Quinn",12/12/2026,12/13/2026,Checked Out,,King,$146.66,2:30 PM,AAA/Senior,1
+EX101145,"Prescott, Riley",12/12/2026,12/14/2026,Checked Out,,King,$165.49,6:00 PM,OTA - Expedia,3
+EX100889,"Sterling, Hayden",12/12/2026,12/13/2026,Checked Out,,King Suite,$229.48,10:30 PM,Brand.com,2
+EX101127,"Sterling, Taylor",12/12/2026,12/15/2026,Checked Out,,King Suite,$242.62,10:00 PM,OTA - Expedia,2
+EX100870,"Alder, Skyler",12/13/2026,12/14/2026,Checked Out,,Queen Queen,$157.40,11:00 PM,OTA - Expedia,1
+EX101113,"Dalton, Jordan",12/13/2026,12/16/2026,In House,105,King,$119.00,2:00 PM,Corporate,3
+EX101355,"Dalton, Reese",12/13/2026,12/15/2026,Checked Out,,Queen Queen,$134.20,9:30 PM,Brand.com,1
+EX100994,"Ellery, Taylor",12/13/2026,12/15/2026,Checked Out,,King,$124.46,10:30 PM,Corporate,1
+EX100658,"Fairfax, Riley",12/13/2026,12/14/2026,Checked Out,,Queen Queen,$127.34,10:30 PM,AAA/Senior,1
+EX100898,"Garrow, Hayden",12/13/2026,12/14/2026,Checked Out,,King,$105.53,6:30 PM,Group,1
+EX100843,"Hollis, Jamie",12/13/2026,12/16/2026,In House,106,Queen Queen,$148.28,10:30 PM,OTA - Booking.com,2
+EX100322,"Ingram, Emerson",12/13/2026,12/14/2026,Checked Out,,Queen Queen,$137.73,6:30 PM,Brand.com,2
+EX101428,"Juniper, Emerson",12/13/2026,12/14/2026,Checked Out,,ADA King,$131.50,5:00 PM,Corporate,1
+EX100113,"Kessler, Harper",12/13/2026,12/15/2026,Checked Out,,Queen Queen,$136.63,2:00 PM,Brand.com,1
+EX101614,"Larkin, Sawyer",12/13/2026,12/15/2026,Checked Out,,King,$123.92,8:00 PM,Corporate,2
+EX101426,"Merritt, Reese",12/13/2026,12/14/2026,Checked Out,,King,$101.64,2:00 PM,Group,1
+EX101641,"Norwood, Jordan",12/13/2026,12/16/2026,In House,107,Queen Queen,$153.27,3:00 PM,OTA - Booking.com,1
+EX101440,"Norwood, Morgan",12/13/2026,12/17/2026,In House,108,King,$108.56,8:00 PM,Group,2
+EX101291,"Norwood, Reese",12/13/2026,12/14/2026,Checked Out,,King,$143.21,6:30 PM,OTA - Booking.com,3
+EX100919,"Oakley, Avery",12/13/2026,12/16/2026,In House,109,Queen Queen,$159.79,7:30 PM,Corporate,1
+EX100529,"Redfern, Skyler",12/13/2026,12/17/2026,In House,110,Queen Queen,$152.42,5:30 PM,Corporate,2
+EX101409,"Alder, Rowan",12/14/2026,12/16/2026,In House,111,King,$140.64,7:00 PM,Brand.com,3
+EX100315,"Birch, Hayden",12/14/2026,12/15/2026,Checked Out,,King Suite,$180.95,2:30 PM,Brand.com,1
+EX101667,"Birch, Logan",12/14/2026,12/17/2026,In House,112,Queen Queen,$129.86,5:30 PM,Brand.com,2
+EX100300,"Cedar, Quinn",12/14/2026,12/18/2026,In House,113,Queen Queen,$112.25,10:30 PM,Group,2
+EX101002,"Dalton, Casey",12/14/2026,12/16/2026,In House,114,King,$116.74,6:00 PM,Brand.com,2
+EX100017,"Dalton, Riley",12/14/2026,12/15/2026,Checked Out,,King Suite,$171.11,7:30 PM,Brand.com,1
+EX100136,"Ellery, Drew",12/14/2026,12/15/2026,Checked Out,,King Suite,$196.47,3:30 PM,Brand.com,2
+EX100942,"Ellery, Logan",12/14/2026,12/15/2026,Checked Out,,Queen Queen,$153.72,4:00 PM,OTA - Booking.com,1
+EX101571,"Ellery, Riley",12/14/2026,12/18/2026,In House,115,Queen Queen,$143.57,8:00 PM,Corporate,3
+EX100141,"Garrow, Casey",12/14/2026,12/16/2026,In House,116,King Suite,$183.33,7:00 PM,Brand.com,1
+EX101686,"Garrow, Sawyer",12/14/2026,12/16/2026,In House,117,King,$140.38,2:00 PM,Brand.com,3
+EX100631,"Hollis, Riley",12/14/2026,12/16/2026,In House,118,King,$145.73,6:00 PM,OTA - Expedia,2
+EX101692,"Larkin, Rowan",12/14/2026,12/15/2026,Checked Out,,King,$147.38,7:30 PM,Corporate,2
+EX100694,"Merritt, Drew",12/14/2026,12/15/2026,Checked Out,,King Suite,$194.59,6:00 PM,Corporate,2
+EX100562,"Merritt, Harper",12/14/2026,12/15/2026,Checked Out,,Queen Queen,$139.22,7:30 PM,OTA - Expedia,1
+EX100059,"Merritt, Reese",12/14/2026,12/17/2026,In House,119,King Suite,$185.13,2:30 PM,Walk-in,2
+EX100149,"Norwood, Harper",12/14/2026,12/15/2026,Checked Out,,Queen Queen,$155.83,5:30 PM,AAA/Senior,3
+EX100811,"Oakley, Elliot",12/14/2026,12/18/2026,In House,120,Queen Queen,$150.34,7:30 PM,Brand.com,2
+EX100974,"Oakley, Kendall",12/14/2026,12/16/2026,In House,121,Queen Queen,$135.51,8:00 PM,Brand.com,1
+EX100462,"Oakley, Riley",12/14/2026,12/15/2026,Checked Out,,Queen Queen,$136.67,4:30 PM,Brand.com,3
+EX101349,"Prescott, Avery",12/14/2026,12/18/2026,In House,122,King,$128.34,9:30 PM,Corporate,1
+EX101060,"Prescott, Taylor",12/14/2026,12/16/2026,In House,123,Queen Queen,$127.33,7:30 PM,Group,1
+EX101041,"Quimby, Drew",12/14/2026,12/15/2026,Checked Out,,King,$128.20,6:30 PM,Corporate,2
+EX101172,"Quimby, Jamie",12/14/2026,12/16/2026,In House,124,King,$138.34,2:00 PM,Corporate,1
+EX100554,"Quimby, Jordan",12/14/2026,12/17/2026,In House,125,King,$118.32,2:00 PM,Brand.com,2
+EX101635,"Redfern, Drew",12/14/2026,12/15/2026,Checked Out,,Queen Queen,$133.19,9:00 PM,Brand.com,1
+EX101522,"Redfern, Emerson",12/14/2026,12/18/2026,In House,126,Queen Queen,$125.76,2:30 PM,OTA - Expedia,3
+EX101407,"Sterling, Elliot",12/14/2026,12/16/2026,In House,127,ADA King,$140.17,8:30 PM,Brand.com,2
+EX100610,"Thorne, Reese",12/14/2026,12/18/2026,In House,128,Queen Queen,$129.93,8:00 PM,Brand.com,3
+EX100343,"Thorne, Skyler",12/14/2026,12/16/2026,In House,129,Queen Queen,$127.90,9:00 PM,Walk-in,2
+EX100795,"Alder, Elliot",12/15/2026,12/16/2026,Cancelled,,King,$121.01,8:00 PM,Group,1
+EX101371,"Birch, Emerson",12/15/2026,12/16/2026,Reserved,,King,$125.74,7:30 PM,OTA - Booking.com,2
+EX100697,"Birch, Harper",12/15/2026,12/17/2026,In House,130,King Suite,$191.54,4:30 PM,Brand.com,2
+EX100813,"Birch, Quinn",12/15/2026,12/17/2026,In House,131,King Suite,$160.58,4:30 PM,Brand.com,2
+EX100099,"Ellery, Quinn",12/15/2026,12/17/2026,In House,132,King,$140.24,4:00 PM,Corporate,3
+EX100254,"Fairfax, Logan",12/15/2026,12/18/2026,In House,133,King,$124.01,3:00 PM,Group,2
+EX101753,"Fairfax, Parker",12/15/2026,12/17/2026,In House,134,Queen Queen,$119.75,4:00 PM,Group,1
+EX101435,"Garrow, Drew",12/15/2026,12/17/2026,Reserved,,King,$117.35,6:00 PM,OTA - Expedia,3
+EX101384,"Garrow, Kendall",12/15/2026,12/16/2026,Reserved,,King,$140.30,8:00 PM,OTA - Expedia,2
+EX101102,"Garrow, Morgan",12/15/2026,12/16/2026,Reserved,,King Suite,$194.03,5:30 PM,Walk-in,1
+EX100980,"Garrow, Quinn",12/15/2026,12/17/2026,Reserved,,King Suite,$166.30,8:30 PM,Brand.com,3
+EX100835,"Hollis, Skyler",12/15/2026,12/16/2026,In House,135,Queen Queen,$128.58,2:30 PM,Brand.com,2
+EX100680,"Juniper, Skyler",12/15/2026,12/19/2026,Reserved,,King,$126.38,9:00 PM,OTA - Booking.com,2
+EX100403,"Larkin, Harper",12/15/2026,12/16/2026,Reserved,,Queen Queen,$141.56,8:00 PM,OTA - Expedia,1
+EX101517,"Norwood, Jordan",12/15/2026,12/17/2026,Reserved,,King Suite,$189.30,10:00 PM,OTA - Booking.com,1
+EX100187,"Oakley, Morgan",12/15/2026,12/16/2026,In House,136,Queen Queen,$144.40,3:00 PM,Brand.com,1
+EX101076,"Quimby, Skyler",12/15/2026,12/16/2026,Reserved,,King,$116.29,9:30 PM,OTA - Expedia,1
+EX101300,"Redfern, Riley",12/15/2026,12/17/2026,Reserved,,King Suite,$158.96,6:00 PM,OTA - Booking.com,2
+EX101388,"Cedar, Hayden",12/16/2026,12/17/2026,Reserved,,King,$119.63,10:00 PM,OTA - Booking.com,1
+EX101573,"Cedar, Jamie",12/16/2026,12/17/2026,Reserved,,King,$132.64,2:00 PM,Corporate,2
+EX101507,"Cedar, Logan",12/16/2026,12/17/2026,Reserved,,King,$138.41,5:30 PM,OTA - Booking.com,3
+EX101664,"Cedar, Rowan",12/16/2026,12/17/2026,Reserved,,King,$129.39,7:00 PM,AAA/Senior,1
+EX100823,"Cedar, Skyler",12/16/2026,12/17/2026,Reserved,,Queen Queen,$148.21,11:00 PM,OTA - Booking.com,1
+EX100372,"Dalton, Avery",12/16/2026,12/17/2026,Reserved,,King,$147.96,4:00 PM,OTA - Booking.com,1
+EX100711,"Dalton, Emerson",12/16/2026,12/17/2026,Reserved,,King,$126.73,6:00 PM,OTA - Expedia,1
+EX101333,"Ellery, Skyler",12/16/2026,12/19/2026,Reserved,,Queen Queen,$131.04,8:30 PM,OTA - Expedia,2
+EX100803,"Fairfax, Morgan",12/16/2026,12/17/2026,Reserved,,Queen Queen,$145.26,4:00 PM,Corporate,2
+EX100266,"Garrow, Rowan",12/16/2026,12/19/2026,Reserved,,Queen Queen,$153.17,3:00 PM,Brand.com,2
+EX100600,"Hollis, Hayden",12/16/2026,12/18/2026,Cancelled,,Queen Queen,$132.40,8:30 PM,Corporate,2
+EX101707,"Ingram, Harper",12/16/2026,12/17/2026,Reserved,,Queen Queen,$154.05,3:30 PM,Brand.com,1
+EX100539,"Juniper, Jordan",12/16/2026,12/17/2026,Reserved,,Queen Queen,$125.43,4:00 PM,Brand.com,1
+EX101492,"Kessler, Avery",12/16/2026,12/17/2026,Reserved,,Queen Queen,$137.91,11:00 PM,Corporate,2
+EX101621,"Larkin, Casey",12/16/2026,12/20/2026,Reserved,,King,$130.76,11:30 PM,AAA/Senior,3
+EX100033,"Larkin, Parker",12/16/2026,12/17/2026,Reserved,,Queen Queen,$132.32,11:00 PM,OTA - Booking.com,1
+EX100273,"Merritt, Sawyer",12/16/2026,12/17/2026,Reserved,,King,$123.73,8:00 PM,OTA - Expedia,2
+EX100525,"Norwood, Jamie",12/16/2026,12/17/2026,Reserved,,King,$146.77,8:30 PM,OTA - Booking.com,2
+EX100937,"Norwood, Sawyer",12/16/2026,12/17/2026,Reserved,,Queen Queen,$153.33,10:00 PM,Walk-in,3
+EX101611,"Oakley, Jordan",12/16/2026,12/19/2026,Reserved,,Queen Queen,$144.60,3:30 PM,Brand.com,1
+EX100998,"Prescott, Drew",12/16/2026,12/19/2026,Reserved,,ADA King,$141.63,8:00 PM,AAA/Senior,2
+EX100731,"Prescott, Harper",12/16/2026,12/17/2026,Reserved,,King,$142.41,7:30 PM,OTA - Expedia,3
+EX100319,"Prescott, Skyler",12/16/2026,12/17/2026,Reserved,,King,$144.45,3:00 PM,Brand.com,3
+EX100183,"Quimby, Avery",12/16/2026,12/20/2026,Reserved,,ADA King,$142.89,3:30 PM,Brand.com,1
+EX100189,"Quimby, Skyler",12/16/2026,12/18/2026,Reserved,,King,$121.39,9:00 PM,OTA - Expedia,2
+EX101477,"Redfern, Rowan",12/16/2026,12/17/2026,Reserved,,King,$138.71,8:30 PM,Brand.com,1
+EX100981,"Sterling, Reese",12/16/2026,12/17/2026,Reserved,,Queen Queen,$147.92,3:30 PM,Brand.com,1
+EX101259,"Thorne, Jordan",12/16/2026,12/18/2026,Reserved,,King,$118.78,7:30 PM,OTA - Booking.com,2
+EX100082,"Thorne, Parker",12/16/2026,12/20/2026,Reserved,,King,$123.46,11:30 PM,AAA/Senior,2
+EX101562,"Alder, Drew",12/17/2026,12/18/2026,Cancelled,,King,$147.54,3:30 PM,OTA - Booking.com,1
+EX101704,"Birch, Elliot",12/17/2026,12/19/2026,Reserved,,King Suite,$162.01,8:00 PM,Walk-in,3
+EX101062,"Birch, Quinn",12/17/2026,12/19/2026,Reserved,,King,$147.48,3:30 PM,Walk-in,3
+EX101012,"Cedar, Drew",12/17/2026,12/21/2026,Reserved,,Queen Queen,$130.09,5:30 PM,OTA - Booking.com,3
+EX100415,"Ellery, Skyler",12/17/2026,12/19/2026,Reserved,,King Suite,$190.64,6:00 PM,OTA - Booking.com,3
+EX101453,"Fairfax, Avery",12/17/2026,12/18/2026,Reserved,,King Suite,$180.12,2:00 PM,Walk-in,3
+EX100406,"Fairfax, Casey",12/17/2026,12/20/2026,Reserved,,King Suite,$187.72,5:00 PM,Walk-in,2
+EX101553,"Garrow, Drew",12/17/2026,12/21/2026,Reserved,,Queen Queen,$153.03,6:00 PM,Walk-in,1
+EX101292,"Garrow, Elliot",12/17/2026,12/19/2026,Reserved,,King,$127.07,6:00 PM,OTA - Booking.com,1
+EX100954,"Garrow, Harper",12/17/2026,12/18/2026,Reserved,,Queen Queen,$140.41,11:30 PM,OTA - Booking.com,3
+EX100779,"Garrow, Hayden",12/17/2026,12/18/2026,Reserved,,King Suite,$162.56,2:00 PM,Walk-in,3
+EX100727,"Garrow, Jamie",12/17/2026,12/18/2026,Reserved,,King,$147.18,5:00 PM,OTA - Expedia,2
+EX100282,"Hollis, Rowan",12/17/2026,12/18/2026,Reserved,,Queen Queen,$154.81,3:00 PM,Brand.com,3
+EX100480,"Ingram, Harper",12/17/2026,12/20/2026,Reserved,,King,$136.72,8:30 PM,AAA/Senior,1
+EX100604,"Juniper, Morgan",12/17/2026,12/21/2026,Reserved,,King,$113.26,9:30 PM,Group,1
+EX100882,"Juniper, Morgan",12/17/2026,12/18/2026,Reserved,,King Suite,$160.72,11:30 PM,Group,2
+EX101540,"Kessler, Kendall",12/17/2026,12/18/2026,Reserved,,Queen Queen,$128.15,8:00 PM,Group,1
+EX100041,"Larkin, Parker",12/17/2026,12/19/2026,Reserved,,Queen Queen,$136.04,2:00 PM,AAA/Senior,1
+EX101679,"Merritt, Casey",12/17/2026,12/18/2026,Reserved,,King,$122.46,6:30 PM,AAA/Senior,2
+EX100653,"Merritt, Reese",12/17/2026,12/19/2026,Reserved,,Queen Queen,$139.73,3:30 PM,Walk-in,2
+EX100771,"Merritt, Reese",12/17/2026,12/18/2026,Reserved,,King,$138.08,2:30 PM,OTA - Booking.com,1
+EX100647,"Merritt, Sawyer",12/17/2026,12/18/2026,Reserved,,King,$136.42,3:00 PM,Brand.com,3
+EX101277,"Merritt, Taylor",12/17/2026,12/18/2026,Reserved,,ADA King,$102.65,10:00 PM,Group,3
+EX100702,"Norwood, Elliot",12/17/2026,12/20/2026,Reserved,,ADA King,$123.90,9:00 PM,OTA - Booking.com,2
+EX100629,"Oakley, Quinn",12/17/2026,12/18/2026,Reserved,,King,$140.60,3:00 PM,Brand.com,1
+EX100129,"Oakley, Skyler",12/17/2026,12/18/2026,Reserved,,King Suite,$156.88,11:00 PM,OTA - Expedia,3
+EX100024,"Prescott, Harper",12/17/2026,12/19/2026,Reserved,,King Suite,$193.27,7:30 PM,Corporate,2
+EX100217,"Prescott, Kendall",12/17/2026,12/21/2026,Reserved,,Queen Queen,$137.33,3:30 PM,Corporate,1
+EX101386,"Quimby, Hayden",12/17/2026,12/18/2026,Reserved,,Queen Queen,$154.02,3:00 PM,OTA - Expedia,2
+EX101019,"Quimby, Jordan",12/17/2026,12/18/2026,Reserved,,King,$127.77,11:30 PM,AAA/Senior,2
+EX100038,"Quimby, Parker",12/17/2026,12/19/2026,Reserved,,King,$137.27,4:30 PM,OTA - Expedia,2
+EX101364,"Redfern, Casey",12/17/2026,12/18/2026,Reserved,,King,$105.96,4:00 PM,Group,3
+EX100814,"Redfern, Harper",12/17/2026,12/19/2026,Reserved,,King,$144.54,2:30 PM,OTA - Booking.com,2
+EX101425,"Redfern, Logan",12/17/2026,12/18/2026,Reserved,,ADA King,$135.31,2:00 PM,OTA - Booking.com,1
+EX101260,"Redfern, Reese",12/17/2026,12/18/2026,Reserved,,King,$143.95,11:30 PM,Brand.com,1
+EX101602,"Redfern, Sawyer",12/17/2026,12/19/2026,Reserved,,King,$117.94,11:00 PM,AAA/Senior,2
+EX100031,"Sterling, Parker",12/17/2026,12/18/2026,Reserved,,Queen Queen,$108.55,2:00 PM,Group,2
+EX101584,"Thorne, Avery",12/17/2026,12/21/2026,Reserved,,King,$138.71,5:00 PM,OTA - Booking.com,1
+EX101579,"Thorne, Quinn",12/17/2026,12/19/2026,Reserved,,King Suite,$190.33,10:30 PM,Corporate,1
+EX100076,"Alder, Riley",12/18/2026,12/19/2026,Reserved,,Queen Queen,$180.58,6:00 PM,Brand.com,1
+EX100098,"Alder, Sawyer",12/18/2026,12/19/2026,Reserved,,King Suite,$196.55,4:00 PM,OTA - Booking.com,3
+EX100510,"Birch, Avery",12/18/2026,12/20/2026,Reserved,,Queen Queen,$158.10,3:00 PM,Group,1
+EX101606,"Birch, Elliot",12/18/2026,12/21/2026,Reserved,,King Suite,$226.45,10:00 PM,OTA - Expedia,3
+EX100039,"Birch, Parker",12/18/2026,12/20/2026,Reserved,,Queen Queen,$191.91,7:00 PM,OTA - Booking.com,3
+EX100068,"Cedar, Avery",12/18/2026,12/19/2026,Reserved,,Queen Queen,$176.43,7:00 PM,OTA - Expedia,3
+EX100128,"Cedar, Drew",12/18/2026,12/19/2026,Reserved,,King,$180.33,9:00 PM,OTA - Expedia,1
+EX101137,"Cedar, Jamie",12/18/2026,12/19/2026,Reserved,,King,$143.30,10:00 PM,Group,1
+EX101544,"Cedar, Kendall",12/18/2026,12/19/2026,Reserved,,King,$177.47,4:00 PM,Brand.com,2
+EX100548,"Cedar, Reese",12/18/2026,12/21/2026,Reserved,,King,$172.10,9:00 PM,Brand.com,1
+EX101142,"Cedar, Sawyer",12/18/2026,12/19/2026,Reserved,,Queen Queen,$159.27,9:30 PM,OTA - Expedia,1
+EX101739,"Dalton, Quinn",12/18/2026,12/20/2026,Reserved,,Queen Queen,$164.45,8:00 PM,Brand.com,1
+EX100523,"Fairfax, Drew",12/18/2026,12/19/2026,Cancelled,,Queen Queen,$178.58,4:00 PM,OTA - Booking.com,2
+EX101594,"Fairfax, Logan",12/18/2026,12/19/2026,Reserved,,Queen Queen,$155.77,7:00 PM,Walk-in,1
+EX101612,"Fairfax, Morgan",12/18/2026,12/19/2026,Reserved,,King,$162.13,3:00 PM,OTA - Expedia,3
+EX100285,"Garrow, Avery",12/18/2026,12/19/2026,Reserved,,King Suite,$223.21,8:30 PM,OTA - Expedia,1
+EX100544,"Garrow, Logan",12/18/2026,12/19/2026,Reserved,,King Suite,$198.77,10:00 PM,OTA - Expedia,2
+EX101398,"Hollis, Avery",12/18/2026,12/21/2026,Reserved,,Queen Queen,$181.30,6:30 PM,OTA - Expedia,2
+EX101509,"Hollis, Casey",12/18/2026,12/22/2026,Reserved,,Queen Queen,$186.25,11:00 PM,Brand.com,1
+EX100488,"Hollis, Harper",12/18/2026,12/20/2026,Reserved,,King,$170.55,5:30 PM,Corporate,2
+EX101610,"Hollis, Harper",12/18/2026,12/20/2026,Reserved,,King,$178.33,6:00 PM,Brand.com,1
+EX100917,"Hollis, Taylor",12/18/2026,12/19/2026,Reserved,,King,$157.83,3:00 PM,Corporate,2
+EX101246,"Ingram, Taylor",12/18/2026,12/20/2026,Reserved,,King,$179.07,3:30 PM,Brand.com,1
+EX100168,"Larkin, Elliot",12/18/2026,12/19/2026,Reserved,,King,$176.99,3:30 PM,Brand.com,1
+EX101373,"Larkin, Harper",12/18/2026,12/22/2026,Reserved,,King,$174.28,3:00 PM,OTA - Expedia,2
+EX101735,"Larkin, Riley",12/18/2026,12/20/2026,Reserved,,King,$176.94,7:30 PM,Brand.com,3
+EX100105,"Larkin, Rowan",12/18/2026,12/21/2026,Reserved,,King Suite,$193.59,3:30 PM,Brand.com,2
+EX100741,"Larkin, Skyler",12/18/2026,12/20/2026,Reserved,,King,$172.12,3:00 PM,Brand.com,2
+EX100299,"Merritt, Reese",12/18/2026,12/22/2026,Reserved,,King,$152.00,4:00 PM,Corporate,1
+EX100924,"Norwood, Casey",12/18/2026,12/21/2026,Reserved,,King,$179.13,2:30 PM,Brand.com,1
+EX101356,"Norwood, Drew",12/18/2026,12/19/2026,Reserved,,ADA King,$164.20,11:00 PM,Brand.com,1
+EX100253,"Oakley, Harper",12/18/2026,12/19/2026,Reserved,,King,$170.51,8:00 PM,OTA - Expedia,2
+EX101290,"Oakley, Parker",12/18/2026,12/19/2026,Reserved,,King,$166.90,9:30 PM,Corporate,3
+EX101354,"Oakley, Skyler",12/18/2026,12/22/2026,Reserved,,King Suite,$196.13,10:30 PM,Walk-in,1
+EX101208,"Oakley, Taylor",12/18/2026,12/19/2026,Reserved,,Queen Queen,$182.38,9:30 PM,Corporate,1
+EX101115,"Prescott, Jamie",12/18/2026,12/19/2026,Reserved,,King,$171.47,4:30 PM,OTA - Booking.com,1
+EX100050,"Redfern, Hayden",12/18/2026,12/22/2026,Cancelled,,King,$159.08,4:00 PM,OTA - Expedia,2
+EX100866,"Sterling, Hayden",12/18/2026,12/19/2026,Reserved,,Queen Queen,$157.01,5:00 PM,Walk-in,1
+EX100670,"Sterling, Jordan",12/18/2026,12/20/2026,Reserved,,Queen Queen,$184.90,8:00 PM,OTA - Booking.com,2
+EX100034,"Thorne, Riley",12/18/2026,12/19/2026,Reserved,,King,$151.33,7:00 PM,OTA - Booking.com,3
+EX101557,"Alder, Casey",12/19/2026,12/22/2026,Reserved,,King,$150.04,4:00 PM,Brand.com,1
+EX101262,"Alder, Morgan",12/19/2026,12/21/2026,Reserved,,Queen Queen,$170.60,3:00 PM,Brand.com,3
+EX101340,"Alder, Taylor",12/19/2026,12/20/2026,Reserved,,Queen Queen,$178.62,2:00 PM,OTA - Expedia,1
+EX100116,"Birch, Elliot",12/19/2026,12/20/2026,Reserved,,Queen Queen,$193.30,11:30 PM,Walk-in,1
+EX100888,"Birch, Parker",12/19/2026,12/23/2026,Reserved,,King,$181.57,7:00 PM,Corporate,1
+EX100508,"Cedar, Kendall",12/19/2026,12/20/2026,Reserved,,King,$143.60,8:00 PM,OTA - Booking.com,2
+EX101525,"Cedar, Logan",12/19/2026,12/22/2026,Reserved,,King Suite,$205.36,10:30 PM,Brand.com,1
+EX100219,"Dalton, Quinn",12/19/2026,12/21/2026,Reserved,,Queen Queen,$189.18,11:30 PM,Brand.com,2
+EX101406,"Ellery, Avery",12/19/2026,12/23/2026,Reserved,,King Suite,$237.45,8:30 PM,OTA - Booking.com,1
+EX101243,"Fairfax, Skyler",12/19/2026,12/22/2026,Reserved,,Queen Queen,$156.91,3:30 PM,Brand.com,1
+EX100484,"Garrow, Harper",12/19/2026,12/20/2026,Reserved,,Queen Queen,$186.37,10:30 PM,Brand.com,1
+EX100186,"Garrow, Kendall",12/19/2026,12/21/2026,Reserved,,King Suite,$229.28,4:00 PM,Corporate,1
+EX100184,"Garrow, Logan",12/19/2026,12/22/2026,Reserved,,King,$144.03,9:30 PM,Brand.com,3
+EX101057,"Garrow, Logan",12/19/2026,12/20/2026,Reserved,,King,$161.88,3:00 PM,Brand.com,2
+EX100755,"Hollis, Hayden",12/19/2026,12/21/2026,Reserved,,King,$173.58,9:00 PM,AAA/Senior,1
+EX100599,"Hollis, Reese",12/19/2026,12/21/2026,Reserved,,King,$164.67,7:00 PM,AAA/Senior,2
+EX101650,"Ingram, Casey",12/19/2026,12/21/2026,Reserved,,Queen Queen,$160.02,4:00 PM,Corporate,1
+EX100979,"Ingram, Hayden",12/19/2026,12/20/2026,Reserved,,King,$166.38,8:30 PM,Brand.com,1
+EX100083,"Ingram, Rowan",12/19/2026,12/23/2026,Reserved,,King,$165.43,7:00 PM,OTA - Expedia,3
+EX101225,"Ingram, Taylor",12/19/2026,12/22/2026,Reserved,,Queen Queen,$184.75,8:30 PM,Brand.com,3
+EX100873,"Kessler, Emerson",12/19/2026,12/20/2026,Reserved,,ADA King,$156.43,9:30 PM,Brand.com,2
+EX100838,"Kessler, Hayden",12/19/2026,12/23/2026,Reserved,,King,$148.68,4:30 PM,OTA - Expedia,1
+EX100251,"Kessler, Jordan",12/19/2026,12/23/2026,Reserved,,Queen Queen,$182.50,3:30 PM,OTA - Booking.com,2
+EX100003,"Merritt, Emerson",12/19/2026,12/20/2026,Reserved,,Queen Queen,$189.11,3:30 PM,AAA/Senior,1
+EX101207,"Norwood, Reese",12/19/2026,12/20/2026,Reserved,,Queen Queen,$184.26,5:00 PM,Brand.com,3
+EX100628,"Norwood, Riley",12/19/2026,12/22/2026,Reserved,,Queen Queen,$170.41,9:00 PM,OTA - Booking.com,3
+EX101267,"Norwood, Riley",12/19/2026,12/20/2026,Reserved,,King Suite,$233.62,3:00 PM,Brand.com,3
+EX100127,"Norwood, Taylor",12/19/2026,12/20/2026,Reserved,,ADA King,$152.09,6:00 PM,OTA - Expedia,2
+EX100796,"Oakley, Harper",12/19/2026,12/21/2026,Reserved,,Queen Queen,$184.99,11:00 PM,OTA - Booking.com,1
+EX100042,"Oakley, Rowan",12/19/2026,12/21/2026,Reserved,,King Suite,$228.25,9:00 PM,Walk-in,2
+EX100827,"Prescott, Avery",12/19/2026,12/21/2026,Reserved,,Queen Queen,$187.11,6:00 PM,OTA - Expedia,1
+EX101721,"Quimby, Elliot",12/19/2026,12/21/2026,Reserved,,King,$161.28,5:30 PM,Walk-in,2
+EX101380,"Quimby, Kendall",12/19/2026,12/20/2026,Reserved,,Queen Queen,$165.84,6:30 PM,Corporate,1
+EX101314,"Sterling, Harper",12/19/2026,12/20/2026,Reserved,,King,$179.29,9:00 PM,OTA - Expedia,1
+EX101069,"Sterling, Jordan",12/19/2026,12/20/2026,Reserved,,Queen Queen,$165.53,3:30 PM,OTA - Expedia,1
+EX100072,"Sterling, Logan",12/19/2026,12/21/2026,Reserved,,King,$159.83,3:30 PM,OTA - Expedia,2
+EX100057,"Birch, Elliot",12/20/2026,12/22/2026,Reserved,,King,$118.93,5:00 PM,Corporate,1
+EX100073,"Cedar, Skyler",12/20/2026,12/24/2026,Reserved,,King,$136.22,7:30 PM,OTA - Booking.com,3
+EX101232,"Ellery, Taylor",12/20/2026,12/21/2026,Reserved,,Queen Queen,$135.61,6:00 PM,OTA - Expedia,1
+EX100847,"Fairfax, Jordan",12/20/2026,12/21/2026,Reserved,,King,$137.47,5:00 PM,OTA - Expedia,1
+EX101447,"Fairfax, Rowan",12/20/2026,12/21/2026,Reserved,,Queen Queen,$153.90,10:30 PM,OTA - Expedia,1
+EX101677,"Hollis, Taylor",12/20/2026,12/21/2026,Reserved,,King,$144.86,7:30 PM,Corporate,3
+EX100339,"Juniper, Morgan",12/20/2026,12/21/2026,Reserved,,King,$147.17,2:00 PM,Brand.com,3
+EX101196,"Kessler, Drew",12/20/2026,12/22/2026,Reserved,,Queen Queen,$150.34,5:30 PM,Walk-in,2
+EX100848,"Norwood, Drew",12/20/2026,12/21/2026,Reserved,,Queen Queen,$135.84,3:30 PM,OTA - Booking.com,1
+EX101214,"Oakley, Elliot",12/20/2026,12/22/2026,Reserved,,Queen Queen,$137.16,3:00 PM,OTA - Expedia,1
+EX100344,"Prescott, Drew",12/20/2026,12/22/2026,Reserved,,King,$141.42,9:30 PM,OTA - Expedia,2
+EX101639,"Redfern, Logan",12/20/2026,12/21/2026,Reserved,,King,$146.35,7:30 PM,Walk-in,2
+EX101390,"Alder, Skyler",12/21/2026,12/24/2026,Reserved,,King,$142.60,4:30 PM,OTA - Expedia,3
+EX100412,"Birch, Jordan",12/21/2026,12/25/2026,Reserved,,King,$137.04,3:30 PM,Brand.com,1
+EX100641,"Birch, Reese",12/21/2026,12/24/2026,Reserved,,King,$126.00,4:30 PM,OTA - Expedia,1
+EX100672,"Cedar, Morgan",12/21/2026,12/22/2026,Reserved,,Queen Queen,$131.03,4:30 PM,OTA - Expedia,1
+EX100617,"Dalton, Harper",12/21/2026,12/22/2026,Reserved,,Queen Queen,$144.51,6:30 PM,Brand.com,2
+EX100047,"Ellery, Elliot",12/21/2026,12/23/2026,Reserved,,King,$145.08,4:30 PM,OTA - Expedia,1
+EX101506,"Ellery, Harper",12/21/2026,12/25/2026,Reserved,,King,$141.80,11:30 PM,Brand.com,2
+EX100833,"Fairfax, Emerson",12/21/2026,12/23/2026,Reserved,,Queen Queen,$153.29,3:30 PM,Brand.com,1
+EX100975,"Fairfax, Rowan",12/21/2026,12/23/2026,Reserved,,King,$117.85,2:30 PM,OTA - Booking.com,3
+EX101139,"Hollis, Reese",12/21/2026,12/25/2026,Reserved,,Queen Queen,$153.04,10:00 PM,Brand.com,2
+EX100791,"Hollis, Riley",12/21/2026,12/22/2026,Reserved,,Queen Queen,$146.01,3:00 PM,Brand.com,2
+EX100328,"Hollis, Taylor",12/21/2026,12/22/2026,Reserved,,Queen Queen,$137.09,4:00 PM,AAA/Senior,2
+EX100124,"Juniper, Harper",12/21/2026,12/22/2026,Reserved,,King,$146.09,4:30 PM,Corporate,3
+EX100321,"Juniper, Kendall",12/21/2026,12/22/2026,Reserved,,Queen Queen,$155.34,11:30 PM,Brand.com,2
+EX101374,"Juniper, Reese",12/21/2026,12/22/2026,Reserved,,Queen Queen,$123.66,6:30 PM,Group,3
+EX101659,"Juniper, Skyler",12/21/2026,12/25/2026,Reserved,,King Suite,$199.87,3:00 PM,Walk-in,3
+EX100134,"Kessler, Taylor",12/21/2026,12/22/2026,Reserved,,King Suite,$179.06,3:30 PM,Brand.com,2
+EX100060,"Larkin, Emerson",12/21/2026,12/22/2026,Reserved,,King Suite,$170.97,6:30 PM,AAA/Senior,2
+EX101681,"Larkin, Riley",12/21/2026,12/22/2026,Reserved,,King,$123.44,2:00 PM,Group,3
+EX100624,"Larkin, Rowan",12/21/2026,12/23/2026,Reserved,,Queen Queen,$155.68,4:30 PM,Corporate,1
+EX101285,"Larkin, Sawyer",12/21/2026,12/23/2026,Reserved,,King,$137.47,2:00 PM,OTA - Booking.com,2
+EX101295,"Larkin, Sawyer",12/21/2026,12/24/2026,Reserved,,King,$119.34,7:30 PM,Brand.com,1
+EX100690,"Merritt, Riley",12/21/2026,12/23/2026,Reserved,,Queen Queen,$155.24,2:30 PM,OTA - Booking.com,2
+EX100841,"Norwood, Hayden",12/21/2026,12/23/2026,Reserved,,King,$119.66,4:00 PM,OTA - Expedia,1
+EX101218,"Oakley, Kendall",12/21/2026,12/22/2026,Reserved,,King Suite,$157.90,6:30 PM,Walk-in,2
+EX100868,"Oakley, Parker",12/21/2026,12/22/2026,Reserved,,Queen Queen,$156.60,3:30 PM,AAA/Senior,1
+EX101554,"Prescott, Avery",12/21/2026,12/24/2026,Reserved,,Queen Queen,$154.51,7:00 PM,Brand.com,2
+EX101099,"Prescott, Casey",12/21/2026,12/22/2026,Reserved,,Queen Queen,$132.42,3:00 PM,OTA - Expedia,3
+EX100685,"Prescott, Taylor",12/21/2026,12/25/2026,Reserved,,King Suite,$168.74,6:30 PM,OTA - Booking.com,2
+EX101458,"Quimby, Emerson",12/21/2026,12/23/2026,Reserved,,Queen Queen,$129.95,3:00 PM,Brand.com,3
+EX100709,"Quimby, Sawyer",12/21/2026,12/23/2026,Reserved,,King Suite,$157.01,8:30 PM,OTA - Booking.com,2
+EX100761,"Redfern, Logan",12/21/2026,12/25/2026,Reserved,,King,$143.74,11:00 PM,Corporate,2
+EX100660,"Sterling, Casey",12/21/2026,12/22/2026,Reserved,,King,$123.59,3:00 PM,Walk-in,2
+EX101056,"Sterling, Jordan",12/21/2026,12/24/2026,Reserved,,King,$133.60,11:00 PM,Brand.com,2
+EX100314,"Sterling, Kendall",12/21/2026,12/23/2026,Reserved,,King,$122.02,8:30 PM,OTA - Expedia,2
+EX100722,"Thorne, Sawyer",12/21/2026,12/24/2026,Reserved,,ADA King,$140.36,2:00 PM,OTA - Expedia,3
+EX100607,"Thorne, Skyler",12/21/2026,12/22/2026,Reserved,,King,$117.08,3:30 PM,OTA - Expedia,1
+EX100896,"Alder, Drew",12/22/2026,12/26/2026,Reserved,,Queen Queen,$131.48,7:00 PM,Brand.com,3
+EX100306,"Alder, Riley",12/22/2026,12/26/2026,Reserved,,King,$125.58,9:30 PM,OTA - Expedia,3
+EX101575,"Birch, Avery",12/22/2026,12/24/2026,Reserved,,King,$118.81,3:00 PM,OTA - Expedia,2
+EX100830,"Birch, Morgan",12/22/2026,12/24/2026,Reserved,,King Suite,$168.71,3:30 PM,OTA - Expedia,2
+EX101733,"Cedar, Skyler",12/22/2026,12/25/2026,Reserved,,King,$117.25,5:00 PM,OTA - Expedia,2
+EX100891,"Fairfax, Morgan",12/22/2026,12/24/2026,Reserved,,King,$148.19,3:00 PM,AAA/Senior,2
+EX101615,"Garrow, Jamie",12/22/2026,12/25/2026,Cancelled,,Queen Queen,$141.53,3:00 PM,Brand.com,2
+EX101010,"Hollis, Rowan",12/22/2026,12/23/2026,Reserved,,King,$142.08,3:30 PM,Brand.com,1
+EX101123,"Ingram, Quinn",12/22/2026,12/24/2026,Reserved,,King Suite,$170.51,7:00 PM,OTA - Booking.com,3
+EX101317,"Merritt, Parker",12/22/2026,12/25/2026,Reserved,,King Suite,$162.00,7:30 PM,Brand.com,2
+EX100325,"Norwood, Harper",12/22/2026,12/23/2026,Reserved,,King Suite,$187.45,4:30 PM,OTA - Expedia,2
+EX100192,"Norwood, Riley",12/22/2026,12/26/2026,Reserved,,King Suite,$165.13,8:30 PM,OTA - Expedia,1
+EX101270,"Oakley, Elliot",12/22/2026,12/25/2026,Reserved,,Queen Queen,$143.86,11:00 PM,Brand.com,3
+EX100492,"Oakley, Skyler",12/22/2026,12/26/2026,Reserved,,King,$144.37,10:30 PM,OTA - Expedia,1
+EX100715,"Quimby, Morgan",12/22/2026,12/23/2026,Reserved,,Queen Queen,$124.37,6:30 PM,Group,1
+EX101114,"Redfern, Elliot",12/22/2026,12/24/2026,Reserved,,King,$139.32,3:00 PM,Corporate,1
+EX100522,"Sterling, Skyler",12/22/2026,12/26/2026,Reserved,,King,$124.53,9:30 PM,Group,2
+EX100477,"Thorne, Harper",12/22/2026,12/26/2026,Reserved,,King,$126.62,11:30 PM,OTA - Booking.com,1
+EX101533,"Alder, Riley",12/23/2026,12/25/2026,Reserved,,King Suite,$170.82,7:30 PM,OTA - Expedia,3
+EX101315,"Birch, Parker",12/23/2026,12/24/2026,Reserved,,ADA King,$139.10,2:30 PM,OTA - Booking.com,1
+EX100661,"Dalton, Elliot",12/23/2026,12/24/2026,Reserved,,King Suite,$150.60,5:30 PM,Group,2
+EX101149,"Ellery, Casey",12/23/2026,12/25/2026,Reserved,,King Suite,$169.40,10:00 PM,Brand.com,1
+EX101366,"Ellery, Emerson",12/23/2026,12/27/2026,Reserved,,King,$138.59,3:00 PM,Corporate,1
+EX100961,"Fairfax, Emerson",12/23/2026,12/27/2026,Reserved,,King,$146.31,4:00 PM,OTA - Expedia,2
+EX100943,"Fairfax, Reese",12/23/2026,12/24/2026,Reserved,,ADA King,$136.20,11:30 PM,AAA/Senior,2
+EX101596,"Fairfax, Taylor",12/23/2026,12/25/2026,Reserved,,King,$108.83,9:00 PM,Group,1
+EX100437,"Garrow, Casey",12/23/2026,12/24/2026,Reserved,,Queen Queen,$156.95,4:00 PM,AAA/Senior,2
+EX101515,"Garrow, Logan",12/23/2026,12/27/2026,Reserved,,Queen Queen,$126.28,3:00 PM,OTA - Expedia,3
+EX100903,"Hollis, Avery",12/23/2026,12/25/2026,Reserved,,Queen Queen,$127.41,7:00 PM,Brand.com,1
+EX101013,"Hollis, Casey",12/23/2026,12/24/2026,Reserved,,King,$118.39,9:00 PM,Brand.com,2
+EX100592,"Hollis, Skyler",12/23/2026,12/27/2026,Reserved,,Queen Queen,$131.09,4:30 PM,OTA - Expedia,2
+EX100657,"Juniper, Rowan",12/23/2026,12/27/2026,Reserved,,Queen Queen,$131.95,4:30 PM,Brand.com,3
+EX100290,"Kessler, Avery",12/23/2026,12/25/2026,Reserved,,Queen Queen,$138.80,9:00 PM,AAA/Senior,2
+EX100261,"Kessler, Riley",12/23/2026,12/25/2026,Reserved,,King Suite,$168.05,6:00 PM,Brand.com,2
+EX100448,"Merritt, Casey",12/23/2026,12/27/2026,Reserved,,ADA King,$127.16,3:30 PM,OTA - Expedia,1
+EX101597,"Merritt, Rowan",12/23/2026,12/25/2026,Reserved,,ADA King,$139.98,3:30 PM,OTA - Booking.com,2
+EX101703,"Merritt, Rowan",12/23/2026,12/24/2026,Reserved,,King,$120.77,11:00 PM,Group,2
+EX100155,"Norwood, Harper",12/23/2026,12/27/2026,Reserved,,King,$143.02,10:30 PM,Corporate,2
+EX100584,"Norwood, Reese",12/23/2026,12/27/2026,Reserved,,Queen Queen,$154.28,5:00 PM,OTA - Expedia,1
+EX101464,"Prescott, Casey",12/23/2026,12/24/2026,Reserved,,King Suite,$179.09,3:00 PM,Brand.com,1
+EX101193,"Prescott, Quinn",12/23/2026,12/24/2026,Reserved,,Queen Queen,$141.24,6:30 PM,AAA/Senior,3
+EX100044,"Quimby, Rowan",12/23/2026,12/27/2026,Reserved,,King,$148.11,2:30 PM,AAA/Senior,1
+EX100682,"Redfern, Harper",12/23/2026,12/25/2026,Reserved,,King Suite,$196.93,3:00 PM,AAA/Senior,2
+EX100578,"Redfern, Jamie",12/23/2026,12/24/2026,Reserved,,King,$115.48,3:30 PM,Group,2
+EX101448,"Redfern, Kendall",12/23/2026,12/24/2026,Reserved,,King,$120.12,5:00 PM,Corporate,2
+EX100785,"Sterling, Elliot",12/23/2026,12/24/2026,Reserved,,King,$116.39,7:30 PM,OTA - Booking.com,1
+EX100566,"Birch, Rowan",12/24/2026,12/28/2026,Reserved,,Queen Queen,$129.32,6:00 PM,Walk-in,3
+EX100926,"Birch, Rowan",12/24/2026,12/25/2026,Reserved,,King,$139.09,6:30 PM,OTA - Booking.com,2
+EX100144,"Cedar, Emerson",12/24/2026,12/28/2026,Reserved,,King,$116.22,2:30 PM,OTA - Booking.com,3
+EX101511,"Cedar, Hayden",12/24/2026,12/25/2026,Reserved,,King,$132.08,8:30 PM,OTA - Booking.com,2
+EX101567,"Cedar, Morgan",12/24/2026,12/25/2026,Reserved,,Queen Queen,$126.71,7:30 PM,OTA - Expedia,1
+EX101049,"Fairfax, Hayden",12/24/2026,12/25/2026,Reserved,,King,$120.20,11:00 PM,OTA - Expedia,1
+EX100713,"Fairfax, Logan",12/24/2026,12/27/2026,Reserved,,King,$142.86,7:30 PM,Brand.com,2
+EX101429,"Hollis, Harper",12/24/2026,12/26/2026,Reserved,,King,$117.14,10:30 PM,OTA - Expedia,2
+EX101623,"Ingram, Casey",12/24/2026,12/25/2026,Reserved,,King,$139.52,4:00 PM,Brand.com,1
+EX100238,"Juniper, Parker",12/24/2026,12/26/2026,Reserved,,King,$127.03,7:30 PM,Brand.com,1
+EX101098,"Larkin, Avery",12/24/2026,12/28/2026,Reserved,,King,$142.74,7:30 PM,OTA - Booking.com,2
+EX101272,"Larkin, Drew",12/24/2026,12/25/2026,Reserved,,King Suite,$149.04,4:00 PM,Group,1
+EX100051,"Larkin, Harper",12/24/2026,12/27/2026,Reserved,,King,$118.93,11:30 PM,Brand.com,1
+EX100676,"Larkin, Quinn",12/24/2026,12/26/2026,Reserved,,King,$139.87,8:00 PM,Corporate,2
+EX101212,"Merritt, Drew",12/24/2026,12/25/2026,Reserved,,King,$124.59,11:00 PM,Brand.com,2
+EX100806,"Merritt, Jordan",12/24/2026,12/27/2026,Reserved,,King Suite,$173.07,5:30 PM,OTA - Expedia,2
+EX100182,"Norwood, Jamie",12/24/2026,12/25/2026,Reserved,,Queen Queen,$129.87,2:30 PM,OTA - Booking.com,1
+EX101129,"Oakley, Avery",12/24/2026,12/25/2026,Reserved,,Queen Queen,$148.42,3:00 PM,OTA - Expedia,1
+EX101042,"Oakley, Reese",12/24/2026,12/26/2026,Reserved,,King,$139.62,6:30 PM,Corporate,1
+EX100006,"Quimby, Elliot",12/24/2026,12/25/2026,Cancelled,,Queen Queen,$137.14,6:30 PM,OTA - Expedia,3
+EX101233,"Quimby, Kendall",12/24/2026,12/25/2026,Reserved,,Queen Queen,$152.21,8:30 PM,Brand.com,1
+EX100577,"Quimby, Sawyer",12/24/2026,12/28/2026,Reserved,,King,$126.91,3:00 PM,OTA - Expedia,1
+EX100560,"Sterling, Elliot",12/24/2026,12/25/2026,Reserved,,King Suite,$181.07,10:30 PM,Corporate,1
+EX101678,"Alder, Jamie",12/25/2026,12/28/2026,Reserved,,King,$156.48,3:00 PM,Brand.com,1
+EX100391,"Alder, Taylor",12/25/2026,12/26/2026,Reserved,,King,$178.80,4:30 PM,Brand.com,1
+EX100993,"Cedar, Elliot",12/25/2026,12/27/2026,Reserved,,King Suite,$232.47,4:30 PM,Walk-in,2
+EX101393,"Cedar, Taylor",12/25/2026,12/27/2026,Reserved,,King,$154.48,3:30 PM,Group,3
+EX101008,"Dalton, Jordan",12/25/2026,12/28/2026,Reserved,,King Suite,$174.85,10:30 PM,Group,3
+EX101065,"Dalton, Reese",12/25/2026,12/28/2026,Reserved,,King,$171.45,3:30 PM,OTA - Expedia,2
+EX101451,"Dalton, Riley",12/25/2026,12/26/2026,Reserved,,Queen Queen,$173.80,3:00 PM,OTA - Expedia,3
+EX100455,"Ellery, Harper",12/25/2026,12/28/2026,Reserved,,King,$169.20,9:30 PM,Brand.com,1
+EX100194,"Ellery, Jordan",12/25/2026,12/27/2026,Reserved,,Queen Queen,$159.45,6:30 PM,Corporate,3
+EX101044,"Fairfax, Casey",12/25/2026,12/27/2026,Reserved,,Queen Queen,$190.70,9:30 PM,Corporate,2
+EX101513,"Fairfax, Emerson",12/25/2026,12/29/2026,Reserved,,Queen Queen,$190.21,9:00 PM,Brand.com,1
+EX100233,"Fairfax, Quinn",12/25/2026,12/26/2026,Reserved,,King,$136.50,8:00 PM,Group,2
+EX101175,"Fairfax, Reese",12/25/2026,12/28/2026,Reserved,,Queen Queen,$165.64,3:30 PM,OTA - Expedia,1
+EX100825,"Garrow, Taylor",12/25/2026,12/27/2026,Reserved,,Queen Queen,$192.15,6:30 PM,Corporate,2
+EX100008,"Hollis, Quinn",12/25/2026,12/26/2026,Reserved,,Queen Queen,$158.41,8:00 PM,Walk-in,2
+EX100963,"Juniper, Casey",12/25/2026,12/28/2026,Reserved,,King,$169.91,10:00 PM,Brand.com,1
+EX100501,"Juniper, Riley",12/25/2026,12/29/2026,Reserved,,Queen Queen,$171.18,6:30 PM,Brand.com,3
+EX101124,"Juniper, Sawyer",12/25/2026,12/26/2026,Reserved,,King,$176.14,4:00 PM,Corporate,1
+EX101181,"Kessler, Parker",12/25/2026,12/26/2026,Reserved,,King,$154.31,10:00 PM,Brand.com,1
+EX100581,"Kessler, Sawyer",12/25/2026,12/26/2026,Reserved,,ADA King,$122.15,4:00 PM,Group,1
+EX100327,"Merritt, Logan",12/25/2026,12/27/2026,Reserved,,Queen Queen,$145.30,9:30 PM,Group,1
+EX101273,"Merritt, Logan",12/25/2026,12/26/2026,Reserved,,Queen Queen,$174.63,2:00 PM,Corporate,1
+EX101308,"Merritt, Sawyer",12/25/2026,12/26/2026,Reserved,,King,$166.76,5:00 PM,OTA - Expedia,1
+EX101630,"Norwood, Taylor",12/25/2026,12/27/2026,Reserved,,Queen Queen,$171.98,9:00 PM,OTA - Booking.com,2
+EX101508,"Oakley, Harper",12/25/2026,12/26/2026,Reserved,,King,$151.09,10:00 PM,OTA - Expedia,3
+EX101160,"Oakley, Jamie",12/25/2026,12/26/2026,Reserved,,King,$154.18,3:00 PM,Brand.com,2
+EX100678,"Oakley, Quinn",12/25/2026,12/29/2026,Reserved,,Queen Queen,$197.18,3:30 PM,OTA - Expedia,1
+EX100151,"Prescott, Elliot",12/25/2026,12/26/2026,Reserved,,King,$132.47,7:00 PM,Group,2
+EX101280,"Prescott, Jamie",12/25/2026,12/29/2026,Reserved,,King,$155.58,9:00 PM,OTA - Expedia,1
+EX101385,"Quimby, Elliot",12/25/2026,12/28/2026,Reserved,,King Suite,$224.70,7:00 PM,Brand.com,2
+EX101323,"Quimby, Kendall",12/25/2026,12/26/2026,Reserved,,King,$174.53,8:30 PM,OTA - Expedia,1
+EX100505,"Quimby, Logan",12/25/2026,12/26/2026,Reserved,,King,$157.76,7:30 PM,Brand.com,2
+EX101578,"Quimby, Morgan",12/25/2026,12/29/2026,Reserved,,King,$168.75,3:30 PM,Brand.com,3
+EX100096,"Sterling, Casey",12/25/2026,12/27/2026,Reserved,,King,$169.08,4:30 PM,AAA/Senior,2
+EX101668,"Birch, Harper",12/26/2026,12/28/2026,Reserved,,Queen Queen,$197.30,4:30 PM,Corporate,2
+EX101316,"Cedar, Casey",12/26/2026,12/28/2026,Reserved,,King,$169.47,5:30 PM,OTA - Booking.com,1
+EX101211,"Dalton, Casey",12/26/2026,12/29/2026,Reserved,,ADA King,$169.19,5:00 PM,OTA - Booking.com,2
+EX100834,"Dalton, Elliot",12/26/2026,12/27/2026,Reserved,,Queen Queen,$160.93,5:00 PM,Brand.com,1
+EX100537,"Dalton, Harper",12/26/2026,12/27/2026,Reserved,,King,$135.61,4:00 PM,Group,1
+EX101529,"Dalton, Hayden",12/26/2026,12/27/2026,Reserved,,King,$176.19,7:30 PM,OTA - Booking.com,1
+EX101052,"Dalton, Morgan",12/26/2026,12/29/2026,Reserved,,King,$176.27,7:00 PM,OTA - Expedia,2
+EX100551,"Dalton, Riley",12/26/2026,12/27/2026,Reserved,,Queen Queen,$188.49,5:00 PM,Brand.com,1
+EX101738,"Ellery, Kendall",12/26/2026,12/28/2026,Reserved,,King,$143.87,7:30 PM,Corporate,1
+EX100198,"Ellery, Sawyer",12/26/2026,12/30/2026,Reserved,,King,$177.87,7:00 PM,Walk-in,1
+EX101725,"Ellery, Skyler",12/26/2026,12/27/2026,Reserved,,King,$182.09,3:30 PM,Walk-in,3
+EX101595,"Fairfax, Parker",12/26/2026,12/29/2026,Reserved,,King,$176.13,8:30 PM,Corporate,2
+EX101092,"Hollis, Quinn",12/26/2026,12/30/2026,Reserved,,Queen Queen,$190.56,2:00 PM,Brand.com,1
+EX101341,"Ingram, Kendall",12/26/2026,12/27/2026,Reserved,,Queen Queen,$147.09,2:00 PM,Group,1
+EX100048,"Ingram, Morgan",12/26/2026,12/27/2026,Reserved,,Queen Queen,$164.04,7:30 PM,Brand.com,1
+EX101325,"Juniper, Logan",12/26/2026,12/27/2026,Reserved,,King,$162.55,5:00 PM,Brand.com,1
+EX100260,"Juniper, Reese",12/26/2026,12/30/2026,Reserved,,Queen Queen,$170.38,6:30 PM,OTA - Expedia,1
+EX101345,"Juniper, Taylor",12/26/2026,12/27/2026,Reserved,,Queen Queen,$190.54,5:30 PM,Brand.com,3
+EX100846,"Kessler, Jordan",12/26/2026,12/27/2026,Reserved,,King,$160.63,10:00 PM,AAA/Senior,3
+EX100819,"Kessler, Riley",12/26/2026,12/29/2026,Reserved,,King,$171.73,9:00 PM,OTA - Expedia,1
+EX100869,"Merritt, Logan",12/26/2026,12/27/2026,Reserved,,King Suite,$207.09,10:00 PM,Brand.com,1
+EX101275,"Norwood, Logan",12/26/2026,12/28/2026,Reserved,,King Suite,$225.12,10:00 PM,OTA - Expedia,2
+EX100297,"Norwood, Rowan",12/26/2026,12/27/2026,Reserved,,Queen Queen,$196.07,7:00 PM,OTA - Expedia,2
+EX100264,"Oakley, Drew",12/26/2026,12/27/2026,Reserved,,Queen Queen,$161.47,10:00 PM,Walk-in,2
+EX100367,"Quimby, Parker",12/26/2026,12/27/2026,Reserved,,King,$157.76,3:30 PM,Corporate,1
+EX100538,"Quimby, Parker",12/26/2026,12/29/2026,Reserved,,Queen Queen,$188.94,3:30 PM,OTA - Expedia,1
+EX100459,"Quimby, Riley",12/26/2026,12/28/2026,Reserved,,King,$156.03,9:30 PM,OTA - Expedia,1
+EX101283,"Redfern, Avery",12/26/2026,12/30/2026,Reserved,,King Suite,$200.42,9:00 PM,Walk-in,1
+EX100309,"Redfern, Drew",12/26/2026,12/27/2026,Reserved,,Queen Queen,$174.35,10:00 PM,OTA - Booking.com,1
+EX100821,"Redfern, Emerson",12/26/2026,12/27/2026,Reserved,,ADA King,$170.33,4:30 PM,OTA - Expedia,2
+EX101034,"Sterling, Casey",12/26/2026,12/30/2026,Reserved,,King,$177.74,8:00 PM,AAA/Senior,3
+EX100756,"Sterling, Taylor",12/26/2026,12/28/2026,Reserved,,King,$155.28,10:00 PM,Corporate,2
+EX100635,"Thorne, Drew",12/26/2026,12/28/2026,Reserved,,Queen Queen,$164.15,7:00 PM,OTA - Booking.com,2
+EX101642,"Thorne, Drew",12/26/2026,12/27/2026,Reserved,,King,$168.47,3:00 PM,OTA - Expedia,1
+EX101228,"Thorne, Skyler",12/26/2026,12/29/2026,Reserved,,King,$128.49,8:30 PM,Group,2
+EX100683,"Alder, Casey",12/27/2026,12/29/2026,Reserved,,King,$130.31,11:30 PM,OTA - Expedia,1
+EX100002,"Alder, Kendall",12/27/2026,12/31/2026,Reserved,,ADA King,$118.55,8:00 PM,Brand.com,2
+EX101241,"Dalton, Jamie",12/27/2026,12/29/2026,Reserved,,Queen Queen,$140.44,9:00 PM,OTA - Expedia,2
+EX100398,"Dalton, Jordan",12/27/2026,12/31/2026,Reserved,,ADA King,$126.92,2:00 PM,Brand.com,2
+EX101401,"Dalton, Kendall",12/27/2026,12/29/2026,Reserved,,Queen Queen,$158.78,8:30 PM,OTA - Expedia,1
+EX100726,"Dalton, Rowan",12/27/2026,12/29/2026,Reserved,,Queen Queen,$136.45,3:00 PM,Corporate,1
+EX100336,"Ellery, Elliot",12/27/2026,12/29/2026,Reserved,,Queen Queen,$155.51,9:00 PM,OTA - Expedia,1
+EX100646,"Fairfax, Riley",12/27/2026,12/29/2026,Reserved,,King,$147.83,3:00 PM,OTA - Booking.com,1
+EX100016,"Garrow, Sawyer",12/27/2026,12/31/2026,Reserved,,King Suite,$169.30,3:30 PM,AAA/Senior,1
+EX100092,"Hollis, Harper",12/27/2026,12/29/2026,Reserved,,ADA King,$143.51,2:30 PM,OTA - Expedia,2
+EX101470,"Hollis, Logan",12/27/2026,12/29/2026,Reserved,,King,$119.31,7:00 PM,Brand.com,2
+EX101656,"Kessler, Jordan",12/27/2026,12/30/2026,Reserved,,Queen Queen,$147.87,9:00 PM,OTA - Expedia,3
+EX100070,"Larkin, Skyler",12/27/2026,12/31/2026,Reserved,,King,$118.55,9:00 PM,Corporate,2
+EX100997,"Merritt, Taylor",12/27/2026,12/28/2026,Reserved,,King Suite,$180.24,5:30 PM,Brand.com,1
+EX100288,"Norwood, Drew",12/27/2026,12/28/2026,Reserved,,King,$146.52,5:30 PM,Corporate,2
+EX101736,"Prescott, Jordan",12/27/2026,12/28/2026,Reserved,,King,$126.88,6:30 PM,OTA - Expedia,1
+EX101255,"Quimby, Casey",12/27/2026,12/31/2026,Reserved,,King,$117.63,9:30 PM,Corporate,1
+EX101487,"Redfern, Logan",12/27/2026,12/29/2026,Reserved,,King,$128.69,3:30 PM,OTA - Expedia,1
+EX100939,"Sterling, Harper",12/27/2026,12/31/2026,Reserved,,King Suite,$198.80,3:30 PM,Corporate,1
+EX100246,"Sterling, Kendall",12/27/2026,12/28/2026,Reserved,,ADA King,$148.01,3:00 PM,OTA - Expedia,3
+EX101722,"Thorne, Parker",12/27/2026,12/28/2026,Reserved,,Queen Queen,$152.53,11:30 PM,OTA - Booking.com,1
+EX100960,"Thorne, Skyler",12/27/2026,12/31/2026,Reserved,,Queen Queen,$135.98,10:30 PM,Walk-in,1
+EX101185,"Alder, Casey",12/28/2026,12/30/2026,Reserved,,King,$128.10,3:00 PM,OTA - Booking.com,1
+EX100356,"Alder, Riley",12/28/2026,12/29/2026,Reserved,,King,$121.90,4:00 PM,OTA - Expedia,2
+EX100268,"Alder, Taylor",12/28/2026,12/31/2026,Reserved,,King,$144.36,2:00 PM,OTA - Expedia,2
+EX101303,"Dalton, Avery",12/28/2026,12/29/2026,Reserved,,King,$117.80,7:30 PM,OTA - Expedia,2
+EX101224,"Hollis, Avery",12/28/2026,12/30/2026,Reserved,,King Suite,$166.17,3:30 PM,Walk-in,1
+EX100394,"Ingram, Skyler",12/28/2026,12/29/2026,Reserved,,King,$138.17,11:30 PM,Corporate,3
+EX101666,"Kessler, Emerson",12/28/2026,12/29/2026,Reserved,,King,$119.44,11:00 PM,OTA - Expedia,3
+EX101690,"Kessler, Harper",12/28/2026,12/29/2026,Reserved,,King Suite,$193.34,7:00 PM,Brand.com,1
+EX100058,"Larkin, Morgan",12/28/2026,01/01/2027,Reserved,,Queen Queen,$134.00,9:30 PM,AAA/Senior,2
+EX101745,"Merritt, Casey",12/28/2026,12/30/2026,Reserved,,King,$129.89,8:30 PM,OTA - Expedia,1
+EX100909,"Norwood, Harper",12/28/2026,12/30/2026,Reserved,,King,$125.52,3:00 PM,OTA - Expedia,2
+EX101714,"Norwood, Logan",12/28/2026,12/29/2026,Reserved,,King Suite,$196.51,10:00 PM,OTA - Booking.com,3
+EX101048,"Oakley, Drew",12/28/2026,12/29/2026,Reserved,,King,$113.53,2:00 PM,Group,1
+EX101574,"Quimby, Harper",12/28/2026,01/01/2027,Reserved,,King Suite,$195.85,3:30 PM,Brand.com,1
+EX100094,"Quimby, Skyler",12/28/2026,12/29/2026,Reserved,,King Suite,$169.31,6:00 PM,AAA/Senior,2
+EX100550,"Redfern, Jordan",12/28/2026,12/31/2026,Reserved,,Queen Queen,$147.10,8:30 PM,AAA/Senior,2
+EX100858,"Redfern, Reese",12/28/2026,12/29/2026,Reserved,,King,$130.15,6:30 PM,OTA - Booking.com,1
+EX101730,"Redfern, Taylor",12/28/2026,01/01/2027,Reserved,,King,$126.52,5:30 PM,Brand.com,2
+EX101370,"Thorne, Hayden",12/28/2026,12/29/2026,Reserved,,Queen Queen,$151.36,9:30 PM,Walk-in,1
+EX101617,"Thorne, Riley",12/28/2026,12/29/2026,Reserved,,King,$120.49,5:30 PM,Group,1
+EX101389,"Alder, Emerson",12/29/2026,12/30/2026,Reserved,,King,$141.82,5:30 PM,Corporate,2
+EX100333,"Birch, Taylor",12/29/2026,12/30/2026,Reserved,,ADA King,$117.30,8:00 PM,Corporate,1
+EX101182,"Dalton, Drew",12/29/2026,12/30/2026,Reserved,,King,$131.75,9:00 PM,OTA - Expedia,3
+EX100368,"Ellery, Jamie",12/29/2026,12/30/2026,Reserved,,King,$142.40,8:30 PM,Brand.com,2
+EX100684,"Ellery, Logan",12/29/2026,01/02/2027,Reserved,,King Suite,$190.58,5:30 PM,OTA - Expedia,3
+EX100255,"Fairfax, Parker",12/29/2026,12/30/2026,Reserved,,King,$139.63,10:00 PM,OTA - Expedia,2
+EX100856,"Garrow, Jordan",12/29/2026,01/01/2027,Reserved,,King,$123.54,9:30 PM,OTA - Booking.com,2
+EX101675,"Hollis, Casey",12/29/2026,01/02/2027,Reserved,,Queen Queen,$130.32,6:30 PM,OTA - Expedia,1
+EX100293,"Hollis, Rowan",12/29/2026,12/31/2026,Reserved,,King,$144.66,10:00 PM,Brand.com,1
+EX101752,"Ingram, Avery",12/29/2026,01/01/2027,Cancelled,,King Suite,$143.71,11:30 PM,Group,1
+EX101035,"Ingram, Elliot",12/29/2026,12/30/2026,Reserved,,King Suite,$194.72,7:00 PM,OTA - Booking.com,2
+EX100867,"Juniper, Parker",12/29/2026,01/01/2027,Reserved,,King,$139.98,7:00 PM,OTA - Booking.com,3
+EX101184,"Juniper, Reese",12/29/2026,12/31/2026,Reserved,,King,$134.75,8:30 PM,Brand.com,3
+EX101493,"Juniper, Sawyer",12/29/2026,01/01/2027,Reserved,,King Suite,$178.14,3:00 PM,Brand.com,2
+EX101676,"Kessler, Skyler",12/29/2026,01/01/2027,Reserved,,King,$121.64,11:30 PM,OTA - Expedia,2
+EX101696,"Larkin, Harper",12/29/2026,12/30/2026,Reserved,,Queen Queen,$130.17,6:00 PM,AAA/Senior,1
+EX100244,"Larkin, Hayden",12/29/2026,12/30/2026,Reserved,,Queen Queen,$136.19,4:30 PM,AAA/Senior,2
+EX101653,"Larkin, Kendall",12/29/2026,12/30/2026,Reserved,,King,$120.32,11:30 PM,OTA - Booking.com,2
+EX101188,"Larkin, Logan",12/29/2026,12/30/2026,Reserved,,Queen Queen,$151.05,11:30 PM,Brand.com,1
+EX100509,"Merritt, Harper",12/29/2026,01/01/2027,Reserved,,Queen Queen,$140.45,2:30 PM,Brand.com,2
+EX100536,"Merritt, Morgan",12/29/2026,12/31/2026,Reserved,,King,$121.67,4:00 PM,Corporate,3
+EX100027,"Norwood, Quinn",12/29/2026,12/30/2026,Reserved,,King Suite,$149.03,2:30 PM,Group,1
+EX100211,"Oakley, Elliot",12/29/2026,12/30/2026,Reserved,,King,$123.05,8:30 PM,Brand.com,2
+EX100364,"Oakley, Parker",12/29/2026,12/31/2026,Reserved,,King,$143.29,2:00 PM,Brand.com,2
+EX100237,"Prescott, Jordan",12/29/2026,01/01/2027,Reserved,,Queen Queen,$132.64,11:00 PM,OTA - Expedia,2
+EX100316,"Quimby, Parker",12/29/2026,12/30/2026,Reserved,,King,$147.17,5:30 PM,OTA - Booking.com,2
+EX100952,"Redfern, Kendall",12/29/2026,12/30/2026,Reserved,,Queen Queen,$133.07,4:30 PM,OTA - Booking.com,3
+EX101072,"Redfern, Rowan",12/29/2026,01/02/2027,Reserved,,Queen Queen,$159.30,11:30 PM,Brand.com,1
+EX100154,"Redfern, Taylor",12/29/2026,12/31/2026,Reserved,,Queen Queen,$137.35,10:30 PM,Corporate,2
+EX101535,"Sterling, Elliot",12/29/2026,12/30/2026,Reserved,,King Suite,$173.22,2:00 PM,AAA/Senior,2
+EX100118,"Sterling, Logan",12/29/2026,01/01/2027,Reserved,,King,$123.38,5:00 PM,OTA - Expedia,2
+EX100172,"Thorne, Jamie",12/29/2026,12/30/2026,Reserved,,King,$131.20,10:30 PM,OTA - Expedia,1
+EX100598,"Alder, Parker",12/30/2026,01/02/2027,Reserved,,Queen Queen,$129.96,7:30 PM,OTA - Booking.com,2
+EX101296,"Alder, Parker",12/30/2026,01/01/2027,Reserved,,King Suite,$182.64,5:30 PM,OTA - Expedia,3
+EX101587,"Birch, Skyler",12/30/2026,12/31/2026,Reserved,,Queen Queen,$129.47,6:00 PM,OTA - Expedia,3
+EX101566,"Cedar, Kendall",12/30/2026,01/03/2027,Reserved,,King,$134.89,6:30 PM,OTA - Expedia,2
+EX100126,"Fairfax, Jordan",12/30/2026,12/31/2026,Reserved,,King,$123.47,2:30 PM,Brand.com,1
+EX100714,"Garrow, Quinn",12/30/2026,01/03/2027,Reserved,,King,$127.19,8:30 PM,AAA/Senior,3
+EX101744,"Hollis, Morgan",12/30/2026,12/31/2026,Reserved,,Queen Queen,$141.46,4:00 PM,Brand.com,1
+EX101238,"Ingram, Harper",12/30/2026,12/31/2026,Reserved,,King,$142.08,8:30 PM,OTA - Booking.com,2
+EX101007,"Ingram, Reese",12/30/2026,01/01/2027,Reserved,,King,$132.78,3:30 PM,OTA - Expedia,2
+EX101716,"Ingram, Skyler",12/30/2026,01/03/2027,Reserved,,Queen Queen,$143.23,3:30 PM,Brand.com,1
+EX100712,"Juniper, Quinn",12/30/2026,01/01/2027,Reserved,,Queen Queen,$127.23,4:30 PM,Group,1
+EX100644,"Kessler, Morgan",12/30/2026,01/01/2027,Reserved,,King Suite,$193.69,4:00 PM,Brand.com,1
+EX100988,"Larkin, Hayden",12/30/2026,01/03/2027,Cancelled,,Queen Queen,$142.43,3:00 PM,Brand.com,2
+EX101638,"Merritt, Morgan",12/30/2026,01/02/2027,Reserved,,King,$119.47,10:00 PM,AAA/Senior,2
+EX100342,"Norwood, Casey",12/30/2026,12/31/2026,Reserved,,Queen Queen,$136.44,11:00 PM,Corporate,3
+EX101402,"Norwood, Parker",12/30/2026,12/31/2026,Reserved,,Queen Queen,$145.33,3:30 PM,Corporate,1
+EX100181,"Oakley, Taylor",12/30/2026,01/01/2027,Reserved,,King,$139.37,7:30 PM,Brand.com,3
+EX100405,"Quimby, Quinn",12/30/2026,12/31/2026,Reserved,,King,$108.66,3:00 PM,Group,1
+EX101475,"Redfern, Quinn",12/30/2026,01/01/2027,Reserved,,Queen Queen,$141.77,2:30 PM,OTA - Expedia,2
+EX100985,"Thorne, Morgan",12/30/2026,12/31/2026,Reserved,,ADA King,$146.95,3:00 PM,AAA/Senior,1
+EX101403,"Alder, Parker",12/31/2026,01/02/2027,Reserved,,Queen Queen,$147.82,11:30 PM,Brand.com,1
+EX100374,"Birch, Logan",12/31/2026,01/01/2027,Reserved,,King,$136.20,11:30 PM,OTA - Expedia,1
+EX100716,"Cedar, Harper",12/31/2026,01/02/2027,Reserved,,King Suite,$183.38,3:30 PM,Brand.com,3
+EX100527,"Dalton, Sawyer",12/31/2026,01/02/2027,Reserved,,Queen Queen,$126.99,5:30 PM,OTA - Expedia,2
+EX100232,"Fairfax, Hayden",12/31/2026,01/03/2027,Reserved,,King,$105.48,3:30 PM,Group,1
+EX100829,"Garrow, Rowan",12/31/2026,01/01/2027,Reserved,,Queen Queen,$108.89,11:30 PM,Group,2
+EX101604,"Ingram, Taylor",12/31/2026,01/04/2027,Reserved,,Queen Queen,$152.35,2:30 PM,OTA - Expedia,3
+EX101443,"Juniper, Skyler",12/31/2026,01/04/2027,Reserved,,King Suite,$161.12,4:30 PM,Brand.com,2
+EX101239,"Kessler, Jamie",12/31/2026,01/01/2027,Reserved,,ADA King,$119.62,5:30 PM,Brand.com,1
+EX101004,"Larkin, Hayden",12/31/2026,01/02/2027,Cancelled,,King,$117.50,10:30 PM,AAA/Senior,1
+EX101357,"Larkin, Logan",12/31/2026,01/01/2027,Reserved,,Queen Queen,$134.85,3:00 PM,OTA - Expedia,3
+EX101231,"Merritt, Casey",12/31/2026,01/01/2027,Reserved,,King Suite,$167.83,8:30 PM,Brand.com,1
+EX100777,"Merritt, Emerson",12/31/2026,01/01/2027,Reserved,,Queen Queen,$155.91,6:00 PM,OTA - Expedia,2
+EX100413,"Oakley, Harper",12/31/2026,01/01/2027,Reserved,,King,$120.98,2:30 PM,OTA - Booking.com,1
+EX101198,"Oakley, Harper",12/31/2026,01/03/2027,Reserved,,Queen Queen,$134.08,3:00 PM,OTA - Expedia,1
+EX101741,"Oakley, Quinn",12/31/2026,01/02/2027,Reserved,,Queen Queen,$150.67,5:30 PM,OTA - Expedia,3
+EX101519,"Quimby, Skyler",12/31/2026,01/01/2027,Reserved,,Queen Queen,$136.05,10:00 PM,Brand.com,2
+EX100717,"Redfern, Parker",12/31/2026,01/02/2027,Reserved,,King,$132.67,8:00 PM,Brand.com,3
+EX100849,"Sterling, Jordan",12/31/2026,01/01/2027,Reserved,,King Suite,$186.22,2:00 PM,Corporate,1
+EX101256,"Sterling, Logan",12/31/2026,01/01/2027,Reserved,,Queen Queen,$131.98,3:30 PM,Group,1
+EX100878,"Thorne, Morgan",12/31/2026,01/01/2027,Reserved,,King,$139.47,8:30 PM,Brand.com,1
+EX100511,"Alder, Jamie",01/01/2027,01/02/2027,Reserved,,King,$143.83,6:00 PM,Walk-in,1
+EX100728,"Alder, Jamie",01/01/2027,01/02/2027,Reserved,,King,$177.35,3:00 PM,Walk-in,2
+EX100295,"Alder, Sawyer",01/01/2027,01/02/2027,Reserved,,King,$172.71,11:30 PM,OTA - Expedia,1
+EX100812,"Cedar, Elliot",01/01/2027,01/02/2027,Reserved,,King,$154.86,4:00 PM,Walk-in,1
+EX100193,"Cedar, Hayden",01/01/2027,01/02/2027,Reserved,,King,$170.77,11:30 PM,OTA - Booking.com,3
+EX100669,"Cedar, Parker",01/01/2027,01/03/2027,Reserved,,Queen Queen,$190.97,4:30 PM,OTA - Expedia,1
+EX100778,"Cedar, Rowan",01/01/2027,01/03/2027,Reserved,,King,$161.10,8:00 PM,OTA - Booking.com,2
+EX100447,"Dalton, Jamie",01/01/2027,01/02/2027,Reserved,,King,$145.43,9:30 PM,Brand.com,2
+EX100986,"Dalton, Taylor",01/01/2027,01/02/2027,Reserved,,King,$177.45,2:00 PM,OTA - Expedia,2
+EX101717,"Ellery, Logan",01/01/2027,01/03/2027,Reserved,,King Suite,$239.28,2:00 PM,Brand.com,2
+EX100557,"Fairfax, Drew",01/01/2027,01/05/2027,Reserved,,King,$161.62,10:30 PM,Brand.com,1
+EX101164,"Fairfax, Morgan",01/01/2027,01/04/2027,Reserved,,King,$160.95,8:30 PM,Brand.com,2
+EX100828,"Garrow, Avery",01/01/2027,01/02/2027,Cancelled,,ADA King,$167.74,9:30 PM,OTA - Expedia,1
+EX101190,"Garrow, Parker",01/01/2027,01/03/2027,Reserved,,King,$178.28,5:00 PM,Brand.com,1
+EX101419,"Garrow, Reese",01/01/2027,01/03/2027,Reserved,,King,$144.17,9:00 PM,OTA - Expedia,2
+EX100832,"Hollis, Rowan",01/01/2027,01/03/2027,Reserved,,King,$159.90,11:00 PM,Brand.com,1
+EX101240,"Hollis, Skyler",01/01/2027,01/02/2027,Reserved,,King Suite,$197.93,7:30 PM,OTA - Expedia,2
+EX100788,"Ingram, Avery",01/01/2027,01/05/2027,Reserved,,Queen Queen,$158.64,7:30 PM,Group,1
+EX101165,"Juniper, Elliot",01/01/2027,01/02/2027,Reserved,,King,$154.49,2:30 PM,OTA - Expedia,2
+EX100132,"Juniper, Harper",01/01/2027,01/04/2027,Reserved,,King,$161.41,2:30 PM,Walk-in,3
+EX101488,"Kessler, Harper",01/01/2027,01/02/2027,Reserved,,King,$179.47,7:00 PM,OTA - Booking.com,2
+EX100390,"Kessler, Parker",01/01/2027,01/04/2027,Reserved,,Queen Queen,$164.12,8:00 PM,Brand.com,2
+EX101169,"Kessler, Skyler",01/01/2027,01/02/2027,Reserved,,King Suite,$213.21,7:30 PM,Brand.com,3
+EX101501,"Larkin, Elliot",01/01/2027,01/02/2027,Cancelled,,Queen Queen,$144.25,9:30 PM,Group,3
+EX101685,"Larkin, Harper",01/01/2027,01/03/2027,Reserved,,King,$177.55,4:00 PM,OTA - Booking.com,1
+EX101450,"Larkin, Jamie",01/01/2027,01/05/2027,Reserved,,Queen Queen,$163.03,4:30 PM,Group,3
+EX101152,"Larkin, Reese",01/01/2027,01/05/2027,Reserved,,King Suite,$196.16,5:00 PM,Brand.com,2
+EX100360,"Merritt, Logan",01/01/2027,01/03/2027,Reserved,,King Suite,$218.46,3:30 PM,Corporate,1
+EX100650,"Merritt, Morgan",01/01/2027,01/05/2027,Reserved,,King,$173.24,8:30 PM,OTA - Booking.com,3
+EX100881,"Norwood, Avery",01/01/2027,01/04/2027,Reserved,,King Suite,$175.92,2:30 PM,Group,2
+EX100361,"Norwood, Elliot",01/01/2027,01/02/2027,Reserved,,King Suite,$222.91,9:00 PM,OTA - Booking.com,3
+EX100101,"Norwood, Jamie",01/01/2027,01/04/2027,Reserved,,Queen Queen,$176.81,8:30 PM,Brand.com,3
+EX100312,"Norwood, Morgan",01/01/2027,01/05/2027,Reserved,,King,$175.68,3:00 PM,OTA - Expedia,3
+EX100895,"Norwood, Morgan",01/01/2027,01/04/2027,Reserved,,King,$174.25,2:30 PM,OTA - Booking.com,3
+EX101538,"Oakley, Elliot",01/01/2027,01/05/2027,Reserved,,King,$181.49,10:00 PM,Brand.com,2
+EX101411,"Oakley, Quinn",01/01/2027,01/02/2027,Reserved,,King,$152.53,10:00 PM,OTA - Expedia,1
+EX100534,"Oakley, Rowan",01/01/2027,01/02/2027,Reserved,,Queen Queen,$158.76,3:30 PM,Brand.com,1
+EX101199,"Oakley, Sawyer",01/01/2027,01/02/2027,Cancelled,,King,$175.49,4:00 PM,OTA - Booking.com,3
+EX100426,"Prescott, Elliot",01/01/2027,01/03/2027,Reserved,,King,$169.38,6:00 PM,OTA - Booking.com,3
+EX101053,"Prescott, Logan",01/01/2027,01/03/2027,Reserved,,Queen Queen,$179.19,11:00 PM,Corporate,2
+EX100422,"Quimby, Harper",01/01/2027,01/03/2027,Reserved,,King,$152.64,6:00 PM,OTA - Expedia,3
+EX100764,"Redfern, Morgan",01/01/2027,01/02/2027,Reserved,,King,$173.07,3:30 PM,Corporate,1
+EX101449,"Sterling, Avery",01/01/2027,01/02/2027,Reserved,,King,$176.02,7:30 PM,OTA - Expedia,2
+EX100677,"Sterling, Emerson",01/01/2027,01/04/2027,Reserved,,King,$149.96,9:30 PM,Group,3
+EX100363,"Sterling, Skyler",01/01/2027,01/03/2027,Reserved,,King Suite,$199.11,9:00 PM,Group,3
+EX100145,"Thorne, Avery",01/01/2027,01/02/2027,Reserved,,King,$170.13,11:30 PM,Brand.com,1
+EX100470,"Thorne, Elliot",01/01/2027,01/05/2027,Reserved,,King,$161.53,9:00 PM,Brand.com,1
+EX101658,"Alder, Casey",01/02/2027,01/05/2027,Reserved,,Queen Queen,$157.29,9:00 PM,AAA/Senior,3
+EX100160,"Alder, Elliot",01/02/2027,01/03/2027,Reserved,,King Suite,$205.39,5:30 PM,Brand.com,1
+EX101632,"Alder, Jamie",01/02/2027,01/06/2027,Reserved,,ADA King,$176.32,8:30 PM,AAA/Senior,2
+EX100781,"Alder, Riley",01/02/2027,01/06/2027,Reserved,,King Suite,$194.25,6:30 PM,OTA - Booking.com,1
+EX101737,"Birch, Reese",01/02/2027,01/03/2027,Reserved,,Queen Queen,$168.48,6:30 PM,Brand.com,2
+EX101321,"Cedar, Casey",01/02/2027,01/04/2027,Reserved,,King Suite,$215.59,3:30 PM,Brand.com,2
+EX100454,"Dalton, Taylor",01/02/2027,01/04/2027,Reserved,,King,$176.39,5:00 PM,Brand.com,2
+EX101663,"Ellery, Casey",01/02/2027,01/05/2027,Reserved,,King,$137.08,4:30 PM,Group,3
+EX101446,"Fairfax, Kendall",01/02/2027,01/03/2027,Reserved,,King,$169.26,3:00 PM,Brand.com,1
+EX101503,"Garrow, Harper",01/02/2027,01/05/2027,Reserved,,King,$162.82,5:00 PM,AAA/Senior,2
+EX101153,"Garrow, Jordan",01/02/2027,01/04/2027,Reserved,,King,$172.17,10:00 PM,Corporate,1
+EX101023,"Garrow, Skyler",01/02/2027,01/03/2027,Reserved,,King,$181.64,7:30 PM,OTA - Booking.com,2
+EX100879,"Hollis, Skyler",01/02/2027,01/06/2027,Reserved,,King Suite,$226.50,7:30 PM,OTA - Booking.com,2
+EX101210,"Ingram, Drew",01/02/2027,01/03/2027,Reserved,,Queen Queen,$174.18,3:30 PM,OTA - Expedia,2
+EX100408,"Ingram, Rowan",01/02/2027,01/03/2027,Reserved,,Queen Queen,$189.72,8:00 PM,OTA - Expedia,2
+EX100161,"Juniper, Elliot",01/02/2027,01/03/2027,Reserved,,King,$146.15,3:00 PM,OTA - Booking.com,1
+EX101254,"Kessler, Hayden",01/02/2027,01/03/2027,Reserved,,Queen Queen,$190.34,11:30 PM,Brand.com,2
+EX100767,"Kessler, Sawyer",01/02/2027,01/03/2027,Reserved,,Queen Queen,$192.66,5:00 PM,Corporate,3
+EX100615,"Merritt, Rowan",01/02/2027,01/03/2027,Reserved,,King,$139.59,11:00 PM,Group,1
+EX100000,"Norwood, Drew",01/02/2027,01/04/2027,Reserved,,King,$153.16,7:00 PM,OTA - Expedia,1
+EX100927,"Prescott, Reese",01/02/2027,01/04/2027,Reserved,,ADA King,$150.45,7:00 PM,Brand.com,2
+EX101027,"Prescott, Rowan",01/02/2027,01/06/2027,Cancelled,,King,$158.93,4:30 PM,Brand.com,1
+EX101688,"Quimby, Avery",01/02/2027,01/05/2027,Reserved,,King,$182.17,7:00 PM,Brand.com,1
+EX100569,"Quimby, Quinn",01/02/2027,01/03/2027,Reserved,,King,$168.55,11:00 PM,Brand.com,2
+EX101348,"Redfern, Jordan",01/02/2027,01/03/2027,Reserved,,King,$165.57,9:00 PM,Corporate,2
+EX101514,"Sterling, Parker",01/02/2027,01/04/2027,Reserved,,ADA King,$147.27,6:00 PM,Corporate,3
+EX100117,"Thorne, Casey",01/02/2027,01/05/2027,Reserved,,King Suite,$195.15,5:00 PM,OTA - Expedia,1
+EX100571,"Thorne, Jamie",01/02/2027,01/04/2027,Reserved,,Queen Queen,$168.26,10:00 PM,Brand.com,2
+EX101463,"Thorne, Kendall",01/02/2027,01/03/2027,Reserved,,King,$155.98,2:30 PM,OTA - Expedia,1
+EX101101,"Alder, Jamie",01/03/2027,01/04/2027,Reserved,,Queen Queen,$131.87,5:30 PM,Corporate,2
+EX100666,"Cedar, Casey",01/03/2027,01/04/2027,Cancelled,,King Suite,$194.43,7:30 PM,OTA - Expedia,1
+EX100079,"Dalton, Emerson",01/03/2027,01/05/2027,Reserved,,King,$128.92,4:30 PM,Brand.com,3
+EX101564,"Dalton, Harper",01/03/2027,01/04/2027,Reserved,,Queen Queen,$156.34,8:00 PM,AAA/Senior,2
+EX100109,"Dalton, Jordan",01/03/2027,01/04/2027,Reserved,,King,$141.01,9:30 PM,OTA - Booking.com,3
+EX100790,"Dalton, Rowan",01/03/2027,01/04/2027,Reserved,,King,$148.20,3:00 PM,Brand.com,1
+EX101512,"Ellery, Elliot",01/03/2027,01/04/2027,Reserved,,Queen Queen,$154.24,6:00 PM,OTA - Booking.com,3
+EX100638,"Ellery, Morgan",01/03/2027,01/04/2027,Reserved,,Queen Queen,$139.74,10:00 PM,OTA - Expedia,1
+EX100987,"Fairfax, Kendall",01/03/2027,01/04/2027,Reserved,,King,$123.60,8:30 PM,OTA - Expedia,3
+EX100619,"Ingram, Casey",01/03/2027,01/04/2027,Reserved,,ADA King,$128.63,8:00 PM,Brand.com,1
+EX100143,"Ingram, Morgan",01/03/2027,01/04/2027,Reserved,,Queen Queen,$128.12,8:30 PM,Brand.com,2
+EX100458,"Juniper, Casey",01/03/2027,01/05/2027,Reserved,,King,$131.26,9:30 PM,Brand.com,2
+EX101222,"Juniper, Emerson",01/03/2027,01/05/2027,Reserved,,King,$122.86,9:30 PM,Brand.com,1
+EX101311,"Juniper, Sawyer",01/03/2027,01/05/2027,Reserved,,King,$128.15,11:30 PM,Corporate,3
+EX100304,"Larkin, Emerson",01/03/2027,01/04/2027,Reserved,,King,$116.69,9:00 PM,Brand.com,1
+EX100496,"Prescott, Jordan",01/03/2027,01/07/2027,Reserved,,King,$139.48,7:30 PM,Corporate,2
+EX101628,"Quimby, Skyler",01/03/2027,01/05/2027,Cancelled,,King,$110.73,6:30 PM,Group,3
+EX100693,"Sterling, Hayden",01/03/2027,01/04/2027,Reserved,,King,$120.32,10:30 PM,OTA - Expedia,3
+EX101689,"Thorne, Drew",01/03/2027,01/07/2027,Reserved,,King,$103.20,4:00 PM,Group,3
+EX101230,"Thorne, Morgan",01/03/2027,01/04/2027,Reserved,,King,$144.31,10:30 PM,Brand.com,1
+EX100153,"Alder, Harper",01/04/2027,01/05/2027,Reserved,,King,$146.31,8:30 PM,OTA - Expedia,2
+EX101376,"Birch, Reese",01/04/2027,01/06/2027,Reserved,,ADA King,$123.80,10:30 PM,OTA - Booking.com,2
+EX101328,"Birch, Sawyer",01/04/2027,01/05/2027,Reserved,,King,$119.39,10:00 PM,OTA - Expedia,2
+EX101171,"Cedar, Elliot",01/04/2027,01/07/2027,Reserved,,King,$118.00,2:00 PM,Group,3
+EX100457,"Cedar, Taylor",01/04/2027,01/07/2027,Reserved,,King,$136.23,2:00 PM,OTA - Booking.com,2
+EX101077,"Dalton, Casey",01/04/2027,01/05/2027,Reserved,,Queen Queen,$152.24,9:00 PM,OTA - Booking.com,1
+EX100248,"Dalton, Quinn",01/04/2027,01/07/2027,Reserved,,Queen Queen,$141.85,4:30 PM,Corporate,1
+EX100780,"Ellery, Drew",01/04/2027,01/08/2027,Reserved,,King Suite,$136.65,3:30 PM,Group,1
+EX100075,"Ellery, Logan",01/04/2027,01/06/2027,Reserved,,King Suite,$181.81,3:30 PM,Brand.com,1
+EX100913,"Fairfax, Riley",01/04/2027,01/05/2027,Reserved,,King,$133.75,6:00 PM,Brand.com,2
+EX100074,"Garrow, Drew",01/04/2027,01/05/2027,Reserved,,King,$130.94,3:00 PM,Brand.com,2
+EX100579,"Juniper, Taylor",01/04/2027,01/05/2027,Reserved,,King Suite,$171.40,8:30 PM,OTA - Booking.com,2
+EX100490,"Kessler, Reese",01/04/2027,01/06/2027,Reserved,,King,$124.60,11:00 PM,Brand.com,1
+EX100564,"Kessler, Riley",01/04/2027,01/06/2027,Reserved,,Queen Queen,$151.38,6:00 PM,OTA - Expedia,1
+EX101269,"Kessler, Skyler",01/04/2027,01/06/2027,Reserved,,King Suite,$192.14,4:30 PM,OTA - Expedia,1
+EX100542,"Oakley, Parker",01/04/2027,01/07/2027,Reserved,,King Suite,$196.49,3:30 PM,AAA/Senior,2
+EX101369,"Prescott, Avery",01/04/2027,01/08/2027,Reserved,,King,$134.57,8:30 PM,OTA - Booking.com,3
+EX100166,"Redfern, Jamie",01/04/2027,01/06/2027,Reserved,,King,$101.74,6:00 PM,Group,1
+EX100485,"Redfern, Jamie",01/04/2027,01/06/2027,Reserved,,King,$144.13,5:30 PM,Brand.com,2
+EX100200,"Redfern, Sawyer",01/04/2027,01/05/2027,Reserved,,Queen Queen,$129.11,5:30 PM,Brand.com,2
+EX101423,"Redfern, Taylor",01/04/2027,01/06/2027,Reserved,,King Suite,$158.66,3:00 PM,OTA - Booking.com,1
+EX100513,"Sterling, Elliot",01/04/2027,01/07/2027,Reserved,,King Suite,$162.94,3:00 PM,Brand.com,2
+EX100111,"Sterling, Harper",01/04/2027,01/06/2027,Reserved,,Queen Queen,$147.63,3:00 PM,AAA/Senior,3
+EX100380,"Sterling, Jamie",01/04/2027,01/08/2027,Reserved,,King,$128.07,5:00 PM,OTA - Booking.com,1
+EX101126,"Birch, Drew",01/05/2027,01/09/2027,Reserved,,Queen Queen,$136.77,9:30 PM,Corporate,1
+EX101461,"Birch, Jamie",01/05/2027,01/09/2027,Reserved,,Queen Queen,$128.70,3:30 PM,Brand.com,2
+EX101307,"Birch, Jordan",01/05/2027,01/07/2027,Cancelled,,King Suite,$169.39,9:00 PM,Corporate,2
+EX100308,"Birch, Parker",01/05/2027,01/06/2027,Reserved,,King,$141.86,7:00 PM,OTA - Expedia,1
+EX100323,"Cedar, Elliot",01/05/2027,01/06/2027,Reserved,,Queen Queen,$131.49,7:30 PM,OTA - Booking.com,1
+EX100515,"Cedar, Quinn",01/05/2027,01/06/2027,Reserved,,King Suite,$159.88,10:00 PM,Group,2
+EX101293,"Cedar, Riley",01/05/2027,01/09/2027,Reserved,,King,$138.10,10:30 PM,Brand.com,2
+EX101483,"Ellery, Emerson",01/05/2027,01/07/2027,Reserved,,King Suite,$182.16,3:30 PM,Brand.com,2
+EX100801,"Ellery, Reese",01/05/2027,01/06/2027,Reserved,,Queen Queen,$136.48,9:00 PM,Brand.com,1
+EX101648,"Ellery, Sawyer",01/05/2027,01/09/2027,Reserved,,King,$143.03,8:30 PM,Walk-in,3
+EX100787,"Garrow, Avery",01/05/2027,01/07/2027,Reserved,,King,$141.49,6:30 PM,OTA - Expedia,3
+EX101613,"Hollis, Rowan",01/05/2027,01/06/2027,Reserved,,Queen Queen,$146.74,11:30 PM,OTA - Expedia,1
+EX101452,"Juniper, Elliot",01/05/2027,01/06/2027,Reserved,,Queen Queen,$141.41,5:30 PM,Corporate,1
+EX101637,"Juniper, Elliot",01/05/2027,01/09/2027,Reserved,,King,$119.77,3:30 PM,OTA - Expedia,1
+EX100294,"Kessler, Riley",01/05/2027,01/06/2027,Cancelled,,Queen Queen,$154.10,11:00 PM,OTA - Booking.com,2
+EX100407,"Larkin, Reese",01/05/2027,01/08/2027,Reserved,,King,$127.43,6:00 PM,OTA - Booking.com,1
+EX101090,"Larkin, Taylor",01/05/2027,01/08/2027,Reserved,,King,$117.37,9:00 PM,OTA - Expedia,2
+EX101162,"Norwood, Riley",01/05/2027,01/06/2027,Reserved,,King,$127.52,10:30 PM,OTA - Booking.com,2
+EX101154,"Oakley, Rowan",01/05/2027,01/07/2027,Reserved,,Queen Queen,$137.90,3:00 PM,Brand.com,2
+EX100424,"Prescott, Elliot",01/05/2027,01/07/2027,Cancelled,,ADA King,$145.33,9:00 PM,OTA - Expedia,2
+EX100500,"Prescott, Jordan",01/05/2027,01/06/2027,Reserved,,King,$137.32,3:30 PM,OTA - Expedia,2
+EX100332,"Prescott, Parker",01/05/2027,01/06/2027,Reserved,,King,$134.00,10:30 PM,OTA - Expedia,3
+EX101031,"Prescott, Parker",01/05/2027,01/06/2027,Reserved,,King Suite,$180.10,3:30 PM,Brand.com,2
+EX100110,"Quimby, Kendall",01/05/2027,01/08/2027,Reserved,,Queen Queen,$142.53,4:30 PM,OTA - Booking.com,1
+EX100894,"Quimby, Kendall",01/05/2027,01/08/2027,Reserved,,King Suite,$192.39,9:30 PM,OTA - Booking.com,1
+EX100330,"Quimby, Parker",01/05/2027,01/09/2027,Reserved,,King Suite,$185.02,3:30 PM,Brand.com,1
+EX101383,"Redfern, Jordan",01/05/2027,01/07/2027,Reserved,,King Suite,$172.31,11:00 PM,Brand.com,2
+EX100533,"Thorne, Harper",01/05/2027,01/08/2027,Reserved,,King,$137.72,6:00 PM,Brand.com,2
+EX101510,"Birch, Avery",01/06/2027,01/08/2027,Reserved,,King,$143.15,10:00 PM,OTA - Expedia,1
+EX100971,"Birch, Emerson",01/06/2027,01/07/2027,Reserved,,King,$117.50,10:30 PM,OTA - Expedia,1
+EX100957,"Birch, Riley",01/06/2027,01/07/2027,Reserved,,King Suite,$194.88,5:30 PM,OTA - Booking.com,1
+EX100020,"Cedar, Elliot",01/06/2027,01/08/2027,Reserved,,Queen Queen,$149.42,3:30 PM,OTA - Expedia,2
+EX101089,"Cedar, Morgan",01/06/2027,01/08/2027,Reserved,,Queen Queen,$129.83,2:00 PM,OTA - Booking.com,2
+EX100469,"Ellery, Jordan",01/06/2027,01/08/2027,Reserved,,King,$141.98,4:00 PM,OTA - Expedia,3
+EX100045,"Ingram, Kendall",01/06/2027,01/07/2027,Reserved,,King Suite,$189.98,10:00 PM,Walk-in,1
+EX101112,"Ingram, Quinn",01/06/2027,01/07/2027,Reserved,,King,$120.80,9:30 PM,OTA - Expedia,1
+EX101297,"Kessler, Sawyer",01/06/2027,01/07/2027,Reserved,,ADA King,$127.66,9:30 PM,OTA - Booking.com,3
+EX100634,"Larkin, Drew",01/06/2027,01/09/2027,Reserved,,King,$118.12,6:30 PM,OTA - Expedia,2
+EX100148,"Larkin, Logan",01/06/2027,01/07/2027,Reserved,,King,$133.10,10:00 PM,OTA - Booking.com,1
+EX101462,"Larkin, Logan",01/06/2027,01/07/2027,Reserved,,King,$138.26,9:00 PM,Brand.com,1
+EX101319,"Merritt, Avery",01/06/2027,01/07/2027,Reserved,,King,$148.00,9:00 PM,Walk-in,1
+EX100769,"Norwood, Kendall",01/06/2027,01/10/2027,Reserved,,King Suite,$175.00,4:30 PM,OTA - Expedia,2
+EX100486,"Oakley, Jordan",01/06/2027,01/09/2027,Cancelled,,Queen Queen,$140.25,10:30 PM,Brand.com,2
+EX100326,"Oakley, Parker",01/06/2027,01/08/2027,Reserved,,King,$122.77,10:00 PM,OTA - Expedia,2
+EX101537,"Oakley, Taylor",01/06/2027,01/07/2027,Reserved,,King,$134.83,4:00 PM,Brand.com,2
+EX101523,"Prescott, Drew",01/06/2027,01/10/2027,Reserved,,Queen Queen,$136.73,3:00 PM,OTA - Booking.com,1
+EX101320,"Prescott, Reese",01/06/2027,01/10/2027,Reserved,,Queen Queen,$140.75,3:30 PM,OTA - Booking.com,1
+EX100311,"Prescott, Riley",01/06/2027,01/08/2027,Reserved,,ADA King,$143.77,2:00 PM,OTA - Expedia,1
+EX100904,"Quimby, Casey",01/06/2027,01/10/2027,Reserved,,Queen Queen,$129.96,2:30 PM,Group,3
+EX100298,"Quimby, Taylor",01/06/2027,01/07/2027,Reserved,,Queen Queen,$159.91,11:30 PM,OTA - Booking.com,1
+EX100396,"Redfern, Quinn",01/06/2027,01/10/2027,Reserved,,King Suite,$173.21,10:00 PM,Walk-in,3
+EX100156,"Thorne, Hayden",01/06/2027,01/07/2027,Reserved,,King Suite,$192.52,11:30 PM,OTA - Expedia,2
+EX100430,"Thorne, Skyler",01/06/2027,01/10/2027,Reserved,,King,$122.29,6:30 PM,Walk-in,3
+EX101603,"Alder, Casey",01/07/2027,01/09/2027,Reserved,,King,$146.76,9:30 PM,OTA - Expedia,1
+EX100218,"Birch, Skyler",01/07/2027,01/08/2027,Reserved,,King,$143.55,9:00 PM,Brand.com,3
+EX100953,"Cedar, Drew",01/07/2027,01/08/2027,Reserved,,ADA King,$121.20,6:30 PM,OTA - Expedia,3
+EX100736,"Cedar, Harper",01/07/2027,01/08/2027,Reserved,,King,$142.86,3:30 PM,Walk-in,1
+EX100583,"Dalton, Quinn",01/07/2027,01/08/2027,Reserved,,Queen Queen,$132.13,5:00 PM,Brand.com,2
+EX100004,"Ellery, Harper",01/07/2027,01/10/2027,Reserved,,King Suite,$182.03,6:00 PM,Corporate,2
+EX100335,"Ellery, Quinn",01/07/2027,01/08/2027,Reserved,,King,$147.87,6:00 PM,Walk-in,1
+EX100473,"Ellery, Riley",01/07/2027,01/08/2027,Reserved,,King Suite,$164.70,3:00 PM,OTA - Booking.com,3
+EX101619,"Ellery, Skyler",01/07/2027,01/08/2027,Reserved,,King,$120.94,5:30 PM,OTA - Expedia,3
+EX100265,"Fairfax, Kendall",01/07/2027,01/09/2027,Reserved,,King Suite,$160.01,11:00 PM,Brand.com,1
+EX100630,"Fairfax, Quinn",01/07/2027,01/09/2027,Reserved,,King Suite,$154.13,9:00 PM,Group,2
+EX101351,"Fairfax, Quinn",01/07/2027,01/10/2027,Reserved,,Queen Queen,$158.91,5:30 PM,Brand.com,1
+EX100721,"Ingram, Casey",01/07/2027,01/09/2027,Reserved,,Queen Queen,$153.90,3:30 PM,Brand.com,2
+EX101312,"Ingram, Hayden",01/07/2027,01/09/2027,Reserved,,Queen Queen,$152.34,9:00 PM,OTA - Booking.com,2
+EX100139,"Ingram, Skyler",01/07/2027,01/09/2027,Reserved,,King,$144.96,6:00 PM,Brand.com,3
+EX100590,"Juniper, Elliot",01/07/2027,01/10/2027,Reserved,,Queen Queen,$128.48,9:30 PM,OTA - Booking.com,3
+EX101589,"Kessler, Drew",01/07/2027,01/08/2027,Reserved,,Queen Queen,$128.11,4:00 PM,OTA - Expedia,1
+EX101167,"Larkin, Hayden",01/07/2027,01/08/2027,Reserved,,King,$135.90,6:00 PM,Brand.com,2
+EX100563,"Larkin, Logan",01/07/2027,01/08/2027,Reserved,,Queen Queen,$140.84,7:00 PM,Brand.com,1
+EX101096,"Oakley, Sawyer",01/07/2027,01/08/2027,Cancelled,,King,$124.11,9:00 PM,Walk-in,2
+EX101168,"Prescott, Emerson",01/07/2027,01/11/2027,Reserved,,King,$115.98,3:30 PM,Group,3
+EX101117,"Quimby, Drew",01/07/2027,01/09/2027,Reserved,,King,$147.31,10:30 PM,OTA - Booking.com,3
+EX100115,"Quimby, Riley",01/07/2027,01/08/2027,Reserved,,King,$127.26,3:30 PM,OTA - Expedia,1
+EX101397,"Quimby, Skyler",01/07/2027,01/09/2027,Reserved,,King,$140.75,9:00 PM,AAA/Senior,1
+EX100169,"Redfern, Hayden",01/07/2027,01/09/2027,Reserved,,Queen Queen,$151.50,6:30 PM,Brand.com,1
+EX101624,"Redfern, Jordan",01/07/2027,01/09/2027,Reserved,,King,$145.63,3:00 PM,Brand.com,1
+EX100494,"Sterling, Hayden",01/07/2027,01/08/2027,Reserved,,King,$127.46,4:30 PM,Brand.com,2
+EX100397,"Thorne, Casey",01/07/2027,01/08/2027,Reserved,,King,$145.27,8:00 PM,OTA - Expedia,1
+EX101135,"Birch, Harper",01/08/2027,01/11/2027,Reserved,,Queen Queen,$195.99,7:00 PM,OTA - Expedia,3
+EX100659,"Birch, Jordan",01/08/2027,01/12/2027,Reserved,,King,$143.17,5:30 PM,Walk-in,1
+EX101337,"Birch, Riley",01/08/2027,01/11/2027,Reserved,,King,$178.36,2:00 PM,Brand.com,2
+EX101094,"Cedar, Kendall",01/08/2027,01/12/2027,Reserved,,Queen Queen,$180.80,3:30 PM,Brand.com,1
+EX100348,"Cedar, Riley",01/08/2027,01/10/2027,Reserved,,Queen Queen,$197.46,2:00 PM,OTA - Expedia,3
+EX101143,"Cedar, Sawyer",01/08/2027,01/12/2027,Reserved,,King,$145.76,11:00 PM,Brand.com,3
+EX100862,"Fairfax, Casey",01/08/2027,01/10/2027,Reserved,,King Suite,$217.03,5:30 PM,Corporate,3
+EX100276,"Fairfax, Emerson",01/08/2027,01/10/2027,Reserved,,ADA King,$157.85,9:30 PM,Corporate,2
+EX101417,"Fairfax, Reese",01/08/2027,01/09/2027,Reserved,,King,$159.57,7:30 PM,Corporate,1
+EX100071,"Garrow, Kendall",01/08/2027,01/11/2027,Reserved,,King,$159.41,5:30 PM,Corporate,2
+EX101191,"Garrow, Riley",01/08/2027,01/12/2027,Reserved,,Queen Queen,$180.17,3:00 PM,OTA - Booking.com,2
+EX100928,"Garrow, Taylor",01/08/2027,01/09/2027,Reserved,,King,$165.02,3:00 PM,Brand.com,1
+EX100429,"Hollis, Taylor",01/08/2027,01/12/2027,Reserved,,King,$148.86,10:00 PM,AAA/Senior,1
+EX101014,"Ingram, Avery",01/08/2027,01/10/2027,Reserved,,Queen Queen,$171.41,4:30 PM,Brand.com,3
+EX100011,"Ingram, Quinn",01/08/2027,01/12/2027,Reserved,,ADA King,$166.80,9:30 PM,Brand.com,3
+EX100606,"Ingram, Quinn",01/08/2027,01/10/2027,Reserved,,Queen Queen,$187.34,4:30 PM,OTA - Expedia,1
+EX101718,"Juniper, Emerson",01/08/2027,01/12/2027,Reserved,,King,$171.10,2:30 PM,Brand.com,2
+EX101287,"Juniper, Hayden",01/08/2027,01/09/2027,Reserved,,King,$148.35,3:00 PM,Brand.com,3
+EX101093,"Juniper, Quinn",01/08/2027,01/10/2027,Reserved,,Queen Queen,$189.20,2:00 PM,Brand.com,2
+EX100213,"Juniper, Skyler",01/08/2027,01/09/2027,Reserved,,King,$156.14,2:00 PM,Corporate,1
+EX100595,"Kessler, Casey",01/08/2027,01/10/2027,Reserved,,King,$153.42,5:30 PM,AAA/Senior,1
+EX101120,"Kessler, Logan",01/08/2027,01/11/2027,Reserved,,Queen Queen,$192.34,10:30 PM,Brand.com,1
+EX101350,"Merritt, Emerson",01/08/2027,01/10/2027,Reserved,,Queen Queen,$159.40,10:00 PM,OTA - Expedia,1
+EX100776,"Merritt, Jordan",01/08/2027,01/09/2027,Reserved,,Queen Queen,$159.29,11:00 PM,Brand.com,1
+EX101422,"Merritt, Parker",01/08/2027,01/09/2027,Reserved,,King,$171.21,9:00 PM,OTA - Expedia,1
+EX101548,"Merritt, Riley",01/08/2027,01/11/2027,Reserved,,Queen Queen,$180.26,8:30 PM,Corporate,2
+EX101427,"Norwood, Morgan",01/08/2027,01/09/2027,Reserved,,ADA King,$179.48,2:00 PM,Brand.com,2
+EX101284,"Norwood, Riley",01/08/2027,01/12/2027,Reserved,,King,$155.70,3:30 PM,AAA/Senior,1
+EX100729,"Oakley, Taylor",01/08/2027,01/09/2027,Reserved,,King Suite,$220.86,3:30 PM,Brand.com,3
+EX100900,"Prescott, Hayden",01/08/2027,01/09/2027,Reserved,,King Suite,$246.18,10:30 PM,Brand.com,1
+EX101481,"Prescott, Jordan",01/08/2027,01/09/2027,Reserved,,Queen Queen,$155.07,9:30 PM,Group,1
+EX101138,"Prescott, Morgan",01/08/2027,01/09/2027,Reserved,,King,$179.45,11:30 PM,OTA - Expedia,2
+EX101305,"Quimby, Avery",01/08/2027,01/11/2027,Reserved,,Queen Queen,$176.42,8:00 PM,OTA - Expedia,1
+EX101148,"Quimby, Drew",01/08/2027,01/12/2027,Reserved,,King,$163.80,3:00 PM,Brand.com,3
+EX100365,"Quimby, Quinn",01/08/2027,01/10/2027,Reserved,,Queen Queen,$154.56,9:30 PM,Group,1
+EX101727,"Redfern, Avery",01/08/2027,01/09/2027,Reserved,,King,$166.61,5:00 PM,Corporate,1
+EX101465,"Sterling, Reese",01/08/2027,01/09/2027,Reserved,,King,$170.71,2:00 PM,OTA - Booking.com,3
+EX100822,"Thorne, Jordan",01/08/2027,01/12/2027,Reserved,,King,$146.71,3:00 PM,OTA - Expedia,3
+EX101432,"Thorne, Parker",01/08/2027,01/10/2027,Reserved,,King Suite,$210.36,3:30 PM,Walk-in,2
+EX100463,"Thorne, Reese",01/08/2027,01/11/2027,Reserved,,ADA King,$163.22,3:30 PM,Corporate,2
+EX100235,"Alder, Drew",01/09/2027,01/13/2027,Reserved,,Queen Queen,$168.26,2:00 PM,OTA - Expedia,2
+EX101082,"Alder, Elliot",01/09/2027,01/10/2027,Reserved,,King,$154.62,8:00 PM,OTA - Booking.com,1
+EX101698,"Alder, Jordan",01/09/2027,01/10/2027,Cancelled,,King,$180.97,3:30 PM,OTA - Expedia,1
+EX100436,"Alder, Kendall",01/09/2027,01/11/2027,Reserved,,King,$178.66,7:00 PM,AAA/Senior,1
+EX101063,"Alder, Rowan",01/09/2027,01/10/2027,Reserved,,King,$174.55,6:30 PM,Brand.com,1
+EX100234,"Birch, Jamie",01/09/2027,01/11/2027,Reserved,,King Suite,$194.39,9:00 PM,Group,2
+EX100555,"Birch, Kendall",01/09/2027,01/10/2027,Reserved,,Queen Queen,$162.94,10:00 PM,OTA - Expedia,2
+EX101250,"Cedar, Casey",01/09/2027,01/11/2027,Reserved,,Queen Queen,$186.68,9:30 PM,OTA - Booking.com,2
+EX100165,"Cedar, Parker",01/09/2027,01/10/2027,Reserved,,Queen Queen,$178.26,2:30 PM,Brand.com,1
+EX101097,"Cedar, Taylor",01/09/2027,01/12/2027,Reserved,,King,$166.47,11:00 PM,Brand.com,2
+EX100872,"Dalton, Emerson",01/09/2027,01/10/2027,Reserved,,King,$159.77,10:00 PM,OTA - Expedia,1
+EX101657,"Fairfax, Rowan",01/09/2027,01/10/2027,Reserved,,Queen Queen,$175.56,4:30 PM,OTA - Expedia,2
+EX100792,"Garrow, Avery",01/09/2027,01/10/2027,Reserved,,King,$178.25,5:00 PM,Corporate,1
+EX101161,"Hollis, Hayden",01/09/2027,01/12/2027,Reserved,,King,$145.49,10:30 PM,OTA - Expedia,1
+EX101697,"Hollis, Riley",01/09/2027,01/13/2027,Reserved,,Queen Queen,$172.51,8:00 PM,OTA - Expedia,3
+EX100663,"Ingram, Harper",01/09/2027,01/11/2027,Reserved,,Queen Queen,$194.14,6:00 PM,AAA/Senior,1
+EX101144,"Ingram, Kendall",01/09/2027,01/11/2027,Reserved,,Queen Queen,$194.66,7:00 PM,OTA - Booking.com,2
+EX101155,"Ingram, Logan",01/09/2027,01/10/2027,Reserved,,Queen Queen,$169.91,11:30 PM,OTA - Expedia,2
+EX101046,"Ingram, Quinn",01/09/2027,01/11/2027,Reserved,,King,$150.15,2:00 PM,OTA - Booking.com,3
+EX100922,"Ingram, Taylor",01/09/2027,01/11/2027,Reserved,,Queen Queen,$196.77,6:00 PM,OTA - Expedia,2
+EX101037,"Kessler, Avery",01/09/2027,01/10/2027,Cancelled,,King,$180.68,4:00 PM,OTA - Expedia,1
+EX100250,"Kessler, Skyler",01/09/2027,01/10/2027,Reserved,,King,$128.58,2:30 PM,Group,2
+EX100310,"Larkin, Casey",01/09/2027,01/10/2027,Reserved,,Queen Queen,$162.81,3:30 PM,Brand.com,1
+EX100350,"Merritt, Jordan",01/09/2027,01/10/2027,Reserved,,King,$173.05,7:00 PM,OTA - Expedia,1
+EX100467,"Norwood, Jamie",01/09/2027,01/13/2027,Reserved,,Queen Queen,$188.43,8:30 PM,Brand.com,2
+EX101482,"Oakley, Quinn",01/09/2027,01/10/2027,Reserved,,Queen Queen,$189.24,2:00 PM,AAA/Senior,2
+EX100951,"Prescott, Parker",01/09/2027,01/10/2027,Reserved,,Queen Queen,$131.86,10:00 PM,Group,2
+EX100936,"Quimby, Morgan",01/09/2027,01/12/2027,Reserved,,Queen Queen,$197.20,6:30 PM,AAA/Senior,3
+EX101158,"Sterling, Logan",01/09/2027,01/10/2027,Reserved,,Queen Queen,$148.80,9:30 PM,Group,2
+EX100381,"Alder, Avery",01/10/2027,01/12/2027,Reserved,,King,$125.26,11:00 PM,OTA - Expedia,1
+EX100434,"Alder, Emerson",01/10/2027,01/13/2027,Reserved,,Queen Queen,$151.05,6:30 PM,Brand.com,1
+EX101410,"Alder, Kendall",01/10/2027,01/11/2027,Reserved,,Queen Queen,$133.31,9:30 PM,OTA - Booking.com,1
+EX100521,"Alder, Rowan",01/10/2027,01/12/2027,Reserved,,Queen Queen,$151.83,7:30 PM,OTA - Expedia,2
+EX100601,"Cedar, Parker",01/10/2027,01/12/2027,Reserved,,King,$130.03,6:30 PM,Brand.com,1
+EX100497,"Dalton, Jordan",01/10/2027,01/11/2027,Reserved,,Queen Queen,$130.65,9:30 PM,OTA - Booking.com,3
+EX100570,"Dalton, Sawyer",01/10/2027,01/12/2027,Reserved,,King,$139.48,8:00 PM,OTA - Expedia,2
+EX101582,"Ellery, Harper",01/10/2027,01/12/2027,Reserved,,King Suite,$169.19,7:30 PM,Brand.com,1
+EX100444,"Ellery, Jordan",01/10/2027,01/12/2027,Reserved,,Queen Queen,$132.78,3:00 PM,Group,1
+EX100240,"Ellery, Morgan",01/10/2027,01/13/2027,Reserved,,King Suite,$195.33,8:00 PM,Brand.com,1
+EX100197,"Ellery, Reese",01/10/2027,01/12/2027,Reserved,,King,$128.12,3:30 PM,OTA - Booking.com,1
+EX101534,"Ellery, Taylor",01/10/2027,01/11/2027,Reserved,,Queen Queen,$126.39,4:30 PM,OTA - Expedia,1
+EX100438,"Fairfax, Drew",01/10/2027,01/13/2027,Reserved,,Queen Queen,$149.13,2:30 PM,OTA - Expedia,2
+EX100275,"Hollis, Quinn",01/10/2027,01/13/2027,Reserved,,Queen Queen,$136.85,7:30 PM,OTA - Expedia,2
+EX101141,"Ingram, Jamie",01/10/2027,01/12/2027,Reserved,,King,$107.52,6:00 PM,Group,1
+EX100133,"Ingram, Parker",01/10/2027,01/13/2027,Reserved,,Queen Queen,$130.75,3:30 PM,OTA - Expedia,2
+EX101122,"Juniper, Logan",01/10/2027,01/11/2027,Reserved,,King,$141.16,3:00 PM,OTA - Expedia,2
+EX100925,"Kessler, Hayden",01/10/2027,01/11/2027,Reserved,,Queen Queen,$127.41,9:00 PM,Corporate,3
+EX101176,"Merritt, Jamie",01/10/2027,01/11/2027,Reserved,,Queen Queen,$136.93,5:30 PM,Brand.com,2
+EX101109,"Prescott, Morgan",01/10/2027,01/11/2027,Reserved,,Queen Queen,$160.04,6:00 PM,OTA - Expedia,2
+EX101643,"Prescott, Reese",01/10/2027,01/13/2027,Reserved,,Queen Queen,$131.12,10:30 PM,OTA - Expedia,1
+EX101539,"Prescott, Riley",01/10/2027,01/11/2027,Reserved,,Queen Queen,$125.69,11:30 PM,Corporate,1
+EX100675,"Redfern, Rowan",01/10/2027,01/12/2027,Reserved,,ADA King,$100.59,11:30 PM,Group,1
+EX100782,"Redfern, Sawyer",01/10/2027,01/12/2027,Reserved,,Queen Queen,$137.93,6:00 PM,Walk-in,1
+EX101235,"Sterling, Riley",01/10/2027,01/12/2027,Reserved,,King,$146.42,5:30 PM,Brand.com,2
+EX100514,"Birch, Logan",01/11/2027,01/14/2027,Reserved,,King,$139.10,3:30 PM,OTA - Expedia,3
+EX100786,"Cedar, Skyler",01/11/2027,01/13/2027,Reserved,,Queen Queen,$154.85,6:30 PM,Brand.com,1
+EX101024,"Ellery, Sawyer",01/11/2027,01/13/2027,Reserved,,King,$121.99,3:30 PM,OTA - Booking.com,2
+EX100679,"Fairfax, Avery",01/11/2027,01/15/2027,Reserved,,King,$143.58,11:30 PM,Brand.com,2
+EX100640,"Garrow, Emerson",01/11/2027,01/15/2027,Reserved,,Queen Queen,$145.38,3:30 PM,OTA - Expedia,1
+EX100220,"Garrow, Jamie",01/11/2027,01/15/2027,Reserved,,King,$122.38,9:00 PM,OTA - Booking.com,2
+EX101187,"Hollis, Avery",01/11/2027,01/12/2027,Reserved,,King Suite,$182.23,3:30 PM,Walk-in,2
+EX101680,"Juniper, Jamie",01/11/2027,01/12/2027,Reserved,,Queen Queen,$146.19,10:30 PM,OTA - Expedia,1
+EX100120,"Juniper, Jordan",01/11/2027,01/12/2027,Cancelled,,King,$141.49,9:00 PM,OTA - Expedia,2
+EX100355,"Kessler, Kendall",01/11/2027,01/15/2027,Reserved,,Queen Queen,$130.97,7:30 PM,Corporate,3
+EX100341,"Larkin, Harper",01/11/2027,01/13/2027,Reserved,,Queen Queen,$138.02,7:30 PM,Walk-in,1
+EX100173,"Larkin, Quinn",01/11/2027,01/12/2027,Reserved,,King,$129.06,4:00 PM,OTA - Expedia,2
+EX100353,"Larkin, Sawyer",01/11/2027,01/15/2027,Reserved,,Queen Queen,$108.48,10:00 PM,Group,1
+EX100123,"Merritt, Hayden",01/11/2027,01/12/2027,Reserved,,Queen Queen,$142.69,7:30 PM,OTA - Booking.com,3
+EX100171,"Merritt, Sawyer",01/11/2027,01/13/2027,Reserved,,Queen Queen,$120.75,10:00 PM,Group,1
+EX101100,"Oakley, Emerson",01/11/2027,01/12/2027,Reserved,,King,$125.88,6:00 PM,Corporate,1
+EX101588,"Prescott, Rowan",01/11/2027,01/13/2027,Reserved,,Queen Queen,$142.44,8:30 PM,OTA - Expedia,1
+EX101651,"Prescott, Sawyer",01/11/2027,01/12/2027,Reserved,,Queen Queen,$154.31,11:30 PM,OTA - Booking.com,2
+EX100095,"Redfern, Parker",01/11/2027,01/14/2027,Reserved,,Queen Queen,$145.78,3:30 PM,Brand.com,1
+EX100466,"Thorne, Hayden",01/11/2027,01/14/2027,Reserved,,King Suite,$173.33,6:30 PM,Corporate,1
+EX101495,"Thorne, Reese",01/11/2027,01/14/2027,Reserved,,Queen Queen,$144.26,6:30 PM,Brand.com,1
+EX100520,"Thorne, Taylor",01/11/2027,01/13/2027,Reserved,,ADA King,$129.24,4:30 PM,OTA - Booking.com,1
+EX101634,"Birch, Avery",01/12/2027,01/13/2027,Reserved,,King Suite,$153.81,6:30 PM,Group,2
+EX101418,"Cedar, Harper",01/12/2027,01/14/2027,Reserved,,Queen Queen,$132.85,10:00 PM,Brand.com,1
+EX100435,"Cedar, Jordan",01/12/2027,01/13/2027,Reserved,,Queen Queen,$143.79,5:30 PM,Brand.com,1
+EX100807,"Dalton, Sawyer",01/12/2027,01/13/2027,Reserved,,King Suite,$199.56,9:30 PM,OTA - Expedia,3
+EX101133,"Ellery, Drew",01/12/2027,01/15/2027,Reserved,,King,$146.60,3:30 PM,OTA - Booking.com,1
+EX100842,"Ellery, Jamie",01/12/2027,01/13/2027,Reserved,,King Suite,$162.84,11:30 PM,AAA/Senior,3
+EX101379,"Ellery, Parker",01/12/2027,01/15/2027,Reserved,,King,$140.09,5:30 PM,OTA - Expedia,3
+EX100280,"Ellery, Sawyer",01/12/2027,01/13/2027,Reserved,,King Suite,$175.74,9:30 PM,Walk-in,1
+EX101749,"Fairfax, Riley",01/12/2027,01/14/2027,Reserved,,Queen Queen,$133.40,4:30 PM,Walk-in,1
+EX100419,"Garrow, Casey",01/12/2027,01/15/2027,Reserved,,King,$145.45,7:00 PM,OTA - Expedia,2
+EX101547,"Garrow, Elliot",01/12/2027,01/14/2027,Cancelled,,Queen Queen,$153.20,8:30 PM,Brand.com,3
+EX101227,"Garrow, Parker",01/12/2027,01/13/2027,Reserved,,King,$126.25,7:30 PM,Walk-in,1
+EX100859,"Garrow, Reese",01/12/2027,01/13/2027,Reserved,,King,$132.67,3:30 PM,Brand.com,1
+EX100212,"Garrow, Rowan",01/12/2027,01/13/2027,Reserved,,King,$123.95,10:30 PM,OTA - Booking.com,1
+EX101715,"Larkin, Riley",01/12/2027,01/14/2027,Reserved,,Queen Queen,$158.48,4:30 PM,AAA/Senior,3
+EX100287,"Larkin, Taylor",01/12/2027,01/16/2027,Reserved,,King,$137.09,3:00 PM,Brand.com,2
+EX100019,"Norwood, Casey",01/12/2027,01/16/2027,Reserved,,King,$147.13,8:30 PM,OTA - Booking.com,3
+EX101265,"Norwood, Kendall",01/12/2027,01/13/2027,Reserved,,King,$125.97,10:30 PM,OTA - Booking.com,3
+EX100358,"Oakley, Drew",01/12/2027,01/13/2027,Reserved,,King,$101.10,3:30 PM,Group,1
+EX100026,"Oakley, Quinn",01/12/2027,01/14/2027,Reserved,,King,$126.69,5:30 PM,OTA - Expedia,2
+EX100040,"Prescott, Skyler",01/12/2027,01/13/2027,Reserved,,King,$128.94,8:30 PM,OTA - Booking.com,2
+EX100836,"Quimby, Harper",01/12/2027,01/13/2027,Reserved,,King Suite,$200.22,3:00 PM,AAA/Senior,3
+EX100005,"Quimby, Kendall",01/12/2027,01/15/2027,Reserved,,ADA King,$128.82,4:30 PM,Brand.com,3
+EX100746,"Redfern, Harper",01/12/2027,01/15/2027,Reserved,,Queen Queen,$126.37,3:00 PM,Brand.com,2
+EX101173,"Thorne, Jordan",01/12/2027,01/13/2027,Reserved,,Queen Queen,$135.70,11:00 PM,OTA - Booking.com,2
+EX100623,"Alder, Casey",01/13/2027,01/17/2027,Reserved,,King,$100.14,8:30 PM,Group,3
+EX101298,"Cedar, Drew",01/13/2027,01/16/2027,Reserved,,Queen Queen,$153.29,8:30 PM,AAA/Senior,2
+EX100483,"Dalton, Jamie",01/13/2027,01/15/2027,Reserved,,King,$121.26,6:00 PM,Brand.com,1
+EX101392,"Dalton, Skyler",01/13/2027,01/17/2027,Reserved,,King,$147.26,9:30 PM,Corporate,3
+EX100178,"Dalton, Taylor",01/13/2027,01/17/2027,Reserved,,King,$137.35,4:30 PM,Brand.com,1
+EX101528,"Dalton, Taylor",01/13/2027,01/14/2027,Reserved,,King,$127.99,6:30 PM,OTA - Expedia,2
+EX100992,"Ellery, Avery",01/13/2027,01/15/2027,Reserved,,King,$123.46,4:00 PM,Walk-in,3
+EX100175,"Fairfax, Parker",01/13/2027,01/14/2027,Reserved,,King,$119.90,8:30 PM,Group,3
+EX100748,"Garrow, Morgan",01/13/2027,01/16/2027,Cancelled,,King Suite,$198.12,6:30 PM,OTA - Booking.com,1
+EX100465,"Kessler, Parker",01/13/2027,01/14/2027,Reserved,,Queen Queen,$128.73,10:30 PM,Walk-in,3
+EX100357,"Larkin, Drew",01/13/2027,01/17/2027,Reserved,,King,$120.68,5:30 PM,Corporate,3
+EX100753,"Larkin, Hayden",01/13/2027,01/17/2027,Reserved,,King Suite,$171.93,10:00 PM,Brand.com,2
+EX100409,"Larkin, Skyler",01/13/2027,01/16/2027,Reserved,,Queen Queen,$134.65,6:00 PM,Walk-in,2
+EX101591,"Merritt, Elliot",01/13/2027,01/14/2027,Reserved,,King,$142.01,10:30 PM,Brand.com,1
+EX101195,"Merritt, Jamie",01/13/2027,01/17/2027,Reserved,,Queen Queen,$146.83,3:30 PM,OTA - Booking.com,1
+EX101147,"Merritt, Reese",01/13/2027,01/15/2027,Reserved,,King,$144.92,3:00 PM,OTA - Expedia,2
+EX101125,"Norwood, Drew",01/13/2027,01/14/2027,Reserved,,Queen Queen,$139.89,3:00 PM,Walk-in,1
+EX100418,"Norwood, Riley",01/13/2027,01/17/2027,Reserved,,Queen Queen,$139.42,8:00 PM,Corporate,2
+EX101313,"Oakley, Logan",01/13/2027,01/16/2027,Reserved,,King,$137.83,10:30 PM,Brand.com,1
+EX101318,"Prescott, Morgan",01/13/2027,01/15/2027,Reserved,,King,$139.35,2:00 PM,OTA - Expedia,2
+EX101665,"Quimby, Quinn",01/13/2027,01/14/2027,Reserved,,King,$130.18,3:00 PM,Brand.com,1
+EX100114,"Redfern, Drew",01/13/2027,01/17/2027,Reserved,,King,$148.21,7:00 PM,Brand.com,3
+EX100107,"Redfern, Kendall",01/13/2027,01/15/2027,Reserved,,Queen Queen,$131.19,8:00 PM,OTA - Expedia,3
+EX100258,"Thorne, Jordan",01/13/2027,01/16/2027,Reserved,,Queen Queen,$129.17,11:00 PM,Group,1
+EX100597,"Thorne, Riley",01/13/2027,01/17/2027,Reserved,,King,$118.59,9:00 PM,Walk-in,3
+EX101436,"Alder, Logan",01/14/2027,01/15/2027,Reserved,,Queen Queen,$118.74,3:00 PM,Group,2
+EX100378,"Alder, Parker",01/14/2027,01/18/2027,Reserved,,King,$137.62,11:00 PM,Brand.com,1
+EX100223,"Birch, Kendall",01/14/2027,01/16/2027,Reserved,,Queen Queen,$157.70,2:30 PM,Brand.com,2
+EX100088,"Birch, Morgan",01/14/2027,01/15/2027,Reserved,,King,$130.11,7:00 PM,Walk-in,1
+EX101712,"Dalton, Harper",01/14/2027,01/15/2027,Reserved,,Queen Queen,$148.21,9:30 PM,Corporate,2
+EX101036,"Dalton, Hayden",01/14/2027,01/15/2027,Reserved,,King,$140.05,6:00 PM,Brand.com,1
+EX100389,"Fairfax, Logan",01/14/2027,01/16/2027,Reserved,,King,$136.09,8:30 PM,Brand.com,3
+EX101387,"Garrow, Riley",01/14/2027,01/16/2027,Reserved,,King Suite,$189.21,2:30 PM,Brand.com,3
+EX100626,"Hollis, Drew",01/14/2027,01/15/2027,Reserved,,King Suite,$184.96,5:30 PM,OTA - Booking.com,2
+EX100656,"Hollis, Parker",01/14/2027,01/17/2027,Reserved,,Queen Queen,$133.13,11:30 PM,OTA - Booking.com,1
+EX100441,"Ingram, Drew",01/14/2027,01/15/2027,Reserved,,King,$132.35,4:30 PM,OTA - Expedia,1
+EX101367,"Juniper, Sawyer",01/14/2027,01/15/2027,Reserved,,King,$126.09,9:00 PM,OTA - Expedia,3
+EX100737,"Juniper, Taylor",01/14/2027,01/17/2027,Reserved,,Queen Queen,$136.67,10:00 PM,OTA - Expedia,2
+EX100876,"Kessler, Avery",01/14/2027,01/15/2027,Reserved,,ADA King,$137.99,2:30 PM,Corporate,2
+EX101577,"Kessler, Quinn",01/14/2027,01/15/2027,Reserved,,ADA King,$132.51,3:30 PM,Corporate,3
+EX100977,"Larkin, Elliot",01/14/2027,01/15/2027,Reserved,,King,$124.56,9:30 PM,Walk-in,2
+EX100552,"Larkin, Jamie",01/14/2027,01/17/2027,Reserved,,Queen Queen,$135.79,6:00 PM,OTA - Booking.com,2
+EX100190,"Norwood, Elliot",01/14/2027,01/15/2027,Reserved,,Queen Queen,$148.86,11:00 PM,Corporate,2
+EX100242,"Oakley, Logan",01/14/2027,01/17/2027,Reserved,,King,$124.37,8:30 PM,Walk-in,1
+EX100754,"Prescott, Parker",01/14/2027,01/17/2027,Reserved,,King,$129.66,9:30 PM,OTA - Expedia,2
+EX101310,"Prescott, Skyler",01/14/2027,01/16/2027,Reserved,,King Suite,$159.66,7:00 PM,OTA - Booking.com,1
+EX100982,"Quimby, Sawyer",01/14/2027,01/16/2027,Reserved,,King,$121.05,3:30 PM,Brand.com,2
+EX100014,"Redfern, Elliot",01/14/2027,01/15/2027,Reserved,,King,$100.48,4:00 PM,Group,1
+EX100933,"Redfern, Jordan",01/14/2027,01/15/2027,Reserved,,King,$99.99,7:30 PM,Group,2
+EX100201,"Thorne, Jamie",01/14/2027,01/16/2027,Reserved,,King Suite,$174.16,5:30 PM,Brand.com,2
+EX101576,"Thorne, Morgan",01/14/2027,01/15/2027,Reserved,,King Suite,$192.62,10:30 PM,Corporate,1
+EX101400,"Alder, Logan",01/15/2027,01/16/2027,Reserved,,King Suite,$242.81,3:30 PM,AAA/Senior,3
+EX100770,"Alder, Rowan",01/15/2027,01/16/2027,Reserved,,King,$164.79,6:00 PM,OTA - Booking.com,3
+EX100984,"Alder, Rowan",01/15/2027,01/16/2027,Reserved,,Queen Queen,$141.58,9:00 PM,Group,3
+EX101106,"Dalton, Jamie",01/15/2027,01/16/2027,Reserved,,King Suite,$211.81,3:30 PM,OTA - Expedia,2
+EX101249,"Dalton, Quinn",01/15/2027,01/16/2027,Reserved,,King,$160.53,4:30 PM,Corporate,1
+EX100706,"Dalton, Riley",01/15/2027,01/19/2027,Reserved,,Queen Queen,$156.86,8:30 PM,OTA - Booking.com,3
+EX100476,"Dalton, Rowan",01/15/2027,01/18/2027,Reserved,,King Suite,$228.63,6:30 PM,OTA - Booking.com,3
+EX100402,"Ellery, Avery",01/15/2027,01/17/2027,Reserved,,Queen Queen,$164.70,11:00 PM,OTA - Booking.com,3
+EX100066,"Ellery, Harper",01/15/2027,01/17/2027,Reserved,,Queen Queen,$184.48,7:00 PM,OTA - Booking.com,2
+EX100966,"Fairfax, Casey",01/15/2027,01/17/2027,Reserved,,ADA King,$177.79,3:30 PM,Corporate,1
+EX100773,"Garrow, Avery",01/15/2027,01/17/2027,Reserved,,King,$173.67,9:30 PM,Brand.com,1
+EX100452,"Garrow, Quinn",01/15/2027,01/16/2027,Reserved,,Queen Queen,$188.30,5:30 PM,OTA - Expedia,2
+EX100375,"Hollis, Quinn",01/15/2027,01/16/2027,Reserved,,King,$177.89,5:30 PM,OTA - Expedia,1
+EX100163,"Ingram, Kendall",01/15/2027,01/18/2027,Reserved,,King,$151.58,2:30 PM,Brand.com,1
+EX101202,"Juniper, Logan",01/15/2027,01/16/2027,Reserved,,King,$159.73,8:00 PM,Walk-in,1
+EX100417,"Juniper, Rowan",01/15/2027,01/16/2027,Reserved,,Queen Queen,$162.30,8:00 PM,OTA - Booking.com,1
+EX101278,"Kessler, Quinn",01/15/2027,01/17/2027,Reserved,,King,$144.72,8:30 PM,Corporate,2
+EX101719,"Larkin, Drew",01/15/2027,01/17/2027,Reserved,,King,$173.68,8:00 PM,OTA - Expedia,2
+EX100495,"Larkin, Harper",01/15/2027,01/17/2027,Reserved,,King Suite,$199.43,3:00 PM,Corporate,1
+EX101306,"Larkin, Kendall",01/15/2027,01/17/2027,Reserved,,King Suite,$232.09,5:30 PM,Brand.com,1
+EX101499,"Larkin, Sawyer",01/15/2027,01/18/2027,Reserved,,Queen Queen,$183.90,3:30 PM,Corporate,1
+EX101568,"Larkin, Sawyer",01/15/2027,01/16/2027,Reserved,,King,$155.96,5:30 PM,Brand.com,3
+EX101237,"Merritt, Kendall",01/15/2027,01/18/2027,Reserved,,Queen Queen,$163.70,7:30 PM,OTA - Expedia,2
+EX100464,"Norwood, Harper",01/15/2027,01/16/2027,Reserved,,Queen Queen,$186.68,3:30 PM,Brand.com,3
+EX100688,"Norwood, Riley",01/15/2027,01/17/2027,Reserved,,King,$165.14,9:00 PM,OTA - Expedia,1
+EX101395,"Oakley, Avery",01/15/2027,01/16/2027,Reserved,,King,$161.84,3:00 PM,OTA - Expedia,1
+EX100884,"Quimby, Emerson",01/15/2027,01/16/2027,Reserved,,King,$149.71,10:00 PM,Corporate,1
+EX100883,"Quimby, Morgan",01/15/2027,01/16/2027,Reserved,,Queen Queen,$185.37,5:30 PM,AAA/Senior,2
+EX101058,"Redfern, Parker",01/15/2027,01/16/2027,Reserved,,King,$148.31,9:30 PM,Corporate,2
+EX101107,"Redfern, Parker",01/15/2027,01/16/2027,Reserved,,King,$168.19,3:30 PM,Brand.com,1
+EX100734,"Redfern, Sawyer",01/15/2027,01/18/2027,Reserved,,King Suite,$221.50,4:30 PM,Walk-in,1
+EX100146,"Sterling, Jordan",01/15/2027,01/19/2027,Reserved,,King,$152.94,4:30 PM,Group,2
+EX100863,"Sterling, Rowan",01/15/2027,01/18/2027,Reserved,,Queen Queen,$164.48,8:00 PM,AAA/Senior,1
+EX100800,"Sterling, Taylor",01/15/2027,01/16/2027,Reserved,,King Suite,$197.92,5:30 PM,OTA - Expedia,1
+EX100652,"Thorne, Sawyer",01/15/2027,01/17/2027,Reserved,,King,$162.25,4:00 PM,OTA - Expedia,1
+EX100202,"Alder, Casey",01/16/2027,01/17/2027,Reserved,,Queen Queen,$177.25,9:00 PM,Brand.com,1
+EX100591,"Alder, Elliot",01/16/2027,01/18/2027,Reserved,,Queen Queen,$196.64,10:30 PM,OTA - Expedia,2
+EX100216,"Alder, Morgan",01/16/2027,01/20/2027,Reserved,,King,$173.40,7:00 PM,Brand.com,2
+EX100775,"Alder, Quinn",01/16/2027,01/20/2027,Reserved,,King,$144.28,9:30 PM,OTA - Booking.com,2
+EX100639,"Birch, Kendall",01/16/2027,01/17/2027,Reserved,,Queen Queen,$163.83,8:00 PM,OTA - Booking.com,2
+EX101009,"Birch, Reese",01/16/2027,01/17/2027,Reserved,,King,$158.18,3:00 PM,Corporate,3
+EX101732,"Cedar, Reese",01/16/2027,01/17/2027,Reserved,,King,$156.18,5:30 PM,Brand.com,3
+EX101442,"Dalton, Harper",01/16/2027,01/17/2027,Reserved,,Queen Queen,$186.98,5:30 PM,Brand.com,1
+EX100338,"Dalton, Riley",01/16/2027,01/20/2027,Reserved,,Queen Queen,$188.36,8:30 PM,OTA - Expedia,3
+EX100147,"Dalton, Sawyer",01/16/2027,01/18/2027,Reserved,,ADA King,$170.17,3:00 PM,Brand.com,2
+EX101545,"Fairfax, Elliot",01/16/2027,01/17/2027,Reserved,,King,$161.68,3:00 PM,Walk-in,2
+EX100744,"Garrow, Logan",01/16/2027,01/17/2027,Reserved,,King,$130.27,5:00 PM,Group,1
+EX100929,"Ingram, Hayden",01/16/2027,01/17/2027,Reserved,,King Suite,$217.23,3:30 PM,OTA - Expedia,2
+EX100681,"Ingram, Rowan",01/16/2027,01/20/2027,Reserved,,Queen Queen,$191.69,3:30 PM,OTA - Booking.com,3
+EX100482,"Ingram, Taylor",01/16/2027,01/17/2027,Cancelled,,Queen Queen,$159.01,7:30 PM,Corporate,1
+EX100453,"Juniper, Skyler",01/16/2027,01/18/2027,Reserved,,Queen Queen,$161.82,11:00 PM,OTA - Expedia,1
+EX100446,"Kessler, Avery",01/16/2027,01/17/2027,Reserved,,King,$145.98,7:30 PM,Walk-in,3
+EX100195,"Kessler, Harper",01/16/2027,01/20/2027,Reserved,,King,$158.11,3:30 PM,OTA - Booking.com,2
+EX100944,"Kessler, Jamie",01/16/2027,01/20/2027,Reserved,,King,$166.68,11:30 PM,OTA - Booking.com,2
+EX100826,"Kessler, Logan",01/16/2027,01/17/2027,Reserved,,Queen Queen,$188.31,3:00 PM,OTA - Expedia,3
+EX101652,"Larkin, Avery",01/16/2027,01/20/2027,Reserved,,King,$171.46,7:30 PM,OTA - Expedia,3
+EX100512,"Larkin, Elliot",01/16/2027,01/17/2027,Reserved,,King,$165.79,6:00 PM,Brand.com,1
+EX101480,"Larkin, Rowan",01/16/2027,01/19/2027,Reserved,,King,$145.90,7:30 PM,Brand.com,3
+EX100923,"Merritt, Logan",01/16/2027,01/17/2027,Cancelled,,ADA King,$130.91,10:00 PM,Group,3
+EX100421,"Norwood, Jamie",01/16/2027,01/18/2027,Reserved,,Queen Queen,$189.30,9:00 PM,OTA - Expedia,1
+EX101645,"Norwood, Jordan",01/16/2027,01/19/2027,Reserved,,King Suite,$200.47,9:00 PM,OTA - Booking.com,2
+EX100840,"Prescott, Riley",01/16/2027,01/17/2027,Reserved,,King Suite,$168.20,4:30 PM,Group,2
+EX100349,"Quimby, Quinn",01/16/2027,01/17/2027,Cancelled,,ADA King,$143.26,7:00 PM,OTA - Expedia,3
+EX100540,"Quimby, Reese",01/16/2027,01/20/2027,Reserved,,ADA King,$179.09,2:30 PM,Brand.com,2
+EX101415,"Redfern, Emerson",01/16/2027,01/17/2027,Reserved,,King,$167.09,7:30 PM,OTA - Booking.com,2
+EX101505,"Redfern, Parker",01/16/2027,01/18/2027,Reserved,,King,$173.93,3:00 PM,Brand.com,2
+EX100442,"Sterling, Hayden",01/16/2027,01/20/2027,Reserved,,King,$158.82,6:30 PM,OTA - Expedia,3
+EX100395,"Sterling, Jordan",01/16/2027,01/17/2027,Reserved,,King,$170.78,6:00 PM,Brand.com,2
+EX101489,"Sterling, Logan",01/16/2027,01/17/2027,Reserved,,Queen Queen,$166.93,2:30 PM,OTA - Expedia,3
+EX100559,"Thorne, Hayden",01/16/2027,01/18/2027,Cancelled,,King,$171.87,3:30 PM,Brand.com,1
+EX101673,"Birch, Quinn",01/17/2027,01/18/2027,Reserved,,King Suite,$174.13,3:00 PM,OTA - Booking.com,3
+EX100067,"Cedar, Quinn",01/17/2027,01/21/2027,Reserved,,King,$124.57,3:00 PM,Brand.com,2
+EX100224,"Cedar, Riley",01/17/2027,01/19/2027,Reserved,,Queen Queen,$128.72,4:00 PM,OTA - Booking.com,2
+EX100565,"Dalton, Quinn",01/17/2027,01/19/2027,Reserved,,King,$141.61,9:00 PM,Brand.com,1
+EX100376,"Dalton, Rowan",01/17/2027,01/18/2027,Reserved,,King,$136.18,3:00 PM,OTA - Booking.com,2
+EX101130,"Dalton, Skyler",01/17/2027,01/20/2027,Reserved,,King,$108.68,11:30 PM,Group,2
+EX101209,"Fairfax, Emerson",01/17/2027,01/18/2027,Reserved,,Queen Queen,$126.49,10:00 PM,Brand.com,1
+EX100914,"Garrow, Kendall",01/17/2027,01/19/2027,Reserved,,King Suite,$197.32,9:00 PM,Corporate,1
+EX101322,"Garrow, Logan",01/17/2027,01/19/2027,Reserved,,Queen Queen,$149.48,4:00 PM,Walk-in,3
+EX101500,"Garrow, Skyler",01/17/2027,01/18/2027,Reserved,,King Suite,$169.10,6:00 PM,Corporate,1
+EX100084,"Hollis, Sawyer",01/17/2027,01/20/2027,Cancelled,,Queen Queen,$157.00,6:30 PM,Walk-in,2
+EX100964,"Hollis, Taylor",01/17/2027,01/19/2027,Reserved,,King,$127.19,6:30 PM,Brand.com,1
+EX100916,"Ingram, Harper",01/17/2027,01/18/2027,Reserved,,King,$134.32,6:30 PM,Walk-in,1
+EX101408,"Ingram, Rowan",01/17/2027,01/19/2027,Cancelled,,Queen Queen,$139.07,3:30 PM,Corporate,2
+EX100831,"Juniper, Avery",01/17/2027,01/19/2027,Reserved,,King,$142.47,2:30 PM,OTA - Expedia,2
+EX100724,"Juniper, Sawyer",01/17/2027,01/20/2027,Reserved,,King Suite,$184.12,4:00 PM,Brand.com,3
+EX101647,"Juniper, Skyler",01/17/2027,01/19/2027,Reserved,,Queen Queen,$137.72,3:30 PM,OTA - Booking.com,2
+EX101039,"Juniper, Taylor",01/17/2027,01/18/2027,Reserved,,ADA King,$132.04,4:30 PM,OTA - Expedia,2
+EX100546,"Kessler, Avery",01/17/2027,01/19/2027,Reserved,,Queen Queen,$135.36,7:30 PM,Brand.com,1
+EX100209,"Kessler, Riley",01/17/2027,01/18/2027,Reserved,,King Suite,$170.56,4:30 PM,OTA - Expedia,1
+EX101424,"Kessler, Riley",01/17/2027,01/19/2027,Reserved,,Queen Queen,$149.02,7:00 PM,Corporate,2
+EX100921,"Merritt, Elliot",01/17/2027,01/21/2027,Reserved,,King,$139.67,2:00 PM,AAA/Senior,2
+EX101342,"Norwood, Emerson",01/17/2027,01/18/2027,Reserved,,Queen Queen,$137.43,3:00 PM,OTA - Booking.com,2
+EX101625,"Oakley, Kendall",01/17/2027,01/18/2027,Reserved,,King,$126.03,6:00 PM,Group,3
+EX100239,"Prescott, Kendall",01/17/2027,01/19/2027,Reserved,,Queen Queen,$127.84,8:30 PM,OTA - Booking.com,3
+EX101074,"Quimby, Drew",01/17/2027,01/18/2027,Reserved,,King,$146.85,9:30 PM,OTA - Expedia,2
+EX100632,"Quimby, Logan",01/17/2027,01/18/2027,Reserved,,King,$134.58,3:00 PM,OTA - Expedia,2
+EX100329,"Redfern, Jamie",01/17/2027,01/18/2027,Reserved,,Queen Queen,$137.84,7:00 PM,Corporate,1
+EX100502,"Redfern, Skyler",01/17/2027,01/19/2027,Reserved,,King,$125.94,10:00 PM,AAA/Senior,1
+EX101294,"Sterling, Riley",01/17/2027,01/18/2027,Reserved,,King,$137.87,7:00 PM,OTA - Expedia,3
+EX100733,"Alder, Sawyer",01/18/2027,01/21/2027,Cancelled,,King,$145.02,6:30 PM,OTA - Booking.com,1
+EX100758,"Birch, Drew",01/18/2027,01/22/2027,Reserved,,King,$133.94,7:30 PM,Walk-in,1
+EX101728,"Dalton, Taylor",01/18/2027,01/21/2027,Reserved,,King,$136.75,3:30 PM,OTA - Expedia,3
+EX100809,"Ellery, Casey",01/18/2027,01/19/2027,Reserved,,King Suite,$176.35,10:00 PM,OTA - Expedia,2
+EX101068,"Ellery, Elliot",01/18/2027,01/19/2027,Reserved,,Queen Queen,$150.74,2:30 PM,Brand.com,1
+EX100743,"Ellery, Riley",01/18/2027,01/22/2027,Reserved,,King,$126.94,10:00 PM,OTA - Expedia,1
+EX101095,"Garrow, Rowan",01/18/2027,01/20/2027,Reserved,,Queen Queen,$159.94,8:30 PM,OTA - Expedia,1
+EX101646,"Hollis, Jordan",01/18/2027,01/20/2027,Reserved,,ADA King,$148.01,8:30 PM,OTA - Booking.com,1
+EX101347,"Ingram, Morgan",01/18/2027,01/20/2027,Reserved,,Queen Queen,$126.03,5:00 PM,OTA - Booking.com,2
+EX100416,"Ingram, Quinn",01/18/2027,01/19/2027,Reserved,,Queen Queen,$133.30,5:30 PM,OTA - Expedia,2
+EX100532,"Juniper, Jordan",01/18/2027,01/22/2027,Reserved,,King,$120.63,2:00 PM,OTA - Booking.com,1
+EX100956,"Kessler, Rowan",01/18/2027,01/21/2027,Reserved,,Queen Queen,$138.71,7:30 PM,Corporate,1
+EX100420,"Kessler, Sawyer",01/18/2027,01/20/2027,Reserved,,Queen Queen,$128.42,10:30 PM,Brand.com,3
+EX100164,"Larkin, Casey",01/18/2027,01/20/2027,Reserved,,Queen Queen,$159.89,7:30 PM,OTA - Booking.com,2
+EX101197,"Larkin, Quinn",01/18/2027,01/19/2027,Reserved,,King,$113.61,9:30 PM,Group,1
+EX101073,"Merritt, Jamie",01/18/2027,01/19/2027,Cancelled,,Queen Queen,$107.13,3:30 PM,Group,1
+EX101206,"Merritt, Rowan",01/18/2027,01/19/2027,Reserved,,King,$142.48,5:30 PM,Corporate,1
+EX101229,"Merritt, Rowan",01/18/2027,01/20/2027,Reserved,,Queen Queen,$140.56,6:30 PM,OTA - Booking.com,1
+EX100037,"Oakley, Avery",01/18/2027,01/19/2027,Reserved,,Queen Queen,$114.84,10:30 PM,Group,1
+EX101590,"Oakley, Kendall",01/18/2027,01/19/2027,Reserved,,King,$133.63,11:30 PM,OTA - Booking.com,3
+EX100140,"Oakley, Quinn",01/18/2027,01/20/2027,Reserved,,King,$129.49,3:00 PM,Brand.com,2
+EX101338,"Oakley, Skyler",01/18/2027,01/19/2027,Reserved,,King,$123.56,10:30 PM,Brand.com,2
+EX100493,"Quimby, Jamie",01/18/2027,01/22/2027,Reserved,,King,$117.57,11:00 PM,OTA - Booking.com,2
+EX100241,"Redfern, Avery",01/18/2027,01/19/2027,Reserved,,Queen Queen,$130.54,7:30 PM,Group,1
+EX101581,"Sterling, Hayden",01/18/2027,01/19/2027,Reserved,,Queen Queen,$149.60,8:30 PM,AAA/Senior,2
+EX101352,"Sterling, Parker",01/18/2027,01/19/2027,Reserved,,King,$108.08,11:00 PM,Group,2
+EX101186,"Sterling, Quinn",01/18/2027,01/22/2027,Reserved,,King,$135.36,7:30 PM,Walk-in,2
+EX101618,"Sterling, Taylor",01/18/2027,01/20/2027,Reserved,,King,$116.50,7:30 PM,OTA - Expedia,1
+EX101075,"Birch, Drew",01/19/2027,01/23/2027,Reserved,,Queen Queen,$135.43,9:30 PM,OTA - Expedia,2
+EX100605,"Birch, Jordan",01/19/2027,01/22/2027,Reserved,,King,$145.38,3:30 PM,Brand.com,3
+EX100087,"Ellery, Quinn",01/19/2027,01/21/2027,Cancelled,,King,$140.81,3:00 PM,Corporate,3
+EX100097,"Ellery, Taylor",01/19/2027,01/23/2027,Reserved,,King,$120.63,6:00 PM,Brand.com,2
+EX100852,"Fairfax, Parker",01/19/2027,01/21/2027,Reserved,,ADA King,$138.84,10:00 PM,OTA - Expedia,1
+EX101607,"Hollis, Rowan",01/19/2027,01/22/2027,Reserved,,Queen Queen,$127.20,3:30 PM,Corporate,2
+EX101691,"Hollis, Rowan",01/19/2027,01/22/2027,Reserved,,King Suite,$191.61,10:00 PM,Brand.com,2
+EX100271,"Ingram, Reese",01/19/2027,01/21/2027,Reserved,,Queen Queen,$128.38,10:00 PM,Brand.com,1
+EX101223,"Ingram, Taylor",01/19/2027,01/20/2027,Reserved,,King,$128.82,11:00 PM,OTA - Booking.com,3
+EX100643,"Juniper, Drew",01/19/2027,01/20/2027,Reserved,,King,$134.77,11:30 PM,Brand.com,2
+EX101201,"Juniper, Rowan",01/19/2027,01/20/2027,Reserved,,King,$139.08,3:30 PM,OTA - Expedia,2
+EX100949,"Merritt, Elliot",01/19/2027,01/20/2027,Reserved,,King,$145.08,2:00 PM,OTA - Expedia,2
+EX101608,"Norwood, Taylor",01/19/2027,01/20/2027,Reserved,,King,$139.24,4:00 PM,Walk-in,2
+EX100516,"Oakley, Riley",01/19/2027,01/22/2027,Reserved,,ADA King,$139.73,10:30 PM,OTA - Booking.com,2
+EX101054,"Sterling, Casey",01/19/2027,01/20/2027,Reserved,,Queen Queen,$157.53,4:00 PM,Brand.com,2
+EX101437,"Thorne, Skyler",01/19/2027,01/20/2027,Reserved,,King,$139.69,4:00 PM,OTA - Booking.com,2
+EX100735,"Thorne, Taylor",01/19/2027,01/22/2027,Cancelled,,King,$130.09,10:30 PM,AAA/Senior,1
+EX100760,"Alder, Avery",01/20/2027,01/24/2027,Reserved,,Queen Queen,$151.29,7:00 PM,Brand.com,2
+EX100874,"Alder, Drew",01/20/2027,01/21/2027,Reserved,,King,$134.82,6:00 PM,Corporate,1
+EX100291,"Alder, Rowan",01/20/2027,01/22/2027,Reserved,,Queen Queen,$123.68,5:30 PM,Group,3
+EX100608,"Birch, Jordan",01/20/2027,01/21/2027,Reserved,,Queen Queen,$147.88,6:00 PM,OTA - Booking.com,2
+EX101549,"Cedar, Harper",01/20/2027,01/21/2027,Reserved,,Queen Queen,$140.64,10:30 PM,OTA - Expedia,1
+EX101592,"Cedar, Riley",01/20/2027,01/22/2027,Reserved,,Queen Queen,$159.03,6:30 PM,AAA/Senior,2
+EX101530,"Dalton, Jordan",01/20/2027,01/22/2027,Reserved,,King Suite,$196.23,10:00 PM,Corporate,1
+EX100798,"Dalton, Kendall",01/20/2027,01/21/2027,Reserved,,Queen Queen,$152.06,11:00 PM,OTA - Booking.com,1
+EX100283,"Dalton, Parker",01/20/2027,01/21/2027,Reserved,,King,$130.38,8:30 PM,OTA - Booking.com,2
+EX100222,"Ellery, Kendall",01/20/2027,01/22/2027,Reserved,,King,$127.29,3:00 PM,Brand.com,2
+EX100245,"Ellery, Quinn",01/20/2027,01/24/2027,Reserved,,ADA King,$112.01,5:30 PM,Group,2
+EX101583,"Fairfax, Logan",01/20/2027,01/21/2027,Reserved,,King,$144.97,3:00 PM,Brand.com,1
+EX100804,"Fairfax, Sawyer",01/20/2027,01/24/2027,Reserved,,Queen Queen,$142.89,6:00 PM,OTA - Expedia,3
+EX101660,"Garrow, Logan",01/20/2027,01/23/2027,Reserved,,King,$143.50,2:00 PM,Corporate,1
+EX101047,"Hollis, Hayden",01/20/2027,01/24/2027,Reserved,,King,$145.37,6:00 PM,Brand.com,2
+EX100451,"Hollis, Reese",01/20/2027,01/21/2027,Cancelled,,Queen Queen,$138.85,4:30 PM,Walk-in,2
+EX101192,"Hollis, Taylor",01/20/2027,01/21/2027,Reserved,,ADA King,$117.46,5:00 PM,AAA/Senior,2
+EX101003,"Juniper, Kendall",01/20/2027,01/24/2027,Reserved,,ADA King,$145.12,9:00 PM,Brand.com,3
+EX101363,"Larkin, Elliot",01/20/2027,01/22/2027,Reserved,,King Suite,$189.08,8:30 PM,Brand.com,1
+EX100371,"Merritt, Hayden",01/20/2027,01/21/2027,Reserved,,King,$123.14,2:30 PM,OTA - Booking.com,1
+EX100373,"Merritt, Sawyer",01/20/2027,01/22/2027,Reserved,,Queen Queen,$152.73,8:00 PM,Brand.com,1
+EX101542,"Norwood, Skyler",01/20/2027,01/21/2027,Reserved,,King,$130.13,11:00 PM,Brand.com,1
+EX101368,"Oakley, Drew",01/20/2027,01/22/2027,Reserved,,Queen Queen,$147.51,3:30 PM,OTA - Expedia,2
+EX101720,"Quimby, Parker",01/20/2027,01/22/2027,Reserved,,Queen Queen,$130.33,2:30 PM,Brand.com,1
+EX101572,"Redfern, Parker",01/20/2027,01/21/2027,Reserved,,Queen Queen,$139.79,10:00 PM,OTA - Expedia,1
+EX100313,"Redfern, Quinn",01/20/2027,01/21/2027,Reserved,,King,$144.75,3:00 PM,OTA - Booking.com,3
+EX101456,"Sterling, Skyler",01/20/2027,01/24/2027,Reserved,,King,$140.68,6:00 PM,Corporate,1
+EX100229,"Thorne, Taylor",01/20/2027,01/22/2027,Reserved,,Queen Queen,$139.36,11:00 PM,Brand.com,1
+EX100023,"Alder, Quinn",01/21/2027,01/22/2027,Reserved,,ADA King,$122.04,10:00 PM,Corporate,2
+EX101362,"Birch, Avery",01/21/2027,01/22/2027,Reserved,,Queen Queen,$151.70,11:00 PM,OTA - Expedia,1
+EX100899,"Ellery, Casey",01/21/2027,01/24/2027,Reserved,,King,$134.82,2:00 PM,OTA - Booking.com,1
+EX100296,"Ellery, Harper",01/21/2027,01/25/2027,Reserved,,ADA King,$121.25,6:30 PM,OTA - Booking.com,1
+EX100196,"Fairfax, Morgan",01/21/2027,01/22/2027,Cancelled,,King Suite,$194.34,5:00 PM,OTA - Expedia,3
+EX101220,"Garrow, Avery",01/21/2027,01/22/2027,Reserved,,King Suite,$177.13,5:00 PM,Brand.com,2
+EX100025,"Hollis, Jamie",01/21/2027,01/22/2027,Cancelled,,King,$145.30,2:00 PM,Corporate,3
+EX100844,"Hollis, Kendall",01/21/2027,01/25/2027,Reserved,,King Suite,$196.32,10:00 PM,Corporate,1
+EX101078,"Ingram, Riley",01/21/2027,01/22/2027,Reserved,,King Suite,$181.50,10:00 PM,OTA - Booking.com,1
+EX101253,"Juniper, Drew",01/21/2027,01/23/2027,Reserved,,Queen Queen,$145.26,6:00 PM,Walk-in,2
+EX100962,"Juniper, Skyler",01/21/2027,01/22/2027,Reserved,,Queen Queen,$145.18,10:30 PM,OTA - Booking.com,2
+EX100710,"Kessler, Emerson",01/21/2027,01/22/2027,Reserved,,Queen Queen,$144.88,9:00 PM,Brand.com,2
+EX100185,"Kessler, Jordan",01/21/2027,01/25/2027,Reserved,,King,$118.64,4:00 PM,Corporate,1
+EX100654,"Kessler, Rowan",01/21/2027,01/24/2027,Reserved,,Queen Queen,$159.74,5:00 PM,Brand.com,3
+EX100460,"Norwood, Jamie",01/21/2027,01/22/2027,Reserved,,Queen Queen,$126.13,3:30 PM,Brand.com,1
+EX101526,"Norwood, Taylor",01/21/2027,01/22/2027,Reserved,,King,$132.28,5:00 PM,OTA - Expedia,1
+EX101029,"Oakley, Logan",01/21/2027,01/24/2027,Reserved,,King,$124.50,6:00 PM,OTA - Booking.com,2
+EX100642,"Prescott, Casey",01/21/2027,01/22/2027,Reserved,,King,$138.33,7:00 PM,OTA - Expedia,1
+EX101708,"Prescott, Jamie",01/21/2027,01/22/2027,Reserved,,King,$127.47,11:00 PM,Brand.com,2
+EX101071,"Redfern, Logan",01/21/2027,01/25/2027,Reserved,,Queen Queen,$125.97,3:00 PM,Group,1
+EX101180,"Alder, Elliot",01/22/2027,01/24/2027,Reserved,,King Suite,$204.49,9:00 PM,Group,3
+EX100517,"Alder, Kendall",01/22/2027,01/23/2027,Reserved,,King,$135.84,7:00 PM,Group,2
+EX100176,"Alder, Quinn",01/22/2027,01/24/2027,Reserved,,King,$145.13,3:30 PM,Brand.com,2
+EX100875,"Alder, Quinn",01/22/2027,01/26/2027,Reserved,,King Suite,$208.23,2:30 PM,OTA - Booking.com,3
+EX100959,"Alder, Skyler",01/22/2027,01/26/2027,Cancelled,,King Suite,$201.93,5:00 PM,Brand.com,2
+EX100572,"Birch, Casey",01/22/2027,01/24/2027,Reserved,,King,$144.18,6:30 PM,OTA - Booking.com,1
+EX100399,"Birch, Jordan",01/22/2027,01/26/2027,Reserved,,King,$154.79,11:00 PM,Brand.com,1
+EX100783,"Ellery, Avery",01/22/2027,01/24/2027,Reserved,,King,$168.69,7:00 PM,OTA - Expedia,2
+EX101279,"Ellery, Taylor",01/22/2027,01/24/2027,Reserved,,King,$153.39,4:30 PM,OTA - Booking.com,3
+EX100007,"Fairfax, Kendall",01/22/2027,01/23/2027,Reserved,,King,$181.55,8:30 PM,Corporate,3
+EX100668,"Fairfax, Riley",01/22/2027,01/26/2027,Reserved,,Queen Queen,$186.07,3:00 PM,Brand.com,1
+EX101083,"Garrow, Drew",01/22/2027,01/23/2027,Reserved,,Queen Queen,$177.94,3:30 PM,Corporate,1
+EX100043,"Hollis, Kendall",01/22/2027,01/23/2027,Reserved,,King,$152.55,11:00 PM,OTA - Expedia,2
+EX101661,"Hollis, Parker",01/22/2027,01/23/2027,Reserved,,King Suite,$210.50,3:30 PM,OTA - Expedia,1
+EX101025,"Hollis, Rowan",01/22/2027,01/26/2027,Reserved,,Queen Queen,$163.30,7:30 PM,Corporate,3
+EX100950,"Hollis, Taylor",01/22/2027,01/23/2027,Reserved,,Queen Queen,$164.58,2:30 PM,Brand.com,1
+EX100267,"Ingram, Avery",01/22/2027,01/24/2027,Reserved,,King,$148.04,10:00 PM,Walk-in,1
+EX101551,"Ingram, Casey",01/22/2027,01/24/2027,Reserved,,King,$154.01,9:00 PM,Brand.com,1
+EX100307,"Ingram, Emerson",01/22/2027,01/23/2027,Reserved,,King,$143.41,8:00 PM,AAA/Senior,1
+EX100561,"Ingram, Morgan",01/22/2027,01/23/2027,Reserved,,King Suite,$234.49,4:30 PM,Brand.com,2
+EX101203,"Ingram, Riley",01/22/2027,01/23/2027,Reserved,,King,$170.64,6:30 PM,Brand.com,1
+EX100794,"Ingram, Taylor",01/22/2027,01/23/2027,Reserved,,King,$139.64,8:30 PM,Group,2
+EX101565,"Ingram, Taylor",01/22/2027,01/24/2027,Reserved,,Queen Queen,$188.71,11:30 PM,Brand.com,3
+EX100472,"Juniper, Skyler",01/22/2027,01/24/2027,Reserved,,King Suite,$204.05,8:00 PM,OTA - Expedia,1
+EX100768,"Kessler, Emerson",01/22/2027,01/23/2027,Reserved,,Queen Queen,$161.93,5:30 PM,OTA - Expedia,1
+EX100199,"Merritt, Elliot",01/22/2027,01/23/2027,Reserved,,King,$156.89,4:30 PM,Brand.com,3
+EX100208,"Merritt, Logan",01/22/2027,01/23/2027,Reserved,,King,$145.89,7:30 PM,Group,3
+EX100620,"Merritt, Morgan",01/22/2027,01/23/2027,Reserved,,King,$171.65,8:00 PM,OTA - Expedia,2
+EX100317,"Merritt, Rowan",01/22/2027,01/26/2027,Reserved,,Queen Queen,$160.33,11:00 PM,Corporate,1
+EX101079,"Norwood, Harper",01/22/2027,01/23/2027,Reserved,,Queen Queen,$162.34,9:00 PM,OTA - Expedia,2
+EX101087,"Norwood, Riley",01/22/2027,01/23/2027,Reserved,,King Suite,$225.30,8:30 PM,Brand.com,2
+EX101332,"Oakley, Avery",01/22/2027,01/23/2027,Reserved,,King,$145.12,7:00 PM,Brand.com,1
+EX100370,"Oakley, Elliot",01/22/2027,01/23/2027,Reserved,,Queen Queen,$188.37,5:00 PM,OTA - Expedia,2
+EX101005,"Oakley, Jordan",01/22/2027,01/23/2027,Reserved,,King,$155.13,7:30 PM,Brand.com,2
+EX101527,"Oakley, Jordan",01/22/2027,01/24/2027,Reserved,,King Suite,$193.95,6:00 PM,Brand.com,1
+EX100491,"Oakley, Riley",01/22/2027,01/26/2027,Reserved,,Queen Queen,$188.61,5:30 PM,Walk-in,2
+EX100946,"Prescott, Jamie",01/22/2027,01/23/2027,Reserved,,Queen Queen,$175.22,8:30 PM,Brand.com,1
+EX101372,"Prescott, Logan",01/22/2027,01/23/2027,Reserved,,Queen Queen,$189.22,8:30 PM,Corporate,3
+EX101626,"Prescott, Taylor",01/22/2027,01/23/2027,Reserved,,Queen Queen,$158.63,2:00 PM,OTA - Expedia,1
+EX100320,"Quimby, Reese",01/22/2027,01/24/2027,Reserved,,Queen Queen,$168.10,10:00 PM,OTA - Booking.com,2
+EX101050,"Quimby, Riley",01/22/2027,01/24/2027,Reserved,,Queen Queen,$161.53,11:00 PM,OTA - Booking.com,2
+EX101734,"Redfern, Morgan",01/22/2027,01/23/2027,Reserved,,King,$171.39,4:00 PM,Brand.com,1
+EX101156,"Redfern, Parker",01/22/2027,01/23/2027,Reserved,,King,$173.23,5:30 PM,Brand.com,3
+EX100526,"Redfern, Rowan",01/22/2027,01/24/2027,Reserved,,Queen Queen,$170.78,5:30 PM,Corporate,2
+EX101494,"Sterling, Sawyer",01/22/2027,01/26/2027,Reserved,,Queen Queen,$169.31,3:30 PM,Corporate,3
+EX100901,"Sterling, Skyler",01/22/2027,01/23/2027,Reserved,,ADA King,$146.74,8:30 PM,Brand.com,2
+EX100091,"Birch, Jordan",01/23/2027,01/27/2027,Reserved,,King,$162.97,8:30 PM,Brand.com,2
+EX101518,"Cedar, Logan",01/23/2027,01/27/2027,Cancelled,,King,$143.30,5:30 PM,Brand.com,1
+EX100227,"Dalton, Casey",01/23/2027,01/26/2027,Reserved,,King Suite,$235.53,3:00 PM,Brand.com,1
+EX101441,"Fairfax, Casey",01/23/2027,01/24/2027,Reserved,,Queen Queen,$167.71,2:30 PM,Brand.com,3
+EX100468,"Fairfax, Drew",01/23/2027,01/25/2027,Reserved,,King,$154.78,6:00 PM,Group,3
+EX101040,"Fairfax, Harper",01/23/2027,01/27/2027,Reserved,,King Suite,$190.79,10:30 PM,Group,2
+EX101729,"Hollis, Casey",01/23/2027,01/26/2027,Reserved,,Queen Queen,$186.94,3:30 PM,OTA - Booking.com,1
+EX101064,"Hollis, Jamie",01/23/2027,01/24/2027,Reserved,,King Suite,$241.00,7:00 PM,OTA - Expedia,2
+EX100366,"Juniper, Logan",01/23/2027,01/25/2027,Reserved,,King,$123.03,10:30 PM,Group,2
+EX101271,"Juniper, Quinn",01/23/2027,01/24/2027,Reserved,,King,$146.44,4:00 PM,Brand.com,1
+EX101405,"Kessler, Drew",01/23/2027,01/26/2027,Reserved,,King,$163.84,3:00 PM,OTA - Booking.com,1
+EX100864,"Kessler, Harper",01/23/2027,01/24/2027,Reserved,,King,$139.29,5:00 PM,Group,1
+EX101536,"Kessler, Logan",01/23/2027,01/24/2027,Reserved,,King,$137.16,3:00 PM,Group,3
+EX101560,"Larkin, Quinn",01/23/2027,01/25/2027,Reserved,,King,$181.67,3:00 PM,Corporate,1
+EX100346,"Merritt, Elliot",01/23/2027,01/25/2027,Reserved,,Queen Queen,$178.39,10:30 PM,Corporate,1
+EX101561,"Oakley, Parker",01/23/2027,01/25/2027,Reserved,,King,$146.75,10:00 PM,OTA - Booking.com,3
+EX100906,"Oakley, Quinn",01/23/2027,01/24/2027,Reserved,,King,$177.68,10:00 PM,Brand.com,1
+EX100752,"Oakley, Sawyer",01/23/2027,01/25/2027,Reserved,,Queen Queen,$166.52,11:30 PM,Corporate,3
+EX101399,"Prescott, Logan",01/23/2027,01/24/2027,Reserved,,King Suite,$199.97,5:30 PM,Group,1
+EX100740,"Quimby, Avery",01/23/2027,01/24/2027,Reserved,,King Suite,$214.07,10:30 PM,Corporate,3
+EX100625,"Redfern, Elliot",01/23/2027,01/27/2027,Reserved,,King,$175.22,4:30 PM,Walk-in,1
+EX100159,"Redfern, Emerson",01/23/2027,01/26/2027,Reserved,,King,$146.74,8:30 PM,Brand.com,3
+EX101473,"Redfern, Logan",01/23/2027,01/24/2027,Reserved,,Queen Queen,$149.50,10:00 PM,Group,2
+EX100204,"Redfern, Skyler",01/23/2027,01/24/2027,Reserved,,King,$166.93,4:00 PM,Brand.com,1
+EX100934,"Sterling, Kendall",01/23/2027,01/26/2027,Reserved,,King,$151.13,3:00 PM,OTA - Expedia,2
+EX100622,"Sterling, Skyler",01/23/2027,01/24/2027,Reserved,,King,$150.83,7:00 PM,OTA - Expedia,2
+EX100503,"Thorne, Kendall",01/23/2027,01/24/2027,Reserved,,King,$174.52,3:00 PM,AAA/Senior,1
+EX100345,"Cedar, Skyler",01/24/2027,01/27/2027,Reserved,,King Suite,$180.62,7:30 PM,OTA - Expedia,3
+EX101687,"Dalton, Avery",01/24/2027,01/25/2027,Reserved,,Queen Queen,$125.98,8:30 PM,OTA - Booking.com,1
+EX100865,"Dalton, Jamie",01/24/2027,01/26/2027,Reserved,,King,$129.61,6:30 PM,Corporate,3
+EX100471,"Dalton, Rowan",01/24/2027,01/26/2027,Reserved,,Queen Queen,$136.02,6:00 PM,Group,2
+EX101091,"Ellery, Parker",01/24/2027,01/25/2027,Reserved,,Queen Queen,$130.70,4:30 PM,Corporate,1
+EX101693,"Garrow, Drew",01/24/2027,01/25/2027,Reserved,,King,$121.58,5:00 PM,AAA/Senior,3
+EX100231,"Garrow, Harper",01/24/2027,01/25/2027,Reserved,,King,$117.13,6:30 PM,Group,1
+EX100871,"Hollis, Taylor",01/24/2027,01/26/2027,Reserved,,Queen Queen,$127.66,7:00 PM,Group,3
+EX101683,"Juniper, Quinn",01/24/2027,01/25/2027,Reserved,,King,$141.80,4:30 PM,OTA - Expedia,2
+EX101038,"Kessler, Reese",01/24/2027,01/25/2027,Reserved,,Queen Queen,$156.02,6:30 PM,OTA - Booking.com,2
+EX101502,"Merritt, Drew",01/24/2027,01/25/2027,Reserved,,Queen Queen,$137.38,11:30 PM,Brand.com,2
+EX100359,"Oakley, Jamie",01/24/2027,01/25/2027,Reserved,,Queen Queen,$152.46,5:00 PM,OTA - Expedia,1
+EX100263,"Oakley, Morgan",01/24/2027,01/27/2027,Reserved,,King Suite,$174.38,2:30 PM,Brand.com,3
+EX101334,"Oakley, Sawyer",01/24/2027,01/26/2027,Reserved,,Queen Queen,$111.66,8:00 PM,Group,3
+EX101556,"Prescott, Sawyer",01/24/2027,01/26/2027,Reserved,,King,$117.22,4:00 PM,OTA - Expedia,2
+EX101179,"Quimby, Jamie",01/24/2027,01/25/2027,Reserved,,Queen Queen,$158.20,11:30 PM,OTA - Booking.com,1
+EX101219,"Quimby, Logan",01/24/2027,01/26/2027,Cancelled,,ADA King,$135.39,3:00 PM,OTA - Booking.com,3
+EX100053,"Quimby, Quinn",01/24/2027,01/25/2027,Reserved,,King,$144.04,3:30 PM,Brand.com,1
+EX100354,"Sterling, Logan",01/24/2027,01/25/2027,Reserved,,Queen Queen,$154.90,4:30 PM,AAA/Senior,3
+EX100221,"Sterling, Skyler",01/24/2027,01/25/2027,Reserved,,Queen Queen,$134.31,2:00 PM,OTA - Expedia,2
+EX100893,"Thorne, Avery",01/24/2027,01/26/2027,Reserved,,Queen Queen,$129.75,5:30 PM,OTA - Booking.com,2
+EX100932,"Alder, Quinn",01/25/2027,01/28/2027,Reserved,,King Suite,$184.52,8:30 PM,OTA - Booking.com,2
+EX100805,"Cedar, Avery",01/25/2027,01/26/2027,Reserved,,King Suite,$168.93,5:30 PM,Group,1
+EX100945,"Cedar, Jordan",01/25/2027,01/26/2027,Cancelled,,Queen Queen,$126.14,11:00 PM,OTA - Expedia,1
+EX101742,"Cedar, Kendall",01/25/2027,01/28/2027,Reserved,,Queen Queen,$139.94,10:30 PM,AAA/Senior,3
+EX100121,"Dalton, Casey",01/25/2027,01/26/2027,Cancelled,,King,$146.82,2:30 PM,OTA - Booking.com,3
+EX100687,"Dalton, Elliot",01/25/2027,01/28/2027,Reserved,,Queen Queen,$144.37,4:30 PM,OTA - Booking.com,2
+EX100603,"Ellery, Skyler",01/25/2027,01/26/2027,Reserved,,Queen Queen,$143.41,2:30 PM,Walk-in,2
+EX100103,"Garrow, Casey",01/25/2027,01/27/2027,Reserved,,Queen Queen,$114.85,11:00 PM,Group,2
+EX100948,"Garrow, Hayden",01/25/2027,01/26/2027,Reserved,,Queen Queen,$140.64,6:30 PM,Walk-in,2
+EX101381,"Ingram, Skyler",01/25/2027,01/27/2027,Reserved,,King,$120.08,8:00 PM,Brand.com,1
+EX100428,"Juniper, Skyler",01/25/2027,01/26/2027,Reserved,,King,$137.34,5:00 PM,OTA - Booking.com,3
+EX100568,"Kessler, Avery",01/25/2027,01/26/2027,Reserved,,King,$127.32,8:30 PM,Brand.com,1
+EX100504,"Kessler, Emerson",01/25/2027,01/26/2027,Reserved,,King Suite,$182.33,8:00 PM,Brand.com,3
+EX100262,"Larkin, Drew",01/25/2027,01/27/2027,Reserved,,King,$132.82,11:00 PM,Corporate,1
+EX100978,"Larkin, Morgan",01/25/2027,01/26/2027,Reserved,,Queen Queen,$145.77,10:30 PM,Corporate,1
+EX100499,"Oakley, Avery",01/25/2027,01/27/2027,Reserved,,King,$140.97,2:30 PM,OTA - Booking.com,1
+EX100549,"Oakley, Casey",01/25/2027,01/27/2027,Reserved,,King Suite,$160.09,9:30 PM,OTA - Expedia,2
+EX100749,"Oakley, Drew",01/25/2027,01/26/2027,Reserved,,Queen Queen,$159.46,4:00 PM,OTA - Expedia,1
+EX100440,"Prescott, Skyler",01/25/2027,01/27/2027,Reserved,,King,$141.68,7:30 PM,Corporate,2
+EX100818,"Quimby, Quinn",01/25/2027,01/26/2027,Reserved,,Queen Queen,$125.93,3:00 PM,Corporate,1
+EX101247,"Quimby, Skyler",01/25/2027,01/29/2027,Reserved,,Queen Queen,$144.16,5:00 PM,OTA - Booking.com,1
+EX100609,"Thorne, Quinn",01/25/2027,01/26/2027,Reserved,,King,$118.23,10:30 PM,OTA - Booking.com,2
+EX101552,"Thorne, Riley",01/25/2027,01/27/2027,Reserved,,King,$146.79,9:00 PM,Brand.com,1
+EX100969,"Alder, Drew",01/26/2027,01/30/2027,Reserved,,Queen Queen,$150.21,10:30 PM,OTA - Expedia,2
+EX100612,"Alder, Kendall",01/26/2027,01/27/2027,Reserved,,King,$129.72,8:00 PM,Corporate,1
+EX101700,"Cedar, Parker",01/26/2027,01/27/2027,Cancelled,,Queen Queen,$149.49,9:00 PM,OTA - Expedia,3
+EX100035,"Ellery, Casey",01/26/2027,01/29/2027,Reserved,,King,$143.44,9:00 PM,OTA - Expedia,2
+EX101263,"Ellery, Jordan",01/26/2027,01/27/2027,Reserved,,Queen Queen,$151.11,9:30 PM,OTA - Booking.com,2
+EX100692,"Ellery, Kendall",01/26/2027,01/28/2027,Reserved,,Queen Queen,$131.52,2:00 PM,AAA/Senior,2
+EX100125,"Fairfax, Morgan",01/26/2027,01/29/2027,Reserved,,King,$122.58,11:00 PM,Walk-in,1
+EX100580,"Garrow, Casey",01/26/2027,01/27/2027,Reserved,,King Suite,$188.17,3:00 PM,Corporate,3
+EX101454,"Garrow, Casey",01/26/2027,01/30/2027,Cancelled,,King,$120.45,3:30 PM,Brand.com,3
+EX100990,"Garrow, Harper",01/26/2027,01/27/2027,Reserved,,King,$117.17,10:00 PM,Corporate,1
+EX101159,"Garrow, Morgan",01/26/2027,01/30/2027,Reserved,,King Suite,$158.84,9:30 PM,Brand.com,3
+EX100850,"Hollis, Casey",01/26/2027,01/29/2027,Cancelled,,Queen Queen,$130.82,6:30 PM,Corporate,1
+EX100918,"Hollis, Sawyer",01/26/2027,01/28/2027,Reserved,,Queen Queen,$130.70,6:00 PM,OTA - Booking.com,3
+EX100861,"Ingram, Avery",01/26/2027,01/29/2027,Reserved,,King,$135.11,5:30 PM,OTA - Booking.com,1
+EX101520,"Ingram, Logan",01/26/2027,01/27/2027,Reserved,,King Suite,$194.58,9:00 PM,Brand.com,2
+EX101344,"Juniper, Drew",01/26/2027,01/28/2027,Reserved,,King,$132.22,3:30 PM,Brand.com,1
+EX100022,"Juniper, Kendall",01/26/2027,01/27/2027,Reserved,,King,$148.29,9:00 PM,Brand.com,2
+EX100763,"Juniper, Kendall",01/26/2027,01/28/2027,Reserved,,King Suite,$166.61,8:00 PM,OTA - Expedia,2
+EX101476,"Kessler, Morgan",01/26/2027,01/28/2027,Reserved,,King,$123.80,4:00 PM,OTA - Booking.com,3
+EX100506,"Kessler, Quinn",01/26/2027,01/27/2027,Reserved,,King,$139.12,4:00 PM,Walk-in,2
+EX101671,"Larkin, Harper",01/26/2027,01/28/2027,Reserved,,King,$123.61,5:00 PM,OTA - Booking.com,3
+EX101633,"Larkin, Riley",01/26/2027,01/27/2027,Reserved,,King,$136.39,10:30 PM,Brand.com,3
+EX100215,"Larkin, Rowan",01/26/2027,01/27/2027,Reserved,,King,$127.12,6:30 PM,OTA - Expedia,1
+EX101460,"Norwood, Quinn",01/26/2027,01/27/2027,Reserved,,King,$116.58,7:00 PM,Corporate,3
+EX101257,"Norwood, Taylor",01/26/2027,01/28/2027,Reserved,,Queen Queen,$132.48,3:00 PM,Group,2
+EX100177,"Oakley, Emerson",01/26/2027,01/28/2027,Reserved,,Queen Queen,$155.68,9:30 PM,OTA - Expedia,3
+EX100723,"Oakley, Sawyer",01/26/2027,01/28/2027,Reserved,,King,$107.65,3:00 PM,Group,2
+EX100689,"Oakley, Skyler",01/26/2027,01/28/2027,Reserved,,Queen Queen,$141.72,9:30 PM,OTA - Expedia,2
+EX100379,"Prescott, Elliot",01/26/2027,01/27/2027,Reserved,,King,$139.58,4:30 PM,OTA - Expedia,2
+EX100567,"Prescott, Jordan",01/26/2027,01/27/2027,Reserved,,King,$124.73,5:30 PM,Brand.com,2
+EX101416,"Quimby, Casey",01/26/2027,01/28/2027,Reserved,,King,$147.40,6:30 PM,OTA - Expedia,1
+EX100816,"Quimby, Morgan",01/26/2027,01/27/2027,Reserved,,King Suite,$185.17,6:00 PM,OTA - Booking.com,3
+EX101478,"Quimby, Quinn",01/26/2027,01/28/2027,Reserved,,Queen Queen,$127.63,11:00 PM,AAA/Senior,1
+EX100528,"Redfern, Harper",01/26/2027,01/29/2027,Reserved,,King Suite,$195.85,4:00 PM,Brand.com,2
+EX100586,"Redfern, Harper",01/26/2027,01/30/2027,Reserved,,Queen Queen,$148.79,6:00 PM,Walk-in,1
+EX100518,"Redfern, Parker",01/26/2027,01/30/2027,Reserved,,King,$130.99,3:00 PM,OTA - Booking.com,3
+EX100880,"Sterling, Reese",01/26/2027,01/28/2027,Reserved,,King,$124.51,3:30 PM,OTA - Expedia,2
+EX100384,"Sterling, Skyler",01/26/2027,01/27/2027,Reserved,,Queen Queen,$146.17,4:30 PM,OTA - Booking.com,2
+EX100588,"Thorne, Casey",01/26/2027,01/27/2027,Reserved,,King,$122.55,3:00 PM,Walk-in,1
+EX100289,"Alder, Drew",01/27/2027,01/28/2027,Reserved,,Queen Queen,$136.09,5:30 PM,Brand.com,2
+EX101375,"Alder, Jamie",01/27/2027,01/29/2027,Reserved,,Queen Queen,$148.54,11:30 PM,Brand.com,1
+EX101244,"Alder, Sawyer",01/27/2027,01/31/2027,Reserved,,King Suite,$193.69,6:00 PM,Brand.com,3
+EX101516,"Birch, Reese",01/27/2027,01/28/2027,Reserved,,King Suite,$198.28,3:00 PM,Brand.com,1
+EX100249,"Cedar, Harper",01/27/2027,01/28/2027,Reserved,,Queen Queen,$126.06,4:00 PM,OTA - Expedia,1
+EX101726,"Cedar, Rowan",01/27/2027,01/28/2027,Reserved,,ADA King,$126.48,6:00 PM,Corporate,3
+EX100257,"Dalton, Morgan",01/27/2027,01/30/2027,Reserved,,King Suite,$179.60,11:00 PM,Brand.com,1
+EX100247,"Hollis, Riley",01/27/2027,01/30/2027,Reserved,,King,$136.37,3:00 PM,AAA/Senior,1
+EX101580,"Juniper, Reese",01/27/2027,01/28/2027,Reserved,,ADA King,$136.59,11:30 PM,Brand.com,2
+EX100243,"Larkin, Taylor",01/27/2027,01/28/2027,Reserved,,King,$122.55,10:00 PM,Brand.com,2
+EX100475,"Merritt, Jamie",01/27/2027,01/29/2027,Reserved,,King,$124.83,4:00 PM,Corporate,3
+EX101033,"Oakley, Morgan",01/27/2027,01/30/2027,Reserved,,Queen Queen,$132.25,9:30 PM,Brand.com,1
+EX101472,"Prescott, Hayden",01/27/2027,01/29/2027,Reserved,,King,$147.97,5:30 PM,Brand.com,3
+EX100009,"Prescott, Morgan",01/27/2027,01/30/2027,Reserved,,King,$139.67,2:00 PM,Brand.com,1
+EX100252,"Prescott, Riley",01/27/2027,01/31/2027,Reserved,,King,$114.95,9:00 PM,Group,1
+EX101194,"Quimby, Jordan",01/27/2027,01/30/2027,Reserved,,King,$135.01,3:00 PM,Corporate,3
+EX101414,"Quimby, Morgan",01/27/2027,01/28/2027,Reserved,,King Suite,$168.27,10:00 PM,Group,3
+EX100206,"Quimby, Reese",01/27/2027,01/29/2027,Reserved,,King,$122.21,7:30 PM,OTA - Expedia,1
+EX100210,"Redfern, Emerson",01/27/2027,01/30/2027,Reserved,,King Suite,$156.16,3:00 PM,Group,1
+EX101110,"Redfern, Hayden",01/27/2027,01/28/2027,Reserved,,King Suite,$175.71,4:00 PM,AAA/Senior,2
+EX100686,"Sterling, Sawyer",01/27/2027,01/29/2027,Reserved,,King,$131.81,2:30 PM,OTA - Expedia,3
+EX100996,"Sterling, Sawyer",01/27/2027,01/31/2027,Reserved,,Queen Queen,$148.68,11:30 PM,Brand.com,2
+EX101304,"Birch, Avery",01/28/2027,01/29/2027,Reserved,,King,$120.68,9:30 PM,Group,1
+EX101695,"Birch, Quinn",01/28/2027,01/31/2027,Reserved,,King,$145.60,8:30 PM,OTA - Expedia,2
+EX100547,"Dalton, Jordan",01/28/2027,01/31/2027,Reserved,,King Suite,$181.27,5:30 PM,Brand.com,1
+EX100999,"Dalton, Parker",01/28/2027,01/29/2027,Reserved,,King,$127.49,8:00 PM,Brand.com,1
+EX101281,"Ellery, Avery",01/28/2027,02/01/2027,Reserved,,King,$138.78,11:00 PM,Brand.com,2
+EX101070,"Ellery, Morgan",01/28/2027,01/30/2027,Reserved,,King,$148.11,8:30 PM,Brand.com,1
+EX100063,"Ellery, Sawyer",01/28/2027,02/01/2027,Reserved,,King Suite,$174.12,6:00 PM,OTA - Booking.com,1
+EX100388,"Fairfax, Emerson",01/28/2027,01/29/2027,Reserved,,Queen Queen,$154.00,3:00 PM,OTA - Expedia,2
+EX100860,"Fairfax, Emerson",01/28/2027,01/29/2027,Reserved,,King,$136.66,8:00 PM,OTA - Expedia,3
+EX101205,"Garrow, Avery",01/28/2027,01/29/2027,Reserved,,King,$129.15,8:00 PM,Brand.com,3
+EX101150,"Hollis, Morgan",01/28/2027,01/30/2027,Reserved,,King,$135.39,10:30 PM,OTA - Expedia,3
+EX101081,"Ingram, Hayden",01/28/2027,01/30/2027,Reserved,,King,$145.05,2:30 PM,OTA - Expedia,1
+EX101264,"Ingram, Logan",01/28/2027,01/30/2027,Reserved,,Queen Queen,$132.44,7:00 PM,Walk-in,3
+EX101748,"Juniper, Jamie",01/28/2027,01/29/2027,Reserved,,Queen Queen,$141.78,4:30 PM,Corporate,1
+EX100278,"Juniper, Taylor",01/28/2027,01/30/2027,Cancelled,,King,$131.75,2:30 PM,Brand.com,3
+EX101609,"Juniper, Taylor",01/28/2027,02/01/2027,Reserved,,King,$143.06,11:00 PM,Brand.com,2
+EX100673,"Kessler, Logan",01/28/2027,01/30/2027,Reserved,,King,$126.81,7:30 PM,Corporate,3
+EX100887,"Kessler, Parker",01/28/2027,02/01/2027,Reserved,,Queen Queen,$132.94,10:30 PM,OTA - Expedia,1
+EX101282,"Kessler, Sawyer",01/28/2027,01/31/2027,Reserved,,King,$141.73,11:00 PM,OTA - Expedia,1
+EX101484,"Kessler, Taylor",01/28/2027,01/29/2027,Cancelled,,Queen Queen,$139.99,6:30 PM,Corporate,2
+EX101276,"Merritt, Elliot",01/28/2027,01/29/2027,Reserved,,Queen Queen,$150.37,3:30 PM,Brand.com,1
+EX100203,"Merritt, Quinn",01/28/2027,01/30/2027,Reserved,,King Suite,$157.07,6:00 PM,AAA/Senior,3
+EX101302,"Merritt, Quinn",01/28/2027,01/29/2027,Reserved,,Queen Queen,$141.01,5:30 PM,Walk-in,2
+EX100135,"Prescott, Jamie",01/28/2027,01/29/2027,Cancelled,,King Suite,$184.45,6:00 PM,AAA/Senior,1
+EX100423,"Quimby, Jordan",01/28/2027,01/29/2027,Reserved,,ADA King,$129.93,11:00 PM,OTA - Expedia,2
+EX101629,"Quimby, Taylor",01/28/2027,01/29/2027,Reserved,,Queen Queen,$147.91,3:30 PM,Brand.com,1
+EX101336,"Redfern, Quinn",01/28/2027,01/30/2027,Reserved,,Queen Queen,$120.66,7:30 PM,Group,3
+EX100703,"Sterling, Jamie",01/28/2027,01/29/2027,Reserved,,Queen Queen,$159.67,8:00 PM,OTA - Expedia,1
+EX101236,"Sterling, Rowan",01/28/2027,01/31/2027,Reserved,,King Suite,$158.63,11:00 PM,Corporate,2
+EX100226,"Thorne, Elliot",01/28/2027,02/01/2027,Reserved,,King,$132.02,11:30 PM,Brand.com,1
+EX101242,"Alder, Logan",01/29/2027,01/30/2027,Reserved,,Queen Queen,$196.90,2:00 PM,Corporate,2
+EX101620,"Birch, Casey",01/29/2027,02/02/2027,Reserved,,King,$153.40,7:30 PM,Corporate,2
+EX101711,"Birch, Logan",01/29/2027,01/31/2027,Reserved,,Queen Queen,$155.86,11:00 PM,Brand.com,3
+EX100450,"Cedar, Hayden",01/29/2027,01/30/2027,Reserved,,ADA King,$169.77,11:00 PM,Brand.com,3
+EX100664,"Dalton, Jamie",01/29/2027,01/30/2027,Reserved,,King,$170.66,4:00 PM,OTA - Booking.com,2
+EX101605,"Dalton, Logan",01/29/2027,02/02/2027,Reserved,,King Suite,$182.47,3:00 PM,Group,1
+EX100665,"Dalton, Riley",01/29/2027,01/31/2027,Reserved,,King,$128.12,5:30 PM,Group,2
+EX100751,"Dalton, Taylor",01/29/2027,01/31/2027,Reserved,,Queen Queen,$155.85,3:00 PM,OTA - Booking.com,3
+EX100080,"Fairfax, Riley",01/29/2027,01/31/2027,Cancelled,,King,$169.24,9:30 PM,OTA - Expedia,1
+EX101128,"Garrow, Casey",01/29/2027,01/31/2027,Reserved,,King,$139.09,11:30 PM,Group,2
+EX101654,"Garrow, Parker",01/29/2027,02/01/2027,Reserved,,King Suite,$206.81,5:30 PM,Brand.com,1
+EX101151,"Hollis, Jordan",01/29/2027,01/30/2027,Reserved,,King,$123.64,7:30 PM,Group,2
+EX101421,"Hollis, Parker",01/29/2027,01/30/2027,Reserved,,Queen Queen,$148.18,10:00 PM,Group,1
+EX101486,"Hollis, Taylor",01/29/2027,01/30/2027,Reserved,,ADA King,$151.88,6:00 PM,Brand.com,2
+EX100340,"Juniper, Jordan",01/29/2027,01/30/2027,Reserved,,ADA King,$168.93,2:30 PM,OTA - Expedia,2
+EX100049,"Juniper, Morgan",01/29/2027,01/31/2027,Reserved,,Queen Queen,$174.91,10:30 PM,Corporate,1
+EX100772,"Juniper, Quinn",01/29/2027,02/02/2027,Reserved,,King,$174.68,7:30 PM,Brand.com,3
+EX100432,"Kessler, Jamie",01/29/2027,02/01/2027,Reserved,,Queen Queen,$193.59,5:00 PM,Corporate,2
+EX100645,"Kessler, Skyler",01/29/2027,01/30/2027,Reserved,,King,$158.77,2:30 PM,AAA/Senior,1
+EX101252,"Larkin, Hayden",01/29/2027,02/02/2027,Reserved,,Queen Queen,$194.48,2:30 PM,Brand.com,1
+EX101324,"Larkin, Riley",01/29/2027,01/31/2027,Reserved,,Queen Queen,$167.32,5:30 PM,OTA - Booking.com,3
+EX101682,"Larkin, Sawyer",01/29/2027,01/31/2027,Reserved,,ADA King,$124.04,3:00 PM,Group,1
+EX101288,"Merritt, Avery",01/29/2027,01/31/2027,Reserved,,King Suite,$212.12,9:00 PM,Corporate,1
+EX100449,"Merritt, Skyler",01/29/2027,01/31/2027,Reserved,,Queen Queen,$196.75,2:00 PM,OTA - Booking.com,1
+EX100912,"Norwood, Drew",01/29/2027,02/02/2027,Cancelled,,Queen Queen,$177.00,3:30 PM,OTA - Expedia,3
+EX101439,"Oakley, Kendall",01/29/2027,01/30/2027,Reserved,,King,$156.37,7:30 PM,OTA - Expedia,2
+EX101434,"Oakley, Morgan",01/29/2027,02/02/2027,Reserved,,Queen Queen,$159.09,8:00 PM,Group,2
+EX101339,"Prescott, Reese",01/29/2027,01/30/2027,Reserved,,King,$180.09,4:30 PM,Corporate,3
+EX101394,"Quimby, Avery",01/29/2027,01/30/2027,Reserved,,King,$154.84,7:00 PM,Brand.com,1
+EX100030,"Quimby, Harper",01/29/2027,01/31/2027,Reserved,,Queen Queen,$168.15,8:00 PM,Brand.com,2
+EX100046,"Sterling, Emerson",01/29/2027,02/02/2027,Reserved,,King Suite,$230.88,8:30 PM,Brand.com,3
+EX100545,"Thorne, Elliot",01/29/2027,02/01/2027,Reserved,,King,$177.60,10:00 PM,OTA - Expedia,3
+EX101045,"Thorne, Harper",01/29/2027,01/31/2027,Reserved,,Queen Queen,$177.52,11:00 PM,Brand.com,1
+EX100474,"Thorne, Quinn",01/29/2027,01/31/2027,Reserved,,Queen Queen,$157.82,9:00 PM,OTA - Expedia,3
+EX101457,"Alder, Jordan",01/30/2027,01/31/2027,Reserved,,King,$153.59,5:30 PM,Group,2
+EX100983,"Birch, Hayden",01/30/2027,01/31/2027,Reserved,,King Suite,$201.29,8:00 PM,OTA - Expedia,2
+EX101359,"Birch, Jordan",01/30/2027,01/31/2027,Reserved,,King,$164.07,3:30 PM,Brand.com,1
+EX100277,"Cedar, Casey",01/30/2027,02/01/2027,Reserved,,ADA King,$182.54,8:30 PM,Corporate,2
+EX100810,"Cedar, Elliot",01/30/2027,02/03/2027,Reserved,,King Suite,$234.91,7:00 PM,OTA - Booking.com,2
+EX100757,"Cedar, Parker",01/30/2027,01/31/2027,Reserved,,Queen Queen,$174.21,3:00 PM,Brand.com,2
+EX101585,"Cedar, Reese",01/30/2027,01/31/2027,Reserved,,King,$169.57,4:00 PM,AAA/Senior,1
+EX101531,"Dalton, Jordan",01/30/2027,02/01/2027,Reserved,,King Suite,$210.58,9:30 PM,Brand.com,3
+EX101119,"Ellery, Harper",01/30/2027,01/31/2027,Reserved,,King,$166.73,2:30 PM,Brand.com,2
+EX100911,"Ellery, Morgan",01/30/2027,02/01/2027,Reserved,,King Suite,$207.16,3:30 PM,Group,1
+EX100991,"Ellery, Reese",01/30/2027,02/01/2027,Reserved,,King,$166.55,10:30 PM,Walk-in,2
+EX101353,"Fairfax, Morgan",01/30/2027,02/01/2027,Reserved,,Queen Queen,$163.20,10:30 PM,Brand.com,3
+EX100955,"Garrow, Drew",01/30/2027,01/31/2027,Reserved,,King Suite,$201.03,8:30 PM,Brand.com,2
+EX101694,"Garrow, Jamie",01/30/2027,02/01/2027,Reserved,,Queen Queen,$158.28,11:30 PM,Brand.com,2
+EX100524,"Garrow, Riley",01/30/2027,01/31/2027,Reserved,,King Suite,$195.96,5:30 PM,Brand.com,2
+EX100018,"Hollis, Avery",01/30/2027,02/03/2027,Reserved,,Queen Queen,$164.69,6:30 PM,OTA - Booking.com,3
+EX100445,"Ingram, Parker",01/30/2027,01/31/2027,Reserved,,King,$154.30,3:30 PM,OTA - Booking.com,1
+EX100272,"Juniper, Reese",01/30/2027,01/31/2027,Reserved,,King,$145.69,8:30 PM,OTA - Booking.com,1
+EX100575,"Juniper, Skyler",01/30/2027,01/31/2027,Reserved,,King,$157.70,4:00 PM,Walk-in,3
+EX101532,"Kessler, Taylor",01/30/2027,02/02/2027,Reserved,,King,$167.15,11:00 PM,OTA - Expedia,2
+EX101622,"Larkin, Riley",01/30/2027,01/31/2027,Reserved,,King,$145.12,8:30 PM,Corporate,1
+EX100324,"Norwood, Reese",01/30/2027,01/31/2027,Reserved,,Queen Queen,$155.01,3:00 PM,Corporate,1
+EX100093,"Oakley, Sawyer",01/30/2027,02/02/2027,Reserved,,Queen Queen,$156.80,7:00 PM,Group,3
+EX100750,"Redfern, Emerson",01/30/2027,02/01/2027,Reserved,,Queen Queen,$165.41,3:00 PM,Brand.com,1
+EX101378,"Redfern, Emerson",01/30/2027,01/31/2027,Reserved,,Queen Queen,$167.29,7:00 PM,AAA/Senior,1
+EX100667,"Redfern, Parker",01/30/2027,02/01/2027,Reserved,,Queen Queen,$192.84,7:30 PM,OTA - Expedia,2
+EX100989,"Redfern, Reese",01/30/2027,01/31/2027,Reserved,,King,$162.72,8:00 PM,OTA - Booking.com,2
+EX101329,"Redfern, Riley",01/30/2027,01/31/2027,Reserved,,Queen Queen,$162.40,10:30 PM,OTA - Expedia,1
+EX100102,"Sterling, Drew",01/30/2027,02/01/2027,Reserved,,King,$155.55,6:00 PM,OTA - Expedia,2
+EX100967,"Sterling, Skyler",01/30/2027,01/31/2027,Reserved,,ADA King,$162.77,7:00 PM,Brand.com,1
+EX100100,"Sterling, Taylor",01/30/2027,02/01/2027,Cancelled,,Queen Queen,$185.55,7:00 PM,Corporate,1
+EX100180,"Thorne, Elliot",01/30/2027,01/31/2027,Reserved,,Queen Queen,$161.25,3:30 PM,Brand.com,2
+EX100627,"Thorne, Quinn",01/30/2027,02/03/2027,Reserved,,King Suite,$218.26,4:30 PM,Walk-in,2
+EX101627,"Thorne, Rowan",01/30/2027,01/31/2027,Reserved,,ADA King,$144.56,2:00 PM,OTA - Expedia,2
+EX101455,"Alder, Jamie",01/31/2027,02/01/2027,Reserved,,King,$122.21,9:30 PM,OTA - Expedia,3
+EX101116,"Alder, Morgan",01/31/2027,02/02/2027,Reserved,,King Suite,$157.14,9:00 PM,Corporate,3
+EX100269,"Cedar, Logan",01/31/2027,02/01/2027,Reserved,,King,$144.67,9:30 PM,OTA - Expedia,1
+EX100905,"Dalton, Morgan",01/31/2027,02/02/2027,Reserved,,Queen Queen,$126.83,4:30 PM,Brand.com,1
+EX101662,"Ellery, Quinn",01/31/2027,02/02/2027,Reserved,,King,$128.09,2:30 PM,Corporate,2
+EX101061,"Fairfax, Sawyer",01/31/2027,02/01/2027,Reserved,,King,$127.47,9:30 PM,OTA - Expedia,3
+EX100973,"Garrow, Casey",01/31/2027,02/04/2027,Reserved,,King,$132.96,10:00 PM,Brand.com,1
+EX101498,"Garrow, Riley",01/31/2027,02/02/2027,Reserved,,King,$99.80,4:30 PM,Group,3
+EX100582,"Ingram, Avery",01/31/2027,02/01/2027,Reserved,,King,$126.38,9:30 PM,AAA/Senior,2
+EX100301,"Ingram, Quinn",01/31/2027,02/01/2027,Reserved,,King Suite,$174.35,6:30 PM,OTA - Expedia,1
+EX100119,"Juniper, Morgan",01/31/2027,02/01/2027,Reserved,,King Suite,$139.54,6:30 PM,Group,2
+EX100759,"Juniper, Morgan",01/31/2027,02/01/2027,Reserved,,King Suite,$191.89,11:30 PM,OTA - Expedia,2
+EX101221,"Juniper, Sawyer",01/31/2027,02/01/2027,Reserved,,Queen Queen,$138.18,3:00 PM,Brand.com,3
+EX101028,"Kessler, Emerson",01/31/2027,02/01/2027,Reserved,,Queen Queen,$147.81,6:30 PM,Brand.com,1
+EX101170,"Kessler, Jordan",01/31/2027,02/02/2027,Reserved,,King Suite,$193.42,4:30 PM,Brand.com,2
+EX101335,"Kessler, Taylor",01/31/2027,02/02/2027,Reserved,,King,$122.55,5:30 PM,OTA - Expedia,1
+EX101084,"Larkin, Riley",01/31/2027,02/03/2027,Reserved,,Queen Queen,$143.31,10:00 PM,Brand.com,1
+EX100228,"Merritt, Avery",01/31/2027,02/01/2027,Reserved,,Queen Queen,$142.16,11:00 PM,OTA - Expedia,3
+EX100574,"Merritt, Parker",01/31/2027,02/01/2027,Reserved,,King,$126.51,6:00 PM,Brand.com,1
+EX100907,"Norwood, Hayden",01/31/2027,02/01/2027,Reserved,,Queen Queen,$139.29,5:30 PM,Brand.com,3
+EX101655,"Redfern, Quinn",01/31/2027,02/01/2027,Reserved,,Queen Queen,$139.53,8:30 PM,OTA - Booking.com,2
+EX100443,"Thorne, Drew",01/31/2027,02/03/2027,Reserved,,King Suite,$182.02,4:00 PM,OTA - Expedia,3
+
+,Total reservations,1755

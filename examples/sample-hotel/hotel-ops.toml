@@ -1,0 +1,36 @@
+# Facts about your hotel. The assistant uses these for occupancy math and for
+# drafting RFP responses and guest replies. Everything here is an example —
+# replace it with your own property's details.
+
+[property]
+name = "Example Inn & Suites"
+total_rooms = 80
+check_in_time = "3:00 PM"
+check_out_time = "11:00 AM"
+address = "100 Example Way, Sample City, CA"
+brand_tier = "Upper midscale, select service"
+
+[room_types]
+King = "1 king bed, sofa sleeper, work desk, mini-fridge, microwave"
+"Queen Queen" = "2 queen beds, work desk, mini-fridge, microwave"
+"King Suite" = "1 king bed, separate living area with sofa sleeper"
+"ADA King" = "1 king bed, roll-in shower, accessible features"
+
+[amenities]
+breakfast = "Free hot breakfast, 6:30–9:30 AM"
+wifi = "Free high-speed Wi-Fi"
+parking = "Free on-site parking, EV chargers"
+fitness = "24-hour fitness center"
+pool = "Seasonal outdoor pool and year-round hot tub"
+meeting_space = "1 meeting room, up to 30 people theatre style"
+pets = "Pet friendly, $35 per stay fee, 2 pets max"
+
+[nearby]
+airport = "35 minutes to the nearest international airport"
+downtown = "10 minutes to downtown"
+attractions = ["Wine country (20 min)", "Waterfront (10 min)", "Theme park (5 min)"]
+
+[policies]
+cancellation = "Cancel by 6 PM on the day of arrival to avoid one night's charge"
+group_block = "Groups of 10+ rooms per night; cut-off 21 days before arrival"
+tax_rate = "Room tax 12% plus local assessments"

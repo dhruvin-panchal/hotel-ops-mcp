@@ -1,0 +1,108 @@
+# Hotel Ops MCP
+
+**Let Claude (or any AI assistant that speaks MCP) answer questions about your hotel, using the reports your PMS already exports.**
+
+> "Who's arriving after 10 tonight?"
+> "What was our occupancy, ADR and RevPAR last weekend?"
+> "Write today's manager's report email to ownership."
+> "Draft a reply to this corporate RFP."
+
+Hotel Ops MCP is a free, open-source [Model Context Protocol](https://modelcontextprotocol.io) server. You export reports from your property management system (PMS) into a folder, and the assistant gets tools to read them. No PMS API access, no vendor approval and no cloud service needed.
+
+**Status:** early (v0.1). Works with CSV and Excel reservation exports. Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
+
+---
+
+## What it can do
+
+| Tool | What you get |
+|---|---|
+| `arrivals` / `departures` / `in_house` | Guest lists for any date, with room, room type, ETA, rate and source |
+| `late_arrivals` | Guests not yet arrived with an ETA after a given time |
+| `find_reservation` | Look up by guest name, confirmation number or room |
+| `performance` | Occupancy, ADR, RevPAR and room revenue for any date range, night by night |
+| `manager_report` | Tonight + month-to-date KPIs, arrivals/departures/stayovers, business mix, 7-night outlook |
+| `property_facts` | Your hotel's facts (rooms, amenities, policies, nearby) for RFPs and guest replies |
+| `report_status` / `reload_reports` | See what was loaded; re-read after a new export |
+
+It also includes two ready-made prompts: **draft_rfp_response** and **daily_manager_email**.
+
+## Privacy first
+
+- Everything runs **on your own computer**. Report files are never uploaded anywhere by this tool.
+- What a tool returns is sent to the AI assistant you connect it to, so **guest names are shown as initials by default** (`M. L.`). Use `--guest-names full` to show full names, or `--guest-names hidden` to remove them.
+- Never commit real guest data to this repository or attach it to issues. The sample data in `examples/` is entirely made up.
+
+## Quick start (about 5 minutes)
+
+### 1. Install
+
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/) (a one-line install). Then check it works with the built-in sample hotel:
+
+```bash
+git clone https://github.com/dhruvin-panchal/hotel-ops-mcp
+cd hotel-ops-mcp
+uv run hotel-ops-mcp --reports examples/sample-hotel --check
+```
+
+### 2. Export your reports
+
+From your PMS, export your **reservation list** (or arrivals and in-house reports) as **CSV or Excel**, covering the dates you care about. Save them into one folder, for example `Documents/hotel-reports`.
+
+Copy `examples/sample-hotel/hotel-ops.toml` into that folder and fill in your hotel's name, **total rooms** (needed for occupancy and RevPAR) and facts.
+
+Check the folder:
+
+```bash
+uv run hotel-ops-mcp --reports ~/Documents/hotel-reports --check
+```
+
+If a file says *format not recognised*, see [Adding your PMS](#adding-your-pms).
+
+### 3. Connect to Claude Desktop
+
+Open Claude Desktop → **Settings → Developer → Edit Config** and add:
+
+```json
+{
+  "mcpServers": {
+    "hotel-ops": {
+      "command": "uv",
+      "args": [
+        "run", "--directory", "/full/path/to/hotel-ops-mcp",
+        "hotel-ops-mcp", "--reports", "/full/path/to/hotel-reports"
+      ]
+    }
+  }
+}
+```
+
+Restart Claude Desktop and ask: *"Using hotel-ops, give me today's manager's report."*
+
+Each morning, export fresh reports into the same folder (overwriting or adding files is fine — the newest copy of each reservation wins), then ask Claude to *reload the reports*.
+
+## How it reads your files
+
+The built-in **generic parser** understands most reservation exports. It finds the header row even when the report has a title block above it, skips totals rows, and recognises common column names, such as:
+
+- **Guest:** Guest, Guest Name, Name — or First Name + Last Name
+- **Dates:** Arrival / Check In, Departure / Check Out
+- **Other:** Confirmation, Status, Room, Room Type, Rate, ETA, Source / Market Segment / Channel, Adults
+
+Dates like `12/24/2026`, `2026-12-24` and `24-Dec-2026`, and money like `$1,234.50`, are all handled.
+
+## Adding your PMS
+
+If your PMS export isn't recognised, or needs special handling, you can add a parser — usually about 50 lines of Python. See [CONTRIBUTING.md](CONTRIBUTING.md). **Even if you don't code, you can help:** open an issue with the column headers of your export (no guest data) and which PMS it comes from.
+
+## Roadmap
+
+- Parsers for more PMS formats (Opera, Choice Advantage, Cloudbeds, Mews, RoomKey and others — contributions wanted)
+- PDF report support
+- Night audit / financial report parsing (revenue by department, taxes, payments)
+- Pace and pickup reports compared with last year
+- Publish to PyPI for `uvx hotel-ops-mcp` with no clone needed
+
+## License
+
+[Apache-2.0](LICENSE). Not affiliated with any hotel brand or PMS vendor. Product names are used only to describe compatibility.

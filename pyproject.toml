@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hotel-ops-mcp"
+version = "0.1.0"
+description = "Open-source MCP server that lets AI assistants like Claude work with hotel operations data from exported PMS reports."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Hotel Ops MCP contributors" }]
+keywords = ["hotel", "hospitality", "pms", "mcp", "claude", "ai", "revenue-management", "night-audit"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Other Audience",
+    "Topic :: Office/Business",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "mcp>=2.3,<3",
+]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1"]
+dev = ["pytest>=8", "openpyxl>=3.1"]
+
+[project.scripts]
+hotel-ops-mcp = "hotel_ops_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/dhruvin-panchal/hotel-ops-mcp"
+Issues = "https://github.com/dhruvin-panchal/hotel-ops-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hotel_ops_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

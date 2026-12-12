@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+uv.lock
+
+# Never commit real reports: only files under examples/ and tests/fixtures/ are allowed
+*.csv
+*.xlsx
+*.xlsm
+*.pdf
+!examples/**/*.csv
+!tests/fixtures/**/*.csv
+!tests/fixtures/**/*.xlsx
+reports/
+hotel-reports/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
