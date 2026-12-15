@@ -9,7 +9,7 @@
 
 Hotel Ops MCP is a free, open-source [Model Context Protocol](https://modelcontextprotocol.io) server. You export reports from your property management system (PMS) into a folder, and the assistant gets tools to read them. No PMS API access, no vendor approval and no cloud service needed.
 
-**Status:** early (v0.3). Works with CSV and Excel reservation exports, and has built-in support for **choiceADVANTAGE** (used by Choice Hotels brands). Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
+**Status:** early (v0.4). Works with CSV and Excel reservation exports, and has built-in support for **choiceADVANTAGE** (used by Choice Hotels brands). Built by a hotel operator for hotel operators — feedback and parsers for more PMS formats are very welcome.
 
 ---
 
@@ -35,6 +35,16 @@ It also includes two ready-made prompts: **draft_rfp_response** and **daily_mana
 - Never commit real guest data to this repository or attach it to issues. The sample data in `examples/` is entirely made up.
 
 ## Quick start (about 5 minutes)
+
+**Windows, one line:** open PowerShell and run
+
+```powershell
+irm https://raw.githubusercontent.com/dhruvin-panchal/hotel-ops-mcp/main/scripts/install-windows.ps1 | iex
+```
+
+It asks for your hotel's name and room count, installs [uv](https://docs.astral.sh/uv/), creates `Documents\hotel-reports`, adds hotel-ops to Claude Desktop (your existing config is backed up first) and opens the one-click choiceADVANTAGE button page. Restart Claude Desktop when it says DONE.
+
+**Any computer, step by step:**
 
 ### 1. Install
 
@@ -94,7 +104,9 @@ In choiceADVANTAGE go to **Run → Reports**, open the report, tick **Generate r
 | **Future Reservations** (set *From/To Arrival Date*, e.g. the next 30 days) | Upcoming arrivals and the on-the-books outlook |
 | **Hotel Statistics** (pick a date range, e.g. month to date) | Official occupancy, ADR, RevPAR and revenue, with last year's numbers |
 
-Every export is called `report.csv`, so save them with clearer names (`in-house.csv`, `future.csv`, `stats-mtd.csv`) or let them number themselves — the tool recognises each report by its columns. Re-export daily and replace the old files so cancellations drop off.
+**One-click export button.** Open [`scripts/hotel-ops-button.html`](scripts/hotel-ops-button.html) in Chrome (the Windows installer opens it for you) and drag the button to your bookmarks bar. While signed in to choiceADVANTAGE, one click runs all three reports as CSV and saves them to Downloads as `hotel-ops-in-house.csv`, `hotel-ops-future.csv` (next 30 days) and `hotel-ops-stats-mtd.csv` (month to date). The button only talks to choiceADVANTAGE; the source is in [`scripts/choice-advantage-export.js`](scripts/choice-advantage-export.js).
+
+Exporting by hand instead? Every export is called `report.csv`, so save them with clearer names (`in-house.csv`, `future.csv`, `stats-mtd.csv`) or let them number themselves — the tool recognises each report by its columns. Re-export daily and replace the old files so cancellations drop off.
 
 ### Hands-free daily updates
 
